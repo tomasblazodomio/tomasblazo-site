@@ -251,11 +251,25 @@ footer a{color:inherit}
   .sticky .t span{display:none}
   .time{flex-wrap:wrap}
   .time .ep-label{order:3;flex-basis:100%;margin-top:6px}
-  .sticky .btn{width:auto}
+  .sticky .btn{width:auto;white-space:nowrap;padding:12px 16px}
+  .sticky .t b{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
+}
+.mq{display:none}
+@media (max-width:640px){
+  .cover-wrap{width:min(170px,48%)}
+  .stamp{display:none}
+  .hero-grid{gap:22px}
+  .hero h1{margin-bottom:10px}
+  .mq{display:block;margin:18px 0 26px}
+  .mq .btn{width:100%;justify-content:center}
+  .mq-play{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;padding:12px;border:1px solid var(--rule);border-radius:8px;color:var(--text);font-weight:600;text-decoration:none}
+  .mq-ic{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#b3401f;color:#fff;font-size:11px;padding-left:2px}
+  .mq-meta{font-size:13.5px;color:var(--muted);text-align:center;margin:10px 0 0}
+  .hero .cta-row{display:none}
 }
 </style>
 </head>
@@ -284,9 +298,14 @@ footer a{color:inherit}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow reveal">Launch Offer · Instant Access · 10-episode audio course</div>
+      <div class="eyebrow reveal">Audio course · Instant access · 10 episodes</div>
       <h1 class="reveal d1">Your book isn't bad. <em>Nobody saw it.</em></h1>
       <p class="sub reveal d2">The Tiny-Audience Book Launch System. How to package, pitch and sell your book when you don't have 50,000 followers... and never will.</p>
+      <div class="mq js-mq">
+        <a class="btn cta-buy" href="https://payhip.com/b/vLGjA">Get Instant Access · $79<span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="mq-play" href="#sample"><span class="mq-ic" aria-hidden="true">&#9654;</span>Hear 2 minutes free first</a>
+        <p class="mq-meta">10 episodes · PDF workbook · one payment, yours to keep</p>
+      </div>
       <p class="body reveal d2">I ran a publishing house for 15 years. I sat on the side of the desk where books get bought, killed, pushed or buried. Most good books don't die because of the writing. They die in the first 2 minutes a stranger spends with them. Then they die in silence.</p>
       <p class="body reveal d3">This course is how you stop that from happening to yours.</p>
       <div class="badges reveal d3">
@@ -591,7 +610,9 @@ footer a{color:inherit}
   /* sticky bar: show after the hero, hide near the price card */
   var sticky = document.querySelector('.js-sticky'), hero = document.querySelector('.hero'), buy = document.getElementById('buy');
   function onScroll(){
-    var past = hero.getBoundingClientRect().bottom < 0;
+    var mq = document.querySelector('.js-mq'); var anchor = (mq && mq.offsetParent !== null) ? mq : hero;
+    var ar = anchor.getBoundingClientRect();
+    var past = anchor === mq ? (ar.bottom < 0 || ar.top > window.innerHeight - 40) : ar.bottom < 0;
     var rb = buy.getBoundingClientRect(); var atBuy = rb.top < window.innerHeight && rb.bottom > 0;
     var show = past && !atBuy; sticky.classList.toggle('show', show); sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
   }
