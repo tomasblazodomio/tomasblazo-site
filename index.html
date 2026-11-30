@@ -493,6 +493,18 @@ html { scroll-padding-top: 84px; }
 .np-btn:hover{background:#c94c27;transform:translateY(-2px)}
 .np-link{color:var(--amber);font-weight:600}
 @media (max-width:760px){.np{grid-template-columns:minmax(0,1fr);gap:24px;padding:24px 20px}.np-cover{max-width:240px}.np-btn{width:100%;justify-content:center}}
+.feat{background:linear-gradient(135deg,#2c2420,#221e1b 70%);border-bottom:1px solid rgba(224,121,79,.35)}
+.feat .wrap{display:flex;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px}
+.feat img{width:76px;height:76px;border-radius:6px;flex:none;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.feat-t{flex:1;min-width:0}
+.feat-t span{display:block;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#e0794f;margin-bottom:3px}
+.feat-t b{display:block;font-family:var(--font-display);font-size:20px;line-height:1.2;color:var(--text)}
+.feat-t small{display:block;color:#d9cdbd;font-size:14px;margin-top:2px}
+.feat-cta{display:flex;gap:12px;align-items:center;flex:none}
+.feat-btn{display:inline-flex;gap:8px;align-items:center;background:#b3401f;color:#fff;font-weight:700;text-decoration:none;padding:12px 18px;border-radius:6px;box-shadow:0 8px 22px rgba(179,64,31,.35);white-space:nowrap}
+.feat-btn:hover{background:#c94c27}
+.feat-link{color:var(--amber);font-weight:600;font-size:14px;white-space:nowrap}
+@media (max-width:760px){.feat .wrap{flex-wrap:wrap;gap:12px 14px}.feat img{width:60px;height:60px}.feat-t b{font-size:18px}.feat-cta{flex-basis:100%;flex-wrap:wrap}.feat-btn{flex:1;justify-content:center}}
 </style></head><body>
 
 <header class="top">
@@ -511,6 +523,13 @@ html { scroll-padding-top: 84px; }
 </header>
 
 <main id="top">
+  <aside class="feat" aria-label="Audio course">
+    <div class="wrap">
+      <img src="audio-program/cover.jpg" width="76" height="76" alt="The Tiny-Audience Book Launch System">
+      <div class="feat-t"><span>Audio course · Instant access</span><b>The Tiny-Audience Book Launch System</b><small>Package, pitch and sell your book without a big audience. 10 episodes + workbook. $79</small></div>
+      <div class="feat-cta"><a class="feat-btn" href="https://payhip.com/b/vLGjA">Get instant access · $79 <span aria-hidden="true">&rarr;</span></a><a class="feat-link" href="audio-program/#sample">Hear 2 min free</a></div>
+    </div>
+  </aside>
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
@@ -847,11 +866,11 @@ html { scroll-padding-top: 84px; }
       <article class="np reveal-np" id="launch-system">
         <a class="np-cover" href="audio-program/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="audio-program/cover.jpg" width="1000" height="1000" alt="" loading="lazy"></a>
         <div class="np-body">
-          <span class="np-tag">New audio course · 10 episodes</span>
+          <span class="np-tag">Audio course · 10 episodes</span>
           <h3>The Tiny-Audience Book Launch System</h3>
           <p>Your book isn't bad. Nobody saw it. How to package, pitch and sell your book when you don't have 50,000 followers... and never will. 10 audio episodes, 1 PDF workbook, instant access.</p>
-          <p class="np-price js-np-price" data-end="2026-11-27T23:59:00+01:00"><b>$59</b> Black Friday price until Nov 27, then $79</p>
-          <div class="np-cta"><a class="np-btn" href="audio-program/">See the course <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="audio-program/#sample">Hear 2 minutes free</a></div>
+          <p class="np-price"><b>$79</b> · instant access</p>
+          <div class="np-cta"><a class="np-btn" href="https://payhip.com/b/vLGjA">Get instant access · $79 <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="audio-program/">See the course</a><a class="np-link" href="audio-program/#sample">Hear 2 minutes free</a></div>
         </div>
       </article>
       <article class="ebook f10" id="first-10-pages">
@@ -1354,5 +1373,5 @@ var map={};links.forEach(function(a){var el=document.querySelector(a.getAttribut
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.remove('is-active')});var a=map[e.target.id];if(a)a.classList.add('is-active');}})},{rootMargin:'-40% 0px -55% 0px'});
 Object.keys(map).forEach(function(id){io.observe(document.getElementById(id))});})();
 </script>
-<script>(function(){var p=document.querySelector('.js-np-price');if(!p)return;var e=new Date(p.getAttribute('data-end'));if(!isNaN(e)&&new Date()>=e){p.innerHTML='<b>$79</b> · instant access';}})();</script>
+
 </body></html>
