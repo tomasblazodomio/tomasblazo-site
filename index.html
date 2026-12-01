@@ -487,6 +487,7 @@ html { scroll-padding-top: 84px; }
 .np h3{font-family:var(--font-display);font-size:clamp(28px,3vw,38px);line-height:1.1;margin:0 0 12px}
 .np p{color:#d9cdbd;margin:0 0 14px}
 .np-price{font-size:15px;color:var(--muted)!important}
+.np-price s{color:#7d7266;margin-right:4px}
 .np-price b{font-family:var(--font-display);font-size:26px;color:var(--text)}
 .np-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
 .np-btn{display:inline-flex;gap:8px;align-items:center;background:#b3401f;color:#fff;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:6px;box-shadow:0 10px 26px rgba(179,64,31,.35);transition:transform .15s,background .15s}
@@ -505,12 +506,16 @@ html { scroll-padding-top: 84px; }
 .feat-btn:hover{background:#c94c27}
 .feat-link{color:var(--amber);font-weight:600;font-size:14px;white-space:nowrap}
 @media (max-width:760px){.feat .wrap{flex-wrap:wrap;gap:12px 14px}.feat img{width:60px;height:60px}.feat-t b{font-size:18px}.feat-cta{flex-basis:100%;flex-wrap:wrap}.feat-btn{flex:1;justify-content:center}}
+.nav a.nav-vault{color:#1a1208;background:linear-gradient(135deg,#e8b673,#dba35c);letter-spacing:.08em;text-transform:uppercase;font-size:13px;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 0 18px rgba(219,163,92,.35)}
+.nav a.nav-vault:hover{background:#f0c27f;color:#1a1208}
 </style></head><body>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top">Tomas Blazo</a>
     <nav class="nav" aria-label="Main">
+      <a href="vault/" class="nav-vault"><span aria-hidden="true">&#10022;</span> Vault</a>
+      <a href="finish-program/">Finish</a>
       <a href="audio-program/" class="nav-new">Audio program</a>
       <a href="#first-10-pages">First 10 Pages</a>
       <a href="#ebook">Ebook</a>
@@ -523,11 +528,11 @@ html { scroll-padding-top: 84px; }
 </header>
 
 <main id="top">
-  <aside class="feat" aria-label="Audio course">
+  <aside class="feat" aria-label="New audio program">
     <div class="wrap">
-      <img src="audio-program/cover.jpg" width="76" height="76" alt="The Tiny-Audience Book Launch System">
-      <div class="feat-t"><span>Audio course · Instant access</span><b>The Tiny-Audience Book Launch System</b><small>Package, pitch and sell your book without a big audience. 10 episodes + workbook. $79</small></div>
-      <div class="feat-cta"><a class="feat-btn" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=vLGjA&amp;qty%5BvLGjA%5D=1">Get instant access · $79 <span aria-hidden="true">&rarr;</span></a><a class="feat-link" href="audio-program/#sample">Hear 2 min free</a></div>
+      <img src="finish-program/cover.jpg" width="76" height="76" alt="Finish Your Book in 2027">
+      <div class="feat-t"><span>New audio program<em class="js-fin-tag" style="font-style:normal"> · Christmas price until Dec 25</em></span><b>Finish Your Book in 2027</b><small>From page 11 to THE END in 90 days. 6 episodes + workbook. <s class="js-fin-old">$97</s> <strong class="js-fin-price">$59</strong></small></div>
+      <div class="feat-cta"><a class="feat-btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1"><b style="font-weight:700">Get it · <i class="js-fin-price" style="font-style:normal">$59</i></b> <span aria-hidden="true">&rarr;</span></a><a class="feat-link" href="finish-program/">See the program</a></div>
     </div>
   </aside>
   <section class="hero">
@@ -863,6 +868,16 @@ html { scroll-padding-top: 84px; }
 
   <section class="sec" id="products" style="padding-top:0">
     <div class="wrap">
+      <article class="np reveal-np" id="finish-your-book">
+        <a class="np-cover" href="finish-program/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="finish-program/cover.jpg" width="800" height="800" alt="" loading="lazy"></a>
+        <div class="np-body">
+          <span class="np-tag">New audio program · 6 episodes + workbook</span>
+          <h3>Finish Your Book in 2027</h3>
+          <p>The No-BS 90-Day Battle Plan. From page 11 to THE END. Then a locked, finished manuscript. A daily floor, a spine, a way through the middle, the cut and real readers.</p>
+          <p class="np-price"><s class="js-fin-old">$97</s> <b class="js-fin-price">$59</b> <span class="js-fin-tag">Christmas price until December 25</span></p>
+          <div class="np-cta"><a class="np-btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1"><b style="font-weight:700">Get it · <i class="js-fin-price" style="font-style:normal">$59</i></b> <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="finish-program/#sample">Hear 6 minutes free</a></div>
+        </div>
+      </article>
       <article class="np reveal-np" id="launch-system">
         <a class="np-cover" href="audio-program/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="audio-program/cover.jpg" width="1000" height="1000" alt="" loading="lazy"></a>
         <div class="np-body">
@@ -1374,4 +1389,5 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 Object.keys(map).forEach(function(id){io.observe(document.getElementById(id))});})();
 </script>
 
+<script>(function(){if(new Date()<new Date("2026-12-25T23:59:00+01:00"))return;document.querySelectorAll(".js-fin-price").forEach(function(n){n.textContent="$97";});document.querySelectorAll(".js-fin-old,.js-fin-tag").forEach(function(n){n.style.display="none";});})();</script>
 </body></html>
