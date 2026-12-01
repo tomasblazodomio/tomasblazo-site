@@ -611,8 +611,8 @@ body.is-closed span.js-closed{display:inline}
       <img class="mini-cover" src="book-vault-2027-cover_2.jpg" width="1200" height="1200" alt="" loading="lazy">
       <div class="eyebrow" style="text-align:center">The price only goes up</div>
       <ol class="ladder">
-        <li data-stage="1"><span class="l-dot"></span><b>$97</b><span class="l-txt">VIP for paid subscribers<br><small>December 3 to 4</small></span><span class="l-st"></span></li>
-        <li data-stage="2"><span class="l-dot"></span><b>$127</b><span class="l-txt">Public Christmas price<br><small>until December 15</small></span><span class="l-st"></span></li>
+        <li data-stage="1"><span class="l-dot"></span><b>$97</b><span class="l-txt">Launch price<br><small>until December 4</small></span><span class="l-st"></span></li>
+        <li data-stage="2"><span class="l-dot"></span><b>$127</b><span class="l-txt">Christmas price<br><small>December 5 to 15</small></span><span class="l-st"></span></li>
         <li data-stage="3"><span class="l-dot"></span><b>$147</b><span class="l-txt">Last call<br><small>December 16 to 25</small></span><span class="l-st"></span></li>
         <li class="l-end"><span class="l-dot"></span><b>Closed</b><span class="l-txt">The vault closes<br><small>after December 25</small></span><span class="l-st"></span></li>
       </ol>
@@ -678,7 +678,7 @@ body.is-closed span.js-closed{display:inline}
     </details>
     <details>
       <summary>Is the price going up?</summary>
-      <p>Yes. $127 until December 15, $147 until December 25. After that the vault closes.</p>
+      <p>Yes. $97 until December 4, $127 until December 15, $147 until December 25. After that the vault closes.</p>
     </details>
     </div>
   </div>
@@ -721,7 +721,7 @@ var STAGE = 1;
 var CLOSES_AT = "2026-12-25T23:59:00+01:00";
 var VALUE = 242;
 var TIERS = {
-  1: { price: 97,  until: "December 4",  line: "VIP price for paid subscribers. Goes to $127 on December 4." },
+  1: { price: 97,  until: "December 4",  line: "Launch price. Goes to $127 on December 4." },
   2: { price: 127, until: "December 15", line: "$127 until December 15. Then $147." },
   3: { price: 147, until: "December 25", line: "Last call. The vault closes December 25." }
 };
