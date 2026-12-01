@@ -417,6 +417,27 @@ body.vault-off .js-vault{display:none!important}
 .get li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--rust-hi)}
 .get-wb{border-style:dashed;border-color:rgba(219,163,92,.5);background:rgba(219,163,92,.06)}
 .get-wb b{color:var(--amber)}
+
+/* ===== menu with Audio programs dropdown ===== */
+.nav a.nav-vault{color:#1a1208;background:linear-gradient(135deg,#e8b673,#dba35c);letter-spacing:.06em;text-transform:uppercase;font-size:13px;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 0 18px rgba(219,163,92,.35)}
+.nav a.nav-vault:hover{background:#f0c27f;color:#1a1208}
+.dd{position:relative}
+.dd-btn{font-family:inherit;font-size:14.5px;font-weight:600;color:#e6dccd;background:none;border:0;padding:9px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;line-height:1.2}
+.dd-btn svg{width:12px;height:12px;transition:transform .2s}
+.dd-btn:hover,.dd.open .dd-btn{background:rgba(219,163,92,.14);color:#dba35c}
+.dd.open .dd-btn svg{transform:rotate(180deg)}
+.dd-btn.is-current{background:#b3401f;color:#fff}
+.dd-menu{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);width:330px;background:#221f1c;border:1px solid #3a332c;border-radius:12px;padding:8px;box-shadow:0 18px 44px rgba(0,0,0,.55);display:none;z-index:90;text-align:left}
+.dd-menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.dd.open .dd-menu{display:block}
+@media (hover:hover) and (min-width:641px){.dd:hover .dd-menu{display:block}.dd:hover .dd-btn svg{transform:rotate(180deg)}}
+.nav .dd-menu a{display:block;padding:10px 12px;border-radius:8px;background:none;text-transform:none;letter-spacing:0;font-size:15px}
+.nav .dd-menu a:hover{background:rgba(219,163,92,.1)}
+.nav .dd-menu a[aria-current]{background:rgba(179,64,31,.22)}
+.dd-t{display:block;font-weight:700;color:#eee4d6}
+.dd-s{display:block;font-weight:400;color:#a99c8d;font-size:13px;margin-top:2px}
+.dd-new{font-style:normal;font-family:"IBM Plex Mono","Courier New",monospace;font-size:10px;font-weight:600;background:#dba35c;color:#1a1208;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:2px;letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:640px){.nav{position:relative}.dd{position:static}.dd-menu{left:0;right:0;width:auto;transform:none}.dd-btn{font-size:13.5px;padding:7px 10px}}
 </style>
 </head>
 <body class="promo-on vault-on">
@@ -430,11 +451,19 @@ body.vault-off .js-vault{display:none!important}
   <div class="wrap">
     <a class="brand" href="../">Tomas Blazo</a>
     <nav class="nav" aria-label="Main">
-      <a href="../vault/" class="nav-vault js-vault"><span aria-hidden="true">&#10022;</span> Vault</a>
-      <a href="./" class="nav-new" aria-current="page">Finish your book</a>
-      <a href="../audio-program/">Audio program</a>
-      <a href="../#first-10-pages">First 10 Pages</a>
+      <a href="../vault/" class="nav-vault"><span aria-hidden="true">&#10022;</span> Christmas Vault</a>
+      <div class="dd js-dd">
+        <button type="button" class="dd-btn is-current" aria-expanded="false" aria-haspopup="true">Audio programs <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+        <div class="dd-menu">
+          <a href="../finish-program/" aria-current="page"><span class="dd-t">Finish Your Book in 2027<i class="dd-new">New</i></span><span class="dd-s">From page 11 to THE END in 90 days</span></a>
+          <a href="../#first-10-pages"><span class="dd-t">The First 10 Pages</span><span class="dd-s">An opening a stranger can't stop reading</span></a>
+          <a href="../audio-program/"><span class="dd-t">The Tiny-Audience Book Launch System</span><span class="dd-s">Sell your book without 50,000 followers</span></a>
+        </div>
+      </div>
+      <a href="../#ebook">Ebook</a>
       <a href="../#about">About</a>
+      <a href="../#terms">FAQ</a>
+      <a href="https://tomasblazo.substack.com/" target="_blank" rel="noopener">Blog<span aria-hidden="true">&nbsp;&#8599;</span></a>
       <a href="../#work" class="nav-cta">Work with me</a>
     </nav>
   </div>
@@ -538,8 +567,8 @@ body.vault-off .js-vault{display:none!important}
     <div class="eyebrow reveal">Look inside</div>
     <h2 class="reveal">2 pages from the workbook.</h2>
     <div class="samples">
-      <figure class="reveal"><img src="../vault/sample-battle-grid-03.jpg" width="900" height="1274" alt="Worksheet 01: The 90-Day Battle Grid" loading="lazy"><figcaption><b>Worksheet 01</b> The 90-Day Battle Grid. 78 writing days, one box at a time.</figcaption></figure>
-      <figure class="reveal d1"><img src="../vault/sample-lock-certificate-13.jpg" width="900" height="1274" alt="Worksheet 05: Manuscript Lock-In Certificate" loading="lazy"><figcaption><b>Worksheet 05</b> The Manuscript Lock-In Certificate. Finished beats perfect.</figcaption></figure>
+      <figure class="reveal"><img src="../vault/sample-battle-grid-03_1.jpg" width="900" height="1274" alt="Worksheet 01: The 90-Day Battle Grid" loading="lazy"><figcaption><b>Worksheet 01</b> The 90-Day Battle Grid. 78 writing days, one box at a time.</figcaption></figure>
+      <figure class="reveal d1"><img src="../vault/sample-lock-certificate-13_1.jpg" width="900" height="1274" alt="Worksheet 05: Manuscript Lock-In Certificate" loading="lazy"><figcaption><b>Worksheet 05</b> The Manuscript Lock-In Certificate. Finished beats perfect.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -558,7 +587,7 @@ body.vault-off .js-vault{display:none!important}
       <div class="stats reveal">
         <div><b>15</b><span>years in publishing</span></div>
         <div><b>8</b><span>books of my own</span></div>
-        <div><b>2,700+</b><span>subscribers on Substack</span></div>
+        <div><b>2,800+</b><span>subscribers on Substack</span></div>
       </div>
     </div>
   </div>
@@ -667,7 +696,7 @@ body.vault-off .js-vault{display:none!important}
 <div class="sticky js-sticky" aria-hidden="true">
   <div class="wrap">
     <div class="t"><b>Finish Your Book in 2027</b><br><span><s class="js-promo">$97</s> $<span class="js-price">59</span><span class="js-promo"> until Dec 25</span></span></div>
-    <a class="btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1" tabindex="-1">Get it · $<span class="js-price">59</span></a>
+    <a class="btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1" tabindex="-1"><span>Get it · $<span class="js-price">59</span></span></a>
   </div>
 </div>
 
@@ -787,5 +816,12 @@ var VAULT_ENDS = "2026-12-25T23:59:00+01:00";
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 })();
 </script>
+<script>(function(){
+document.querySelectorAll('.js-dd').forEach(function(dd){var b=dd.querySelector('.dd-btn');
+b.addEventListener('click',function(e){e.stopPropagation();var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});});
+document.addEventListener('click',function(e){document.querySelectorAll('.js-dd.open').forEach(function(dd){if(!dd.contains(e.target)){dd.classList.remove('open');dd.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.js-dd.open').forEach(function(dd){dd.classList.remove('open');});});
+if(new Date()>=new Date("2026-12-25T23:59:00+01:00"))document.querySelectorAll('.nav .nav-vault').forEach(function(a){a.style.display='none';});
+})();</script>
 </body>
 </html>
