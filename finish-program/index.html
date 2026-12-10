@@ -456,11 +456,17 @@ body.vault-off .js-vault{display:none!important}
         <button type="button" class="dd-btn is-current" aria-expanded="false" aria-haspopup="true">Audio programs <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
         <div class="dd-menu">
           <a href="../finish-program/" aria-current="page"><span class="dd-t">Finish Your Book in 2027<i class="dd-new">New</i></span><span class="dd-s">From page 11 to THE END in 90 days</span></a>
-          <a href="../#first-10-pages"><span class="dd-t">The First 10 Pages</span><span class="dd-s">An opening a stranger can't stop reading</span></a>
+          <a href="../first-10-pages/"><span class="dd-t">The First 10 Pages</span><span class="dd-s">An opening a stranger can't stop reading</span></a>
           <a href="../audio-program/"><span class="dd-t">The Tiny-Audience Book Launch System</span><span class="dd-s">Sell your book without 50,000 followers</span></a>
         </div>
       </div>
-      <a href="../#ebook">Ebook</a>
+      <div class="dd js-dd">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true">Ebooks <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+        <div class="dd-menu">
+          <a href="../ebooks/#hardest-part"><span class="dd-t">The Hardest Part of Writing</span><span class="dd-s">10 problems every writer has, and the fix</span></a>
+          <a href="../ebooks/"><span class="dd-t">All ebooks</span><span class="dd-s">PDF · instant download</span></a>
+        </div>
+      </div>
       <a href="../#about">About</a>
       <a href="../#terms">FAQ</a>
       <a href="https://tomasblazo.substack.com/" target="_blank" rel="noopener">Blog<span aria-hidden="true">&nbsp;&#8599;</span></a>
@@ -587,7 +593,7 @@ body.vault-off .js-vault{display:none!important}
       <div class="stats reveal">
         <div><b>15</b><span>years in publishing</span></div>
         <div><b>8</b><span>books of my own</span></div>
-        <div><b>2,800+</b><span>subscribers on Substack</span></div>
+        <div><b>3,100+</b><span>subscribers on Substack</span></div>
       </div>
     </div>
   </div>
@@ -817,10 +823,12 @@ var VAULT_ENDS = "2026-12-25T23:59:00+01:00";
 })();
 </script>
 <script>(function(){
-document.querySelectorAll('.js-dd').forEach(function(dd){var b=dd.querySelector('.dd-btn');
-b.addEventListener('click',function(e){e.stopPropagation();var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});});
-document.addEventListener('click',function(e){document.querySelectorAll('.js-dd.open').forEach(function(dd){if(!dd.contains(e.target)){dd.classList.remove('open');dd.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.js-dd.open').forEach(function(dd){dd.classList.remove('open');});});
+var dds=document.querySelectorAll('.js-dd');
+function closeAll(except){dds.forEach(function(dd){if(dd!==except){dd.classList.remove('open');dd.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});}
+dds.forEach(function(dd){var b=dd.querySelector('.dd-btn');
+b.addEventListener('click',function(e){e.stopPropagation();closeAll(dd);var o=dd.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});});
+document.addEventListener('click',function(e){dds.forEach(function(dd){if(!dd.contains(e.target)){dd.classList.remove('open');dd.querySelector('.dd-btn').setAttribute('aria-expanded','false');}});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});
 if(new Date()>=new Date("2026-12-25T23:59:00+01:00"))document.querySelectorAll('.nav .nav-vault').forEach(function(a){a.style.display='none';});
 })();</script>
 </body>
