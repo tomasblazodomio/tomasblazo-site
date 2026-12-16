@@ -179,6 +179,7 @@ header{height:59px}.intro{padding:25px 0 21px}.intro p{font-size:16px}.intro h1{
 
 
 .intro h1{font-size:clamp(42px,5.75vw,84px);text-wrap:balance;letter-spacing:-.055em;line-height:1.04}.intro h1 em{white-space:nowrap}.intro p{max-width:660px;text-wrap:balance}@media(max-width:850px){.intro h1{font-size:clamp(33px,10.5vw,63px)}.intro h1 em{display:block}.intro p{max-width:510px}}
+.sharebox{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px;margin:22px auto 0;font-size:15px}.sharebox .btn{background:var(--red)}.sharebox .btn:hover{background:#7f2a1c}.sharebox a{font-weight:600}.final .sharebox{justify-content:flex-start;border-top:1px solid var(--line);padding-top:16px;margin-top:18px}#shared{flex-basis:100%;text-align:center;min-height:1em}.final #shared{text-align:left}
 </style>
 </head>
 <body>
@@ -299,6 +300,9 @@ const qnotes={
  ['Keep those numbers. New traffic can behave differently, but at least you have something to compare.','Test the checkout on a phone. Make sure readers can find the price and the sample before you rewrite the entire description.','Keep a separate count of people who wanted news and people who paid. A signup and a sale answer different questions.'],
  ['Set a limit for the test while you’re calm. The wrong time to pick a limit is 5 minutes after the first click.','Find what actually lands in your account for each format. A paperback and an ebook can have very different margins.','Keep the money. Try a sample exchange with a newsletter that reaches readers in your genre.']
  ]};
+const SHARE={title:'What Should I Do With My Book?',text:'Free games for writers from a former publisher. Make the call, see what it costs, leave with a plan.',url:'https://work.tomasblazo.com/my-book/'};
+const shareRow=(lead)=>'<div class="sharebox">'+(lead?'<span class="small">'+lead+'</span>':'')+'<button class="btn" data-do="share">Share with a writer'+arr+'</button><a href="mailto:?subject='+encodeURIComponent('Free games for writers')+'&body='+encodeURIComponent(SHARE.text+'\n\n'+SHARE.url)+'">Email it</a><a href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(SHARE.url)+'" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?text='+encodeURIComponent(SHARE.text)+'&url='+encodeURIComponent(SHARE.url)+'" target="_blank" rel="noopener">X</a><button class="textBtn" data-do="copy">Copy link</button><p class="small" id="shared" role="status"></p></div>';
+function doShare(copyOnly){const done=t=>{const s=document.getElementById('shared');if(s)s.textContent=t};if(!copyOnly&&navigator.share){navigator.share(SHARE).catch(()=>{});return}if(navigator.clipboard){navigator.clipboard.writeText(SHARE.url).then(()=>done('Link copied. Paste it to a writer who needs it.'),()=>done(SHARE.url))}else done(SHARE.url)}
 function show(html,focus=true){
  stage.innerHTML=html;const h=stage.querySelector('h1');
  if(h&&focus){h.tabIndex=-1;h.focus({preventScroll:true});window.scrollTo(0,0)}
@@ -306,7 +310,7 @@ function show(html,focus=true){
 function home(){
  document.title="What Should I Do With My Book? | Tomas Blazo";
  g=null;
- show('<section class="intro"><h1>What Should I Do <em>With My Book?</em></h1><p>Free games from a former publisher. Make the call, see what it costs, leave with a plan.</p></section><section aria-label="Choose a game" class="cards">'+games.map((item,i)=>'<button class="card" data-do="'+item.key+'" style="--accent:'+colors[i]+'"><span class="art">'+svg(i)+'<span class="num">0'+(i+1)+'</span></span><span class="cardBody"><h2>'+menu[i][0]+'</h2><p>'+menu[i][1]+'</p><span class="ct">'+(finished[item.key]?'Play again':menu[i][2])+arr+'</span></span></button>').join('')+'</section><div class="ribbon">No email required. Sometimes my advice is to keep your money.</div>');
+ show('<section class="intro"><h1>What Should I Do <em>With My Book?</em></h1><p>Free games from a former publisher. Make the call, see what it costs, leave with a plan.</p></section><section aria-label="Choose a game" class="cards">'+games.map((item,i)=>'<button class="card" data-do="'+item.key+'" style="--accent:'+colors[i]+'"><span class="art">'+svg(i)+'<span class="num">0'+(i+1)+'</span></span><span class="cardBody"><h2>'+menu[i][0]+'</h2><p>'+menu[i][1]+'</p><span class="ct">'+(finished[item.key]?'Play again':menu[i][2])+arr+'</span></span></button>').join('')+'</section><div class="ribbon">No email required. Sometimes my advice is to keep your money.</div>'+shareRow('Know a writer stuck on one of these?'));
 }
 function start(key){g=games.find(x=>x.key===key);if(!g)return home();stage.style.setProperty('--tone',g.color);phase=0;a=[];moves=[];knobs=g.key==='marketing'?[40,4,3]:[600,300,100,4];played=false;render()}
 function bar(){
@@ -442,7 +446,7 @@ function plan(){
  const link=v?'<section class="box endcap"><span class="tiny">Optional help from Tomas</span><h2>'+v[0]+'</h2><p>'+v[1]+'</p><a class="btn" target="_blank" rel="noopener" href="'+offerURL(v,r.id)+'">'+v[2]+' ↗</a></section>':'<section class="box"><span class="tiny">My advice on money</span><h2>Start with the free test.</h2><p>I wouldn’t sell you one of my programs for this step. See what you learn first.</p></section>';
  const recap=a.map((j,i)=>'<li><strong>'+g.qs[i][0]+'</strong><br>'+g.qs[i][2][j]+'<p class="small">'+qnotes[g.key][i][j]+'</p></li>').join('');
  finished[g.key]=true;
- return bar()+'<section class="final"><div class="tiny">'+menu[games.indexOf(g)][0]+'</div><h1>'+r.title+'</h1><p class="lead">'+r.why+'</p><div class="results"><div><section class="box tinted"><span class="tiny">01 · Your next move</span><h2>Start here</h2><p>'+r.task+'</p></section><section class="box"><span class="tiny">02 · Follow up</span><h2>'+f[0]+'</h2><p>'+f[1]+'</p></section></div><div><section class="box"><span class="tiny">A line to borrow</span><p class="tape">'+f[2]+'</p></section>'+link+'</div></div><div class="tools">'+btn('save','Save my plan')+txt('print','Print or save as PDF')+txt('own','Change my answers')+txt('home','All games')+'</div><p role="status" id="saved" class="small"></p><details><summary>My 4 answers and editorial notes</summary><ol>'+recap+'</ol></details>'+(played?'<details><summary>My practice round with The Spare Key</summary><p>'+replayNote()+'</p><p class="small">This was a fictional exercise. Your own answers determined your plan.</p></details>':'')+'<p class="small">This guide uses the answers you chose. I haven’t read your manuscript.</p></section>';
+ return bar()+'<section class="final"><div class="tiny">'+menu[games.indexOf(g)][0]+'</div><h1>'+r.title+'</h1><p class="lead">'+r.why+'</p><div class="results"><div><section class="box tinted"><span class="tiny">01 · Your next move</span><h2>Start here</h2><p>'+r.task+'</p></section><section class="box"><span class="tiny">02 · Follow up</span><h2>'+f[0]+'</h2><p>'+f[1]+'</p></section></div><div><section class="box"><span class="tiny">A line to borrow</span><p class="tape">'+f[2]+'</p></section>'+link+'</div></div><div class="tools">'+btn('save','Save my plan')+txt('print','Print or save as PDF')+txt('own','Change my answers')+txt('home','All games')+'</div><p role="status" id="saved" class="small"></p><details><summary>My 4 answers and editorial notes</summary><ol>'+recap+'</ol></details>'+(played?'<details><summary>My practice round with The Spare Key</summary><p>'+replayNote()+'</p><p class="small">This was a fictional exercise. Your own answers determined your plan.</p></details>':'')+'<p class="small">This guide uses the answers you chose. I haven’t read your manuscript.</p>'+shareRow('Know a writer facing the same decision? Send them the games.')+'</section>';
 }
 function save(){
  const r=reportData(),v=r.res;
@@ -479,6 +483,8 @@ document.addEventListener('click',ev=>{
  case 'own':phase=2;render();break;
  case 'print':window.print();break;
  case 'save':save();break;
+ case 'share':doShare(false);break;
+ case 'copy':doShare(true);break;
  default:navigate(d.do)
  }
 });
