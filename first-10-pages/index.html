@@ -15,13 +15,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&display=swap" rel="stylesheet">
 
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-53C9VGCB');</script>
-<!-- End Google Tag Manager -->
+<!-- Cookie consent: Google Tag Manager (GA4, Clarity) and Meta Pixel load only after Accept -->
+<script>
+(function(){
+var K='tb_consent_v1',c=null;try{c=localStorage.getItem(K)}catch(e){}
+function load(){if(window.__tbLoaded)return;window.__tbLoaded=1;
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-53C9VGCB');
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','3124225481112968');fbq('track','PageView');}
+function save(v){try{localStorage.setItem(K,v)}catch(e){}var old=c;c=v;hide();if(v==='yes')load();else if(old==='yes')location.reload();}
+function hide(){var b=document.getElementById('tb-cookie');if(b)b.remove();}
+function show(){hide();var b=document.createElement('div');b.id='tb-cookie';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookie choice');
+b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:620px;margin:0 auto;background:#1c1a18;color:#eee4d6;border:1px solid #3a332c;border-radius:6px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font:15px/1.45 Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)';
+var home=location.pathname.split('/').filter(Boolean).length?'../':'';
+b.innerHTML='<span style="flex:1 1 260px">I use cookies to see which pages help writers and whether my ads work. Your choice.</span><span style="display:flex;gap:8px;align-items:center"><button type="button" data-c="yes" style="background:#dba35c;color:#1a1208;border:0;border-radius:4px;padding:9px 16px;font:700 14px Arial,sans-serif;cursor:pointer">Accept</button><button type="button" data-c="no" style="background:transparent;color:#eee4d6;border:1px solid #7a6e60;border-radius:4px;padding:8px 14px;font:700 14px Arial,sans-serif;cursor:pointer">Decline</button><a href="'+home+'#legal-privacy" style="color:#a99c8d;font-size:13px;margin-left:4px">Privacy</a></span>';
+b.addEventListener('click',function(e){var t=e.target.closest('[data-c]');if(t)save(t.getAttribute('data-c'));});document.body.appendChild(b);}
+window.tbCookieSettings=show;
+if(c==='yes')load();
+function ready(){if(!c)show();var f=document.querySelector('footer');if(f&&!document.getElementById('tb-cookie-link')){var a=document.createElement('a');a.id='tb-cookie-link';a.href='#';a.textContent='Cookie settings';a.style.cssText='font-size:13px;opacity:.85;margin-left:14px';a.addEventListener('click',function(e){e.preventDefault();show()});var l=f.querySelector('.links')||f;l.appendChild(a);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+})();
+</script>
 
 <style>
 :root{
@@ -441,9 +455,6 @@ body.vault-off .js-vault{display:none!important}
 </style>
 </head>
 <body class="promo-off vault-on">
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53C9VGCB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
 <header class="top">
   <div class="wrap">

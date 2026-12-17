@@ -530,7 +530,28 @@ html { scroll-padding-top: 84px; }
 .dd-new{font-style:normal;font-family:"IBM Plex Mono","Courier New",monospace;font-size:10px;font-weight:600;background:#dba35c;color:#1a1208;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:2px;letter-spacing:.1em;text-transform:uppercase}
 @media (max-width:640px){.nav{position:relative}.dd{position:static}.dd-menu{left:0;right:0;width:auto;transform:none}.dd-btn{font-size:13.5px;padding:7px 10px}}
 .nav-free{position:relative}.nav-free i{font-style:normal;font-family:"IBM Plex Mono","Courier New",monospace;font-size:10px;font-weight:600;background:#dba35c;color:#1a1208;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:2px;letter-spacing:.1em;text-transform:uppercase}
-</style></head><body>
+</style><!-- Cookie consent: Google Tag Manager (GA4, Clarity) and Meta Pixel load only after Accept -->
+<script>
+(function(){
+var K='tb_consent_v1',c=null;try{c=localStorage.getItem(K)}catch(e){}
+function load(){if(window.__tbLoaded)return;window.__tbLoaded=1;
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-53C9VGCB');
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','3124225481112968');fbq('track','PageView');}
+function save(v){try{localStorage.setItem(K,v)}catch(e){}var old=c;c=v;hide();if(v==='yes')load();else if(old==='yes')location.reload();}
+function hide(){var b=document.getElementById('tb-cookie');if(b)b.remove();}
+function show(){hide();var b=document.createElement('div');b.id='tb-cookie';b.setAttribute('role','dialog');b.setAttribute('aria-label','Cookie choice');
+b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:620px;margin:0 auto;background:#1c1a18;color:#eee4d6;border:1px solid #3a332c;border-radius:6px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font:15px/1.45 Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)';
+var home=location.pathname.split('/').filter(Boolean).length?'../':'';
+b.innerHTML='<span style="flex:1 1 260px">I use cookies to see which pages help writers and whether my ads work. Your choice.</span><span style="display:flex;gap:8px;align-items:center"><button type="button" data-c="yes" style="background:#dba35c;color:#1a1208;border:0;border-radius:4px;padding:9px 16px;font:700 14px Arial,sans-serif;cursor:pointer">Accept</button><button type="button" data-c="no" style="background:transparent;color:#eee4d6;border:1px solid #7a6e60;border-radius:4px;padding:8px 14px;font:700 14px Arial,sans-serif;cursor:pointer">Decline</button><a href="'+home+'#legal-privacy" style="color:#a99c8d;font-size:13px;margin-left:4px">Privacy</a></span>';
+b.addEventListener('click',function(e){var t=e.target.closest('[data-c]');if(t)save(t.getAttribute('data-c'));});document.body.appendChild(b);}
+window.tbCookieSettings=show;
+if(c==='yes')load();
+function ready(){if(!c)show();var f=document.querySelector('footer');if(f&&!document.getElementById('tb-cookie-link')){var a=document.createElement('a');a.id='tb-cookie-link';a.href='#';a.textContent='Cookie settings';a.style.cssText='font-size:13px;opacity:.85;margin-left:14px';a.addEventListener('click',function(e){e.preventDefault();show()});var l=f.querySelector('.links')||f;l.appendChild(a);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+})();
+</script>
+</head><body>
 
 <header class="top">
   <div class="wrap">
@@ -1155,9 +1176,17 @@ html { scroll-padding-top: 84px; }
             <h4>How long I keep it</h4>
             <p>Waitlist emails until a place opens or you ask me to remove you. Accounting records as long as Czech law requires. Your manuscripts as described under Confidentiality. Other messages only as long as needed.</p>
             <h4>Who else sees it</h4>
-            <p>Only the providers needed to run this: the payment provider, the form provider (FormSubmit), the website host and my accountant. I do not sell your data. Some providers may process data outside the EU under standard legal safeguards.</p>
-            <h4>Cookies and fonts</h4>
-            <p>This website does not use cookies or tracking tools. It loads fonts from Google Fonts, so your browser connects to Google servers to get them.</p>
+            <p>Only the providers needed to run this: the payment provider, the form provider (FormSubmit), the website host, my accountant and, if you allow it, the analytics and advertising tools listed below. I do not sell your data. Some providers may process data outside the EU under standard legal safeguards.</p>
+            <h4>Cookies, analytics and fonts</h4>
+            <p>When you first visit, I ask whether you allow analytics and advertising cookies. If you click Decline, none of the tools below run. You can change your choice at any time with the "Cookie settings" link at the bottom of every page.</p>
+            <p>If you click Accept, this website uses:</p>
+            <ul>
+              <li>Google Analytics (Google), to count visits and see which pages people read.</li>
+              <li>Microsoft Clarity (Microsoft), to see how people use the pages, for example where they click and scroll. It does not record what you type into forms.</li>
+              <li>Meta Pixel (Meta), to measure whether my ads on Facebook and Instagram bring visitors and sales, and to show my ads to people who visited this site.</li>
+            </ul>
+            <p>These are loaded through Google Tag Manager. I use the results only to improve this website and my ads. I do not sell them.</p>
+            <p>The website also loads fonts from Google Fonts, so your browser connects to Google servers to get them. This happens without cookies.</p>
             <h4>Your rights</h4>
             <p>You can ask for access to your data, correction, deletion, restriction, a copy, or object to its use. Write to tomas@tomasblazo.com. You can also complain to the Czech Office for Personal Data Protection (Úřad pro ochranu osobních údajů, www.uoou.gov.cz).</p>
           </div>
