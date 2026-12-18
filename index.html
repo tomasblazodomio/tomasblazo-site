@@ -797,7 +797,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         </article>
       </div>
       <p class="fineprint">All prices are in US dollars.</p>
-      <p class="fineprint"><b>After you order, I contact you within 24 hours</b> with the details of how we work together.</p>
+      <p class="fineprint"><b>Thank you, your order is registered.</b> I get back to you within a few minutes with the details of how we work together.</p>
 
       <p class="group-label gap-top mono">Full for this year</p>
       <div class="tiles two">
@@ -901,11 +901,11 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <ol class="steps five">
         <li>
           <h3>Choose and order</h3>
-          <p>Leave your name and email. I write back within 24 hours with the payment details. All prices are in US dollars. The yearly programs can be paid in 2 parts.</p>
+          <p>Leave your name and email. I get back to you within a few minutes with the payment details. All prices are in US dollars. The yearly programs can be paid in 2 parts.</p>
         </li>
         <li>
           <h3>I contact you</h3>
-          <p>Within 24 hours of your order I write to you personally with the specifics of how we work together.</p>
+          <p>Within a few minutes of your order I write to you personally with the specifics of how we work together.</p>
         </li>
         <li>
           <h3>We sign confidentiality</h3>
@@ -1073,7 +1073,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         </details>
         <details>
           <summary>How do payments work?</summary>
-          <p>Ebooks and audio programs you pay right away and download instantly. For the written programs you send an order request here, I email you the payment details within 24 hours and the work starts when your payment arrives. All prices are in US dollars.</p>
+          <p>Ebooks and audio programs you pay right away and download instantly. For the written programs you send an order request here, I email you the payment details within a few minutes and the work starts when your payment arrives. All prices are in US dollars.</p>
         </details>
         <details>
           <summary>How does the waitlist work?</summary>
@@ -1213,7 +1213,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <button type="button" class="od-close" aria-label="Close">&times;</button>
   <p class="eyebrow mono" style="margin-bottom:10px" id="od-eyebrow">Order request</p>
   <h2 id="od-title">Order: <span id="od-prog"></span></h2>
-  <p id="od-intro">Tell me where to reach you. I write to you within 24 hours and send you the payment details. The work starts when your payment arrives.</p>
+  <p id="od-intro">Tell me where to reach you. I get back to you within a few minutes with the payment details. The work starts when your payment arrives.</p>
   <form id="order-form" novalidate>
     <div><label for="od-name">Your name</label><input id="od-name" name="name" type="text" autocomplete="name" required></div>
     <div><label for="od-email">Your email</label><input id="od-email" name="email" type="email" autocomplete="email" required placeholder="you@email.com"></div>
@@ -1293,13 +1293,13 @@ var CONFIG = {
         eb.textContent = 'Before you pay';
         intro.textContent = current.isEbook
           ? 'Tell me where to send the PDF. Next you pay by card or PayPal on a secure PayPal page. After your payment arrives I send the ebook to your email within 12 hours.'
-          : 'Tell me where to reach you. After you pay, I write to you within 24 hours to start. The payment page comes next.';
+          : 'Tell me where to reach you. After you pay, I get back to you within a few minutes to start. The payment page comes next.';
         obtn.textContent = 'Continue to payment (' + current.price + ')';
       } else {
         eb.textContent = 'Order request';
         intro.textContent = current.isEbook
           ? 'Tell me where to send it. I email you where to pay, and after your payment arrives I send the PDF to your email within 12 hours.'
-          : 'Tell me where to reach you. I write to you within 24 hours and send you the payment details. The work starts when your payment arrives.';
+          : 'Tell me where to reach you. I get back to you within a few minutes with the payment details. The work starts when your payment arrives.';
         obtn.textContent = 'Send order request (' + current.price + ')';
       }
       document.getElementById('od-prog').textContent = prog;
@@ -1343,7 +1343,7 @@ var CONFIG = {
           if (!r.ok) { throw new Error('bad status'); }
           if (current.link) { next(); return; }
           done = true;
-          osay('Got it. I will email you within 24 hours with the payment details. Check your spam folder if you do not see it.', 'ok');
+          osay('Thank you, your order is registered. I will get back to you within a few minutes with the details. Check your spam folder if you do not see it.', 'ok');
           obtn.textContent = 'Sent';
         })
         .catch(function () {
