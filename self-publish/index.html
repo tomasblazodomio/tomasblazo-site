@@ -505,6 +505,7 @@ body.vault-off .js-vault{display:none!important}
           <a href="../finish-program/"><span class="dd-t">Finish Your Book in 2027</span><span class="dd-s">From page 11 to THE END in 90 days</span></a>
           <a href="../first-10-pages/"><span class="dd-t">The First 10 Pages</span><span class="dd-s">An opening a stranger can't stop reading</span></a>
           <a href="../audio-program/"><span class="dd-t">The Tiny-Audience Book Launch System</span><span class="dd-s">Sell your book without 50,000 followers</span></a>
+          <a class="dd-all" href="../programs/">All audio programs and ebooks &rarr;</a>
         </div>
       </div>
       <div class="dd js-dd">
@@ -920,5 +921,24 @@ document.addEventListener('click',function(e){dds.forEach(function(dd){if(!dd.co
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});
 if(new Date()>=new Date("2026-12-25T23:59:00+01:00"))document.querySelectorAll('.nav .nav-vault').forEach(function(a){a.style.display='none';});
 })();</script>
+<style id="tb-m">
+.tb-burger{display:none}
+.dd-all{border-top:1px solid rgba(255,255,255,.08);margin-top:4px;padding-top:12px!important;color:#dba35c!important;font-weight:700}
+@media (max-width:640px){
+ header.top .wrap{flex-wrap:nowrap!important;align-items:center}
+ .tb-burger{display:inline-flex;align-items:center;gap:8px;margin-left:auto;background:transparent;border:1px solid #4a4036;color:#eee4d6;border-radius:999px;padding:8px 16px;font:600 15px Arial,sans-serif;cursor:pointer}
+ header.top .nav{display:none!important}
+ header.top.tb-open .wrap{flex-wrap:wrap!important}
+ header.top.tb-open .nav{display:flex!important;flex-direction:column;align-items:stretch;width:100%;gap:4px;padding:12px 0 6px}
+ header.top.tb-open .nav > a,header.top.tb-open .dd-btn{text-align:left;font-size:16px!important;padding:11px 14px!important}
+ header.top.tb-open .nav-cta{text-align:center!important}
+ .hero .cover-stage{order:0!important}
+ .hero .cover-wrap{width:min(230px,62%)!important}
+ .hero .hero-grid{gap:30px!important}
+ #tb-vbar{font-size:11px!important;padding:6px 10px!important;letter-spacing:.03em!important}
+ #tb-cookie{font-size:14px!important;padding:12px 14px!important;bottom:8px!important;left:8px!important;right:8px!important;gap:10px!important}
+}
+</style>
+<script>(function(){var h=document.querySelector('header.top');if(!h||h.querySelector('.tb-burger'))return;var n=h.querySelector('.nav');if(!n)return;var w=n.parentNode;var b=document.createElement('button');b.type='button';b.className='tb-burger';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Menu');b.innerHTML='Menu <span aria-hidden="true">&#9776;</span>';b.addEventListener('click',function(){var o=h.classList.toggle('tb-open');b.setAttribute('aria-expanded',o?'true':'false')});w.insertBefore(b,n);})();</script>
 </body>
 </html>

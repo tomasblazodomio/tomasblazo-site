@@ -529,6 +529,12 @@ html { scroll-padding-top: 84px; }
 .dd-s{display:block;font-weight:400;color:#a99c8d;font-size:13px;margin-top:2px}
 .dd-new{font-style:normal;font-family:"IBM Plex Mono","Courier New",monospace;font-size:10px;font-weight:600;background:#dba35c;color:#1a1208;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:2px;letter-spacing:.1em;text-transform:uppercase}
 @media (max-width:640px){.nav{position:relative}.dd{position:static}.dd-menu{left:0;right:0;width:auto;transform:none}.dd-btn{font-size:13.5px;padding:7px 10px}}
+.tb-all{display:block;margin-top:22px;padding:26px 28px;border:1px dashed #dba35c;border-radius:12px;color:#eee4d6;text-decoration:none;background:rgba(219,163,92,.05);transition:background .2s,transform .2s}
+.tb-all:hover{background:rgba(219,163,92,.1);transform:translateY(-2px)}
+.tb-all b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:6px 0 8px}
+.tb-all span{color:#a99c8d;display:block}
+.tb-all .tb-all-k{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#dba35c}
+.tb-all em{display:inline-block;margin-top:12px;font-style:normal;font-weight:700;color:#dba35c}
 .tb-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
 .tb-tool{display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid #dba35c;border-radius:10px;background:linear-gradient(180deg,rgba(219,163,92,.10),rgba(219,163,92,.02));color:#eee4d6;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .tb-tool:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.45)}
@@ -574,6 +580,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <a href="finish-program/"><span class="dd-t">Finish Your Book in 2027</span><span class="dd-s">From page 11 to THE END in 90 days</span></a>
           <a href="first-10-pages/"><span class="dd-t">The First 10 Pages</span><span class="dd-s">An opening a stranger can't stop reading</span></a>
           <a href="audio-program/"><span class="dd-t">The Tiny-Audience Book Launch System</span><span class="dd-s">Sell your book without 50,000 followers</span></a>
+          <a class="dd-all" href="programs/">All audio programs and ebooks &rarr;</a>
         </div>
       </div>
       <div class="dd js-dd">
@@ -958,36 +965,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <div class="np-cta"><a class="np-btn" href="self-publish/"><b style="font-weight:700">See the course</b> <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="self-publish/#sample">Hear 6 minutes free</a></div>
         </div>
       </article>
-      <article class="np reveal-np" id="finish-your-book">
-        <a class="np-cover" href="finish-program/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="finish-program/cover.jpg" width="800" height="800" alt="" loading="lazy"></a>
-        <div class="np-body">
-          <span class="np-tag">New audio program · 6 episodes + workbook</span>
-          <h3>Finish Your Book in 2027</h3>
-          <p>The No-BS 90-Day Battle Plan. From page 11 to THE END. Then a locked, finished manuscript. A daily floor, a spine, a way through the middle, the cut and real readers.</p>
-          <p class="np-price"><s class="js-fin-old">$97</s> <b class="js-fin-price">$59</b> <span class="js-fin-tag">Christmas price until December 25</span></p>
-          <div class="np-cta"><a class="np-btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1"><b style="font-weight:700">Get it · <i class="js-fin-price" style="font-style:normal">$59</i></b> <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="finish-program/#sample">Hear 6 minutes free</a></div>
-        </div>
-      </article>
-      <article class="np reveal-np" id="launch-system">
-        <a class="np-cover" href="audio-program/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="audio-program/cover.jpg" width="1000" height="1000" alt="" loading="lazy"></a>
-        <div class="np-body">
-          <span class="np-tag">Audio course · 10 episodes</span>
-          <h3>The Tiny-Audience Book Launch System</h3>
-          <p>Your book isn't bad. Nobody saw it. How to package, pitch and sell your book when you don't have 50,000 followers... and never will. 10 audio episodes, 1 PDF workbook, instant access.</p>
-          <p class="np-price"><b>$79</b> · instant access</p>
-          <div class="np-cta"><a class="np-btn" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=vLGjA&amp;qty%5BvLGjA%5D=1">Get instant access · $79 <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="audio-program/">See the course</a><a class="np-link" href="audio-program/#sample">Hear 2 minutes free</a></div>
-        </div>
-      </article>
-      <article class="np reveal-np" id="ebook" style="scroll-margin-top:20px">
-        <a class="np-cover" href="ebooks/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="ebooks/first-10-pages-ebook-cover.jpg" width="900" height="1147" alt="" loading="lazy"></a>
-        <div class="np-body">
-          <span class="np-tag">Ebooks · PDF · instant download</span>
-          <h3>Ebooks for writers</h3>
-          <p>Short books, no fluff. <b>The First 10 Pages</b>: how to write the opening of your book so a stranger can't stop reading. <b>The Hardest Part of Writing</b>: the 10 problems writers told me hurt the most, and how to fix every one. Free sample pages for both.</p>
-          <p class="np-price">The Hardest Part of Writing is free with a paid <a href="https://tomasblazo.substack.com/subscribe" target="_blank" rel="noopener">Substack</a> subscription.</p>
-          <div class="np-cta"><a class="np-btn" href="ebooks/">See the ebooks <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="ebooks/#first-10-pages">The First 10 Pages ebook</a><a class="np-link" href="ebooks/#hardest-part">The Hardest Part of Writing</a></div>
-        </div>
-      </article>
+      <a class="tb-all" href="programs/">
+        <span class="tb-all-k">Audio programs &middot; Ebooks</span>
+        <b>Discover all my audio programs and ebooks</b>
+        <span>Finish your book, write an opening a stranger can't stop reading, launch without 50,000 followers. Find the one that fits where you are.</span>
+        <em>See all programs &rarr;</em>
+      </a>
     </div>
   </section>
 
@@ -1465,4 +1448,23 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(nul
 if(new Date()>=new Date("2026-12-25T23:59:00+01:00"))document.querySelectorAll('.nav .nav-vault').forEach(function(a){a.style.display='none';});
 })();</script>
 <script>(function(){if(new Date()>=new Date("2026-12-26T23:59:00+01:00")){document.querySelectorAll('.js-sp-old,.js-sp-tag').forEach(function(n){n.style.display='none';});document.querySelectorAll('.js-sp-price').forEach(function(n){n.textContent='$97';});}})();</script>
+<style id="tb-m">
+.tb-burger{display:none}
+.dd-all{border-top:1px solid rgba(255,255,255,.08);margin-top:4px;padding-top:12px!important;color:#dba35c!important;font-weight:700}
+@media (max-width:640px){
+ header.top .wrap{flex-wrap:nowrap!important;align-items:center}
+ .tb-burger{display:inline-flex;align-items:center;gap:8px;margin-left:auto;background:transparent;border:1px solid #4a4036;color:#eee4d6;border-radius:999px;padding:8px 16px;font:600 15px Arial,sans-serif;cursor:pointer}
+ header.top .nav{display:none!important}
+ header.top.tb-open .wrap{flex-wrap:wrap!important}
+ header.top.tb-open .nav{display:flex!important;flex-direction:column;align-items:stretch;width:100%;gap:4px;padding:12px 0 6px}
+ header.top.tb-open .nav > a,header.top.tb-open .dd-btn{text-align:left;font-size:16px!important;padding:11px 14px!important}
+ header.top.tb-open .nav-cta{text-align:center!important}
+ .hero .cover-stage{order:0!important}
+ .hero .cover-wrap{width:min(230px,62%)!important}
+ .hero .hero-grid{gap:30px!important}
+ #tb-vbar{font-size:11px!important;padding:6px 10px!important;letter-spacing:.03em!important}
+ #tb-cookie{font-size:14px!important;padding:12px 14px!important;bottom:8px!important;left:8px!important;right:8px!important;gap:10px!important}
+}
+</style>
+<script>(function(){var h=document.querySelector('header.top');if(!h||h.querySelector('.tb-burger'))return;var n=h.querySelector('.nav');if(!n)return;var w=n.parentNode;var b=document.createElement('button');b.type='button';b.className='tb-burger';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Menu');b.innerHTML='Menu <span aria-hidden="true">&#9776;</span>';b.addEventListener('click',function(){var o=h.classList.toggle('tb-open');b.setAttribute('aria-expanded',o?'true':'false')});w.insertBefore(b,n);})();</script>
 </body></html>
