@@ -1349,6 +1349,11 @@ var CONFIG = {
           if (!r.ok) { throw new Error('bad status'); }
           if (current.link) { next(); return; }
           done = true;
+          try {
+            var val = parseFloat(String(current.price).replace(/[^0-9.]/g, '')) || 1;
+            if (window.gtag) { gtag('event', 'conversion', { send_to: 'AW-18642532455/flLICO7IyNAdEOfwublF', value: val, currency: 'USD' }); gtag('event', 'generate_lead', { value: val, currency: 'USD', item_name: current.program }); }
+            if (window.fbq) { fbq('track', 'Lead', { value: val, currency: 'USD', content_name: current.program }); }
+          } catch (err) {}
           osay('Thank you, your order is registered. I will get back to you within a few minutes with the details. Check your spam folder if you do not see it.', 'ok');
           obtn.textContent = 'Sent';
         })
