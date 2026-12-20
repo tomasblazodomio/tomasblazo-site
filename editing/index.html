@@ -108,6 +108,14 @@ section{padding:56px 0;border-top:1px solid var(--rule)}
 .sticky b{font:600 16px Newsreader,serif}
 footer{padding:30px 0 90px;color:var(--muted);font:13px "IBM Plex Mono",monospace;border-top:1px solid var(--rule)}
 footer a{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--rule);border-radius:10px;background:var(--surface);margin:0 0 10px}
+.stats div{padding:20px 18px;border-left:1px solid var(--rule)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font:600 34px/1 Newsreader,serif;color:var(--amber)}
+.stats span{display:block;margin-top:6px;color:var(--muted);font-size:14px}
+.quotes.six{grid-template-columns:repeat(3,1fr)}
+.q b.st{display:block;color:var(--amber);font:600 13px "IBM Plex Mono",monospace;letter-spacing:.1em;margin-bottom:8px}
+@media (max-width:860px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--rule)}}
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .reveal.in{opacity:1;transform:none}
 @media (max-width:860px){.hero,.grid2,.sample{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.cards,.quotes{grid-template-columns:1fr}.photo{max-width:420px}.top nav{display:none}.sticky{display:flex}.hero{padding-top:20px}}
@@ -130,6 +138,13 @@ footer a{color:var(--muted)}
   <figure class="photo"><img src="../tomas-blazo-about.jpg" alt="Tomas Blazo"><figcaption><b>Tomas Blazo</b>Former publishing house director. Worked with books by Arnold Schwarzenegger, Jordan Belfort and Mitch Albom.</figcaption></figure>
 </div>
 
+<div class="stats reveal" aria-label="Background">
+  <div><b>3,500+</b><span>writers subscribe to my Substack</span></div>
+  <div><b>15 years</b><span>running publishing houses</span></div>
+  <div><b>8 books</b><span>written by me</span></div>
+  <div><b>130,000</b><span>copies of my books sold</span></div>
+</div>
+
 <section class="reveal">
   <div class="grid2">
     <div>
@@ -148,6 +163,13 @@ footer a{color:var(--muted)}
       <li>Follow up questions by email after the report</li>
     </ul>
   </div>
+</section>
+
+<section class="reveal">
+  <div class="mono">What writers say</div>
+  <h2>3,500+ writers read me every week. Some of them pay for it.</h2>
+  <div class="quotes six" style="margin-top:20px"><div class="q"><b class="st">PAID SUBSCRIBER</b>"Nobody else shares the same kind of (blunt!) intel that you do. You're doing the thing right!"<span>Tanya B.</span></div><div class="q"><b class="st">PAID SUBSCRIBER</b>"Tomas gives a brilliant insight into the publishing world and warns of the pitfalls ahead. Invaluable information from a most reliable source."<span>Shane O.</span></div><div class="q"><b class="st">PAID SUBSCRIBER</b>"Your work came into my world the day that publisher rejected my book proposal... There are paths forward I didn't yet imagine, but now can."<span>Sara E.</span></div><div class="q"><b class="st">PAID SUBSCRIBER</b>"Great advice and insight, helping me reassess my relationship to the industry... going in clear eyed and sober with the tools to make the most of it."<span>Jordan S.</span></div><div class="q"><b class="st">PAID SUBSCRIBER</b>"You are my first paid subscription on Substack. Not only is your writing exceptional, your engagement, insights, and work ethic is inspiring."<span>Sean L.</span></div><div class="q"><b class="st">PAID SUBSCRIBER</b>"I like you as a person. I think you have integrity and I value that above many things... I invest in you, not your book."<span>ReadWriteRun</span></div></div>
+  <p class="label">Real notes from paid subscribers of my Substack, nobody asked them to write this. Client edits stay private: every edit is covered by a confidentiality agreement. <a href="https://tomasblazo.substack.com" target="_blank" rel="noopener">Read me on Substack</a></p>
 </section>
 
 <section id="sample" class="reveal">
@@ -194,16 +216,7 @@ footer a{color:var(--muted)}
   <p class="label">Not sure at all? Take the free 2 minute test: <a href="../tools/editor/">Does your book need an editor?</a></p>
 </section>
 
-<section class="reveal">
-  <div class="mono">From my paid Substack subscribers</div>
-  <h2>Why writers trust my eyes.</h2>
-  <div class="quotes" style="margin-top:20px">
-    <div class="q">"Nobody else shares the same kind of (blunt!) intel that you do."<span>Tanya B. &middot; paid subscriber</span></div>
-    <div class="q">"Tomas gives a brilliant insight into the publishing world and warns of the pitfalls ahead. Invaluable information from a most reliable source."<span>Shane O. &middot; paid subscriber</span></div>
-    <div class="q">"Your work came into my world the day that publisher rejected my book proposal... There are paths forward I didn't yet imagine, but now can."<span>Sara E. &middot; paid subscriber</span></div>
-  </div>
-  <p class="label">I don't publish client reviews. Every edit is covered by a confidentiality agreement.</p>
-</section>
+
 
 <section class="faq reveal">
   <div class="mono">Questions</div>
