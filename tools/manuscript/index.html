@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Privacy: this page loads no analytics, tag manager, pixel or cookie script on purpose. Answers stay in page memory only. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Publisher's Manuscript Test | Tomas Blazo</title>
+<meta name="description" content="A free guided self assessment for fiction writers. Find the question your opening raises, the scene that carries your middle and where your first promise pays off. Leave with a revision plan.">
+<meta property="og:title" content="The Publisher's Manuscript Test">
+<meta property="og:description" content="If I knew the answer to your opening question, would I still want to read page 150? A free guided test for your novel.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://work.tomasblazo.com/tools/manuscript/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://work.tomasblazo.com/tools/manuscript/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0d0a08;--surface:#15110d;--surface2:#1b1611;--rule:#2c231b;--text:#eee4d6;--muted:#b3a697;--amber:#dba35c;--stamp:#d0553b;--paper:#eee4d6;--ink:#1f1913}
+html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 "Instrument Sans",Arial,sans-serif}
+body{min-height:100vh;background:radial-gradient(900px 500px at 80% -10%,rgba(219,163,92,.10),transparent 60%),var(--bg)}
+a{color:var(--amber)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--amber);color:#1a1208;padding:10px 14px;border-radius:6px;z-index:10;font-weight:700}
+.skip:focus{top:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:18px 20px;font:500 13px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.top a{color:var(--muted);text-decoration:none;padding:10px 0}.top a:hover{color:var(--text)}
+.top nav{display:flex;gap:16px;flex-wrap:wrap}
+.brand{color:var(--text)!important}
+main{max-width:1080px;margin:0 auto;padding:12px 20px 70px}
+.eyebrow{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.label{display:inline-block;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#1a1208;background:var(--amber);border-radius:4px;padding:5px 9px}
+h1{font:600 clamp(34px,6.4vw,56px)/1.05 Newsreader,Georgia,serif;margin:14px 0 12px;letter-spacing:-.01em}
+h1:focus,h2:focus{outline:none}
+.sub{font:italic 400 clamp(20px,3.4vw,26px)/1.3 Newsreader,Georgia,serif;color:var(--text);margin:0 0 14px;max-width:640px}
+.lead{color:var(--muted);font-size:18px;max-width:600px;margin:0 0 6px}
+.intro{display:grid;grid-template-columns:1fr;gap:20px;align-items:start;max-width:760px}
+.coat{width:110px;height:auto;display:block}
+.intro-head{display:flex;gap:18px;align-items:flex-start}
+.intro-head .coat{flex:0 0 86px;width:86px;margin-top:6px}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:22px;position:relative}
+.privacy{border-left:3px solid var(--amber);background:rgba(219,163,92,.07);border-radius:0 8px 8px 0;padding:12px 14px;font-size:15.5px;margin:18px 0 0}
+.privacy strong{color:var(--amber)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0}
+.scope legend{font:600 13px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.choice{display:flex;gap:12px;align-items:flex-start;min-height:48px;background:var(--surface2);border:1px solid var(--rule);border-radius:8px;padding:13px 14px;cursor:pointer;margin-bottom:10px;transition:border-color .2s,background .2s}
+.choice:hover{border-color:var(--amber)}
+.choice input{appearance:none;-webkit-appearance:none;flex:0 0 20px;width:20px;height:20px;margin:2px 0 0;border:2px solid var(--muted);border-radius:50%;display:grid;place-content:center;background:transparent}
+.choice input::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--amber);transform:scale(0);transition:transform .15s}
+.choice input:checked{border-color:var(--amber)}
+.choice input:checked::before{transform:scale(1)}
+.choice input:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.choice:has(input:checked){border-color:var(--amber);background:#261d14}
+.choice .k{font:600 12px "IBM Plex Mono",monospace;color:var(--amber);min-width:16px;padding-top:2px}
+.choice.na .k{color:var(--muted)}
+.explain{font-size:14.5px;color:var(--muted);margin:4px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:0;border-radius:6px;padding:12px 20px;font:600 16px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s}
+.btn-primary{background:var(--amber);color:#1a1208}.btn-primary:hover{background:#e7b46f}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid #4a3d31}.btn-ghost:hover{border-color:var(--amber)}
+.btn-text{background:none;border:0;color:var(--amber);font:600 16px "Instrument Sans",sans-serif;cursor:pointer;min-height:44px;padding:8px 2px;text-decoration:underline;text-underline-offset:4px}
+.btn-small{min-height:44px;padding:8px 14px;font-size:14.5px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font:500 13px "IBM Plex Mono",monospace;color:var(--muted);margin-top:14px}
+/* step layout */
+.work{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+@media (min-width:900px){.work{grid-template-columns:minmax(0,1fr) 340px}.folder-wrap{position:sticky;top:16px}.folder-mobile{display:none}}
+@media (max-width:899px){.folder-desk{display:none}}
+.stepnum{display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.progress{height:4px;background:var(--rule);border-radius:4px;overflow:hidden;margin:10px 0 18px}
+.progress i{display:block;height:100%;background:var(--amber);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.steptitle{font:600 13px "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--amber);text-transform:uppercase;margin:0}
+.q{font:600 clamp(23px,4vw,31px)/1.2 Newsreader,Georgia,serif;margin:8px 0 16px}
+.notsure{font-size:14.5px;color:var(--muted);margin:2px 0 14px}
+.tip{border-left:3px solid var(--stamp);background:rgba(208,85,59,.08);border-radius:0 8px 8px 0;padding:11px 14px;font-size:15.5px;margin:6px 0 16px}
+.tip b{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.1em;color:var(--stamp);text-transform:uppercase;margin-right:6px}
+.fields{display:grid;grid-template-columns:1fr;gap:12px;margin-top:6px}
+@media (min-width:560px){.fields{grid-template-columns:1fr 150px}}
+.field label{display:block;font-size:14.5px;color:var(--muted);margin-bottom:6px}
+.field label i{font-style:normal;opacity:.8}
+.field input{width:100%;min-height:48px;background:var(--surface2);border:1px solid #3a2f25;border-radius:8px;color:var(--text);padding:12px 14px;font:500 16px "Instrument Sans",sans-serif}
+.field input:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(219,163,92,.25)}
+.count{font:500 12px "IBM Plex Mono",monospace;color:var(--muted);margin-top:4px;text-align:right}
+.err{color:#f08b74;font-size:15px;margin:10px 0 0}
+.nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.nav .row{gap:10px}
+.minor{display:flex;gap:6px 18px;flex-wrap:wrap;margin-top:16px}
+.confirm{margin-top:12px;border:1px solid var(--stamp);border-radius:8px;padding:12px 14px;background:rgba(208,85,59,.08)}
+.confirm p{margin:0 0 10px}
+.slide{animation:in .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* folder */
+.folder{position:relative;margin-top:16px}
+.tabs{display:flex;gap:4px;padding-left:10px}
+.tab{min-height:44px;border:1px solid #c9b79f;border-bottom:0;background:#d8c9b3;color:#4a3b2c;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:8px 8px 0 0;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--paper);color:var(--ink);position:relative;top:1px}
+.tab .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#a99579;margin-left:6px;vertical-align:1px}
+.tab .dot.full{background:var(--stamp)}
+.paper{background:var(--paper);color:var(--ink);border-radius:2px 10px 10px 10px;padding:18px 18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.45);background-image:repeating-linear-gradient(transparent 0 27px,rgba(80,60,40,.10) 27px 28px);min-height:170px}
+.paper h3{font:600 20px Newsreader,Georgia,serif;margin:0 0 10px;color:var(--ink)}
+.paper .entry{border-top:1px dashed rgba(80,60,40,.25);padding:9px 0}
+.paper .entry:first-of-type{border-top:0}
+.paper .lab{font:600 11px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#6d5a47}
+.paper .val{font:500 15.5px "Instrument Sans",sans-serif;margin-top:2px;word-wrap:break-word;overflow-wrap:anywhere}
+.paper .val.empty{color:#8a7864;font-style:italic}
+.paper .val .mark{color:var(--stamp);font-weight:700;margin-right:5px}
+.paper .notev{font:italic 400 15.5px Newsreader,Georgia,serif;color:#3a2e22;margin-top:3px;overflow-wrap:anywhere}
+.paper .pg{font:500 12px "IBM Plex Mono",monospace;color:#6d5a47}
+.folder-mobile summary{min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;font:600 14px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:10px 14px;list-style:none}
+.folder-mobile summary::-webkit-details-marker{display:none}
+.folder-mobile summary::after{content:"+";margin-left:auto;font-size:20px}
+.folder-mobile[open] summary::after{content:"\2212"}
+/* example */
+.excard{background:var(--paper);color:var(--ink);border-radius:10px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.45);max-width:640px}
+.excard .lab{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--stamp)}
+.excard p{font:400 clamp(20px,3.4vw,24px)/1.4 Newsreader,Georgia,serif;margin:8px 0 0}
+.dots{display:flex;gap:6px;margin:16px 0}
+.dots i{width:28px;height:4px;border-radius:3px;background:var(--rule)}
+.dots i.on{background:var(--amber)}
+.conclusion{font:italic 400 22px/1.4 Newsreader,Georgia,serif;margin:18px 0 0;max-width:640px}
+/* result */
+.result{max-width:780px}
+.stampbox{position:relative}
+.stamp{position:absolute;right:0;top:-6px;display:inline-block;text-transform:uppercase;border:3px solid var(--stamp);color:var(--stamp);font:700 15px "IBM Plex Mono",monospace;letter-spacing:.14em;padding:7px 12px;border-radius:6px;transform:rotate(-7deg);opacity:.92;animation:stamp .5s .4s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-7deg) scale(2)}to{opacity:.92;transform:rotate(-7deg) scale(1)}}
+@media (max-width:560px){.stamp{position:static;margin:4px 0 6px}}
+.based{color:var(--muted);font-size:15.5px;margin:0 0 6px}
+.block{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:20px;margin-top:16px}
+.block h2{font:600 13px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px;color:var(--amber)}
+.block.fix{border-color:var(--stamp);border-width:1px 1px 1px 4px}
+.block.fix h2{color:var(--stamp)}
+.block h3{font:600 clamp(22px,3.6vw,27px)/1.2 Newsreader,Georgia,serif;margin:2px 0 10px}
+.block p{margin:0 0 10px}
+.block .said{font:italic 400 18px/1.4 Newsreader,Georgia,serif;color:var(--text)}
+.block .task{background:var(--surface2);border-radius:8px;padding:12px 14px;margin:12px 0}
+.block .task b,.block .lbl{display:block;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.block .ex{color:var(--muted);font-size:15.5px}
+.block .checkq{font:600 20px/1.3 Newsreader,Georgia,serif;margin:4px 0 10px}
+.block .then{border-top:1px solid var(--rule);margin-top:14px;padding-top:12px;font-size:15.5px}
+.block .na{border-top:1px solid var(--rule);margin-top:14px;padding-top:12px;font-size:15.5px;color:var(--muted)}
+.answers{list-style:none;margin:0;padding:0}
+.answers li{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;border-top:1px solid var(--rule);padding:12px 0}
+.answers li:first-child{border-top:0}
+.answers .a-l{flex:1;min-width:0}
+.answers .a-t{font:600 12px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.answers .a-v{margin-top:2px}
+.answers .a-n{font:italic 400 16px Newsreader,Georgia,serif;color:var(--text);margin-top:3px;overflow-wrap:anywhere}
+.answers .a-p{font:500 12.5px "IBM Plex Mono",monospace;color:var(--muted)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.status{font-size:15px;color:var(--amber);min-height:22px;margin-top:8px}
+.fallback textarea{width:100%;min-height:220px;background:var(--surface2);color:var(--text);border:1px solid var(--amber);border-radius:8px;padding:12px;font:14px/1.5 "IBM Plex Mono",monospace;margin-top:10px}
+.offer{margin-top:34px;border:1px solid #4a3d31;border-radius:10px;padding:20px;background:linear-gradient(180deg,rgba(219,163,92,.06),transparent)}
+.offer p{margin:6px 0 14px;color:var(--text)}
+.share{margin-top:28px;padding-top:18px;border-top:1px solid var(--rule);display:flex;gap:12px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:15px}
+footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font:13px "IBM Plex Mono",monospace}
+footer a{color:var(--muted)}
+@media (max-width:640px){.top nav{display:none}.card,.block{padding:16px}main{padding-left:16px;padding-right:16px}.nav{flex-direction:column-reverse;align-items:stretch}.nav .row{justify-content:space-between}.nav .btn-primary{width:100%}}
+@media (max-width:360px){.intro-head .coat{display:none}.tabs{padding-left:0}.tab{padding:8px 8px;font-size:11px}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+@media (forced-colors:active){.choice input::before{background:CanvasText}.tab[aria-selected="true"]{border:2px solid CanvasText}}
+@media print{
+ @page{margin:16mm}
+ html,body{background:#fff!important;color:#111!important;font-size:12pt}
+ body *{visibility:visible}
+ .top,footer,.no-print,.offer,.share,.tools,.status,.fallback,.stamp,.edit-btn,.skip{display:none!important}
+ main{padding:0;max-width:none}
+ .block{background:#fff!important;border:1px solid #999!important;color:#111!important;break-inside:avoid;page-break-inside:avoid}
+ .block h2,.block.fix h2,.eyebrow,.answers .a-t,.block .task b,.block .lbl{color:#555!important}
+ .block .task{background:#f3f3f3!important}
+ .block .said,.answers .a-n,.answers .a-p,.block .ex,.based,.block .checkq{color:#111!important}
+ h1{color:#111}
+ a{color:#111}
+ .print-only{display:block!important}
+}
+.print-only{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Skip to the test</a>
+<div class="top"><a class="brand" href="../../">Tomas Blazo</a><nav aria-label="Site"><a href="../../#tools">Free tools</a><a href="../../editing/">Manuscript edit</a><a href="../../#work">Work with me</a><a href="https://tomasblazo.substack.com" target="_blank" rel="noopener">Substack &#8599;</a></nav></div>
+<main id="app" tabindex="-1"></main>
+<div id="live" class="sr" aria-live="polite" aria-atomic="true"></div>
+<footer>Free tool by Tomas Blazo, former publishing director. Nothing you type leaves this tab. &nbsp;<a href="../../">work.tomasblazo.com</a></footer>
+<script>
+(function(){
+'use strict';
+var SHARE_URL='https://work.tomasblazo.com/tools/manuscript/';
+var MAXN=140, MAXP=24;
+
+var STEPS=[
+{n:'01',sec:0,title:'The opening',
+ q:'By the end of your first 10 pages, what does a stranger want to find out?',
+ o:{A:'I can put the question in a single sentence.',B:'I can name the subject, but the question is fuzzy.',C:"I can\u2019t find a reason to turn the page yet."},
+ s:{A:'Clear question',B:'Fuzzy question',C:'No reason to turn the page yet'},
+ note:"The question in the reader\u2019s own words",
+ tip:'\u201cWill she get away with it?\u201d is a question. \u201cA novel about guilt\u201d is a subject.'},
+{n:'02',sec:0,title:'The person',
+ q:'Who has to do something about it, and what could it cost them?',
+ o:{A:'I can point to an action and a personal cost.',B:"The risk is there, but my character hasn\u2019t acted.",C:'Things happen while my character watches.'},
+ s:{A:'Action with a cost',B:'Risk, no action yet',C:'Character watches'},
+ note:'The first action that could make things worse',
+ tip:'Try a verb you could film. A person can hide a letter. Worry is harder to photograph.'},
+{n:'03',sec:0,title:'The promise',
+ q:'Would someone who picked up your book for the opening enjoy what comes next?',
+ o:{A:'The opening gives a fair taste of the book.',B:"The tone or genre changes, and I haven\u2019t prepared the reader.",C:'My favorite opening promises a different novel.'},
+ s:{A:'Fair taste of the book',B:'Unprepared shift',C:'Promises a different novel'},
+ note:"The kind of reading experience I\u2019m promising",
+ tip:'A quiet family novel can open with a death. Check what the reader expects you to investigate.'},
+{n:'04',sec:1,title:'Page 150',
+ q:'If you answered the first question right now, what would keep the reader here?',
+ qw:'Think of the middle you have written so far, or the one you plan. If you answered the first question there, what would keep the reader going?',
+ o:{A:'I can name a second question or a difficult choice.',B:'There are more clues, but the original question still does all the work.',C:"I\u2019d have to keep the answer secret or the story would be over."},
+ s:{A:'Second question or hard choice',B:'First question does all the work',C:'Story ends with the answer'},
+ note:'My second reason to keep reading',
+ tip:'Give your character something to lose by getting what they wanted.'},
+{n:'05',sec:1,title:'The scene',
+ q:'Open the middle of the book. What changes in this scene that the next scene depends on?',
+ qw:'Open your last finished scene. What changes in it that the next scene will depend on?',
+ o:{A:'A decision or discovery changes what happens next.',B:'We get useful information, but the next scene could stay the same.',C:'I could cut the scene and nobody would notice.'},
+ s:{A:'Changes what happens next',B:'Information only',C:'Could be cut'},
+ note:'Page or chapter, and what becomes impossible afterward',
+ tip:"Imagine deleting the scene. The first later sentence you\u2019d have to change is a clue."},
+{n:'06',sec:2,title:'The ending',
+ q:'Where does your book settle the promise it made at the beginning?',
+ qw:'Where do you plan to settle the promise your beginning makes?',
+ o:{A:'I can point to a scene that answers or deliberately reframes it.',B:'The answer is there, but it barely matters to the character.',C:'The ending belongs to a different question.'},
+ s:{A:'Payoff that answers or reframes',B:'Answer barely matters',C:'Ending answers another question'},
+ note:'The payoff and the price',
+ tip:'An open ending can work. Check whether the uncertainty left at the end is intentional.'}
+];
+var NA_TEXT="I haven\u2019t written that part yet.";
+var SECS=['Opening','Middle','Ending'];
+
+var FIX={
+1:{name:'Find the question your opening asks',
+ start:'Start in your first 10 pages.',
+ ex:'\u201cA novel about grief\u201d is a subject. \u201cWhy is her dead daughter\u2019s coat in a stranger\u2019s closet?\u201d is a question a stranger repeats over coffee.',
+ task:'Mark the first concrete moment where the ordinary day breaks. Open a second copy of your draft that starts right at that moment. Give both versions to a reader without any explanation.',
+ check:'What do you want to find out?'},
+2:{name:'Turn watching into a choice',
+ start:'Start with the first scene where the problem shows up.',
+ ex:'A mother who stares at her daughter\u2019s coat is a mood. A mother who takes the coat home without telling anyone has just done something she can be caught for.',
+ task:'Find the moment where your character only watches the problem. Rewrite it as a choice that could cost them something. One paragraph is enough.',
+ check:'What did the character risk?'},
+3:{name:'Make the opening match the book',
+ start:'Start with page 1 and one typical scene from the middle.',
+ ex:'If the middle of your book is tender and a little funny, an opening that reads like a horror novel will bring you the wrong reader and a fair 1 star review.',
+ task:'Put your opening next to a typical scene from the middle. Find 1 tone or motif they share and plant it on page 1.',
+ check:'What kind of book did you expect?'},
+4:{name:'Give the middle its own question',
+ start:'Start at roughly the middle of the story.',
+ ex:'Once we know how the coat got there, the mystery is over. A new choice takes its place: finish the sleeve and lose her daughter, or undo a few stitches and keep her one more afternoon.',
+ task:'In a scratch file, write the answer to your opening question at the halfway point. Then give your character 2 options. Make sure they lose something either way.',
+ check:'What do you still want to see happen?'},
+5:{name:'Make the middle scene matter',
+ start:'Start with the scene you picked in step 05.',
+ ex:'If the scene where she pulls out the first stitches disappears, her daughter\u2019s question at the next fitting makes no sense. That scene holds weight.',
+ task:'In a working copy, cut the scene. Find the first later moment that stops working. If nothing breaks, merge the scene with another one or change what happens in it.',
+ check:'What can no longer happen because of this scene?'},
+6:{name:'Pay off the first promise',
+ start:'Start with your final chapter and your first page side by side.',
+ ex:'A paper sewing pattern folded in a drawer on page 1 can come back in the last scene, and this time the mother does something different with it.',
+ task:'Bring 1 concrete detail from the opening back into the final scene, and let your character act differently around it.',
+ check:'What did getting the answer cost?'}
+};
+var ALLA={name:'Test your read with a stranger',
+ ex:'Writers are often the last people who can see their own opening. Your answers say the pages work. A reader who owes you nothing can confirm it.',
+ task:'Give someone your opening without any explanation. Write down their question word for word. Compare it with your own sentence. Ask again when they reach the middle of the book.',
+ check:'What do you want to find out?'};
+var DRAFT={name:'Write the next scene',
+ ex:'You can\u2019t revise pages that don\u2019t exist yet, so the next move is a choice for your character, written down.',
+ task:'Write your next scene in 2 short versions. In one, your character picks option A. In the other, option B. Keep the version with the more interesting consequence.',
+ check:'Which consequence would you rather follow into the next scene?'};
+var KEEP={
+1:'Your opening raises a question a stranger can name. While you revise, keep the moment that raises it where it is.',
+2:'Your character acts and can pay for it. Protect that action. Don\u2019t let a later polish turn it back into watching.',
+3:'Your opening is a fair sample of the book. Keep that match when you rework page 1.',
+4:'Your middle has its own question or a hard choice. That is what carries a reader past page 150.',
+5:'Your middle scene changes what comes next. Use it as the model for the scenes around it.',
+6:'Your ending settles the promise the beginning made. Keep that line from page 1 to the last page visible.'
+};
+var NOA='Keep a copy of the current draft. Change 1 scene before you touch the rest.';
+
+var OFFER={
+open:{eyebrow:'If you want to go further',text:'Working on the opening? In The First 10 Pages, I walk you through the promises your opening makes and the reasons a stranger might stop reading. Choose the format you prefer. You only need one.',
+ links:[['Read the ebook','https://work.tomasblazo.com/ebooks/?utm_source=manuscript_test&utm_medium=referral&utm_campaign=opening_ebook#first-10-pages'],['Listen to the audio course','https://work.tomasblazo.com/first-10-pages/?utm_source=manuscript_test&utm_medium=referral&utm_campaign=opening_audio']]},
+edit:{eyebrow:'If you want another reader',text:'Want another pair of eyes on the whole novel? I read the full manuscript and give you a written editorial report with examples from your pages and a list of changes in order of importance.',
+ links:[['See a sample of my Manuscript Edit','https://work.tomasblazo.com/editing/?utm_source=manuscript_test&utm_medium=referral&utm_campaign=full_edit#sample']]},
+sub:{eyebrow:'If you want more',text:'Want another publishing exercise? I write about books and editing on Substack.',
+ links:[['Read Tomas on Substack','https://tomasblazo.substack.com/?utm_source=manuscript_test&utm_medium=referral&utm_campaign=more_exercises']]}
+};
+
+var EXAMPLE=[
+['Opening','Ruth finds the coat she buried her daughter in 7 years ago. Why is it in a stranger\u2019s closet?'],
+['Answer','The children in the cemetery keep growing. Lucy brought the coat to a tailor to have the sleeves let out.'],
+['Page 150','Ruth could finish the repair and say goodbye. Or she could undo a few stitches and get another afternoon with Lucy. What happens when Lucy notices?']
+];
+
+function blank(){var a=[];for(var i=0;i<6;i++)a.push({v:null,note:'',page:''});return a;}
+var st={view:'intro',scope:'complete',i:0,ans:blank(),editing:false,ex:0,tab:0,confirm:false,err:''};
+var app=document.getElementById('app'), live=document.getElementById('live');
+
+/* safe DOM builder: strings always become text nodes */
+function h(tag,props){
+ var e=document.createElement(tag),k;
+ if(props)for(k in props){var v=props[k];if(v==null||v===false)continue;
+  if(k==='class')e.className=v;else if(k==='on'){for(var ev in v)e.addEventListener(ev,v[ev]);}
+  else if(k==='text')e.textContent=v;else if(k in e&&k!=='list'&&typeof v!=='string')e[k]=v;else e.setAttribute(k,v===true?'':v);}
+ for(var i=2;i<arguments.length;i++)add(e,arguments[i]);
+ return e;
+}
+function add(e,c){if(c==null||c===false)return;if(Array.isArray(c)){c.forEach(function(x){add(e,x)});return;}
+ e.appendChild(typeof c==='object'?c:document.createTextNode(String(c)));}
+function svg(markup){var t=document.createElement('template');t.innerHTML=markup;return t.content.firstChild;} /* static markup only */
+
+var COAT='<svg class="coat" viewBox="0 0 120 150" aria-hidden="true" focusable="false"><path d="M60 22c0-6 8-6 8-12s-8-7-9-1" fill="none" stroke="#dba35c" stroke-width="3" stroke-linecap="round"/><path d="M60 22 16 44h88z" fill="none" stroke="#b3a697" stroke-width="3" stroke-linejoin="round"/><path d="M40 40l20 8 20-8 17 16-6 19-8-4 2 63H35l2-63-8 4-6-19z" fill="#d0553b"/><path d="M48 42l12 22 12-22" fill="none" stroke="#8f2e1e" stroke-width="2.5"/><path d="M60 64v64" stroke="#8f2e1e" stroke-width="1.5"/><circle cx="65" cy="78" r="2.4" fill="#eee4d6"/><circle cx="65" cy="94" r="2.4" fill="#eee4d6"/><circle cx="65" cy="110" r="2.4" fill="#eee4d6"/><path d="M84 42c6 6 10 12 12 20" fill="none" stroke="#b3a697" stroke-width="1.5"/><g transform="rotate(14 101 70)"><rect x="90" y="62" width="24" height="16" rx="2" fill="#eee4d6"/><circle cx="94" cy="70" r="1.8" fill="#0d0a08"/><path d="M99 67h11M99 72h8" stroke="#d0553b" stroke-width="1.4"/></g></svg>';
+
+function announce(msg){live.textContent='';setTimeout(function(){live.textContent=msg;},60);}
+function focusHead(){var f=app.querySelector('[data-focus]');if(f){f.setAttribute('tabindex','-1');f.focus({preventScroll:true});}window.scrollTo(0,0);}
+function started(){return st.ans.some(function(a){return a.v||a.note||a.page;});}
+function letter(v){return v==='NA'?'N/A':v;}
+function answerText(i){var a=st.ans[i];if(!a.v)return null;return a.v==='NA'?NA_TEXT:STEPS[i].o[a.v];}
+function shortText(i){var a=st.ans[i];if(!a.v)return null;return a.v==='NA'?'Not written yet':STEPS[i].s[a.v];}
+
+function go(view,extra){st.view=view;st.err='';st.confirm=false;for(var k in extra)st[k]=extra[k];render();}
+
+function render(){
+ app.textContent='';
+ var v=st.view;
+ if(v==='intro')renderIntro();else if(v==='step')renderStep();else if(v==='example')renderExample();else renderResult();
+}
+
+/* ---------- intro ---------- */
+function renderIntro(){
+ var going=started();
+ var scope=h('fieldset',{class:'scope'},h('legend',{text:'Where are you with the book?'}),
+  radio('scope','complete','I have a complete draft',st.scope==='complete',function(){setScope('complete')}),
+  radio('scope','writing','I\u2019m still writing.',st.scope==='writing',function(){setScope('writing')}),
+  h('p',{class:'explain',text:'\u201cPage 150\u201d means roughly the middle of your story. If your book is shorter, use the scene that sits at about the halfway point.'}));
+ var wrap=h('div',{class:'intro slide'},
+  h('div',null,
+   h('span',{class:'label',text:'Free for every writer'}),
+   h('div',{class:'intro-head'},h('div',null,
+    h('h1',{'data-focus':'',text:'The Publisher\u2019s Manuscript Test'}),
+    h('p',{class:'sub',text:'If I knew the answer to your opening question, would I still want to read page 150?'})),svg(COAT)),
+   h('p',{class:'lead',text:'Open your novel beside you. Find the pages that do the work. I\u2019ll help you decide which scene to revise first.'}),
+   h('div',{class:'meta'},h('span',{text:'6 steps'}),h('span',{text:'About 10 minutes'}),h('span',{text:'No email, no upload'}))),
+  h('div',{class:'card'},scope,
+   h('div',{class:'row',style:'margin-top:16px'},
+    h('button',{class:'btn btn-primary',type:'button',on:{click:startTest}},going?'Continue my test':'Test my manuscript'),
+    h('button',{class:'btn-text',type:'button',on:{click:function(){go('example',{ex:0,from:'intro'})}}},'Try the red coat example')),
+   going?h('div',{class:'minor'},startOverBtn()):null,
+   st.confirm?confirmBox():null,
+   h('p',{class:'privacy'},h('strong',null,'This is a guided self assessment. '),'Your answers stay in this tab. I won\u2019t see your manuscript. Nothing is saved, so if you reload or close the page, your answers are gone. You can copy or print your plan at the end.')),
+  h('div',{class:'share no-print'},h('span',{text:'Know a writer who needs this?'}),h('button',{class:'btn btn-ghost btn-small',type:'button',on:{click:shareLink}},'Share this test'),h('span',{class:'status',id:'sharestatus',role:'status'})));
+ app.appendChild(wrap);
+}
+function radio(name,val,label,checked,onchange,extraClass,key){
+ var id=name+'-'+val;
+ return h('label',{class:'choice'+(extraClass?' '+extraClass:''),for:id},
+  h('input',{type:'radio',name:name,id:id,value:val,checked:checked,on:{change:onchange}}),
+  key?h('span',{class:'k','aria-hidden':'true',text:key}):null,
+  h('span',{text:label}));
+}
+function setScope(s){
+ st.scope=s;
+ if(s==='complete')st.ans.forEach(function(a){if(a.v==='NA')a.v=null;});
+}
+function startTest(){
+ var first=0;for(var i=0;i<6;i++){if(!st.ans[i].v){first=i;break;}if(i===5)first=5;}
+ go('step',{i:started()?first:0,editing:false});
+ announce('Step '+(st.i+1)+' of 6: '+STEPS[st.i].title);focusHead();
+}
+
+/* ---------- step ---------- */
+function renderStep(){
+ var i=st.i,S=STEPS[i],a=st.ans[i],writing=st.scope==='writing'&&i>=3;
+ var qtext=writing&&S.qw?S.qw:S.q;
+ st.tab=S.sec;
+ var opts=h('fieldset',null,
+  h('legend',{class:'sr',text:qtext}),
+  ['A','B','C'].map(function(k){return radio('ans',k,S.o[k],a.v===k,function(){pick(k)},null,k);}),
+  writing?radio('ans','NA',NA_TEXT,a.v==='NA',function(){pick('NA')},'na','N/A'):null);
+ var tipBox=h('div',{id:'tipbox','aria-live':'polite'},a.v?tipEl():null);
+ var noteId='note-'+i,pageId='page-'+i;
+ var noteIn=h('input',{id:noteId,type:'text',maxlength:String(MAXN),autocomplete:'off',spellcheck:true,value:a.note,'aria-describedby':noteId+'-c',on:{input:function(e){a.note=e.target.value.slice(0,MAXN);upd(noteId+'-c',a.note.length,MAXN);refreshFolder();}}});
+ var pageIn=h('input',{id:pageId,type:'text',maxlength:String(MAXP),autocomplete:'off',value:a.page,'aria-describedby':pageId+'-c',on:{input:function(e){a.page=e.target.value.slice(0,MAXP);upd(pageId+'-c',a.page.length,MAXP);refreshFolder();}}});
+ var main=h('section',{class:'card slide','aria-labelledby':'qh'},
+  h('div',{class:'stepnum'},h('span',{text:'Step '+(i+1)+' of 6'}),h('span',{text:SECS[S.sec]})),
+  h('div',{class:'progress','aria-hidden':'true'},h('i',{style:'width:'+((i+1)/6*100)+'%'})),
+  h('p',{class:'steptitle',text:S.n+' / '+S.title}),
+  h('h2',{class:'q',id:'qh','data-focus':'',text:'\u201c'+qtext+'\u201d'}),
+  opts,
+  h('p',{class:'notsure',text:'Not sure? Pick B. Not knowing is a good reason to check, and your plan will tell you how.'}),
+  tipBox,
+  h('div',{class:'fields'},
+   h('div',{class:'field'},h('label',{for:noteId},S.note+' ',h('i',{text:'(optional)'})),noteIn,h('div',{class:'count',id:noteId+'-c',text:a.note.length+' / '+MAXN})),
+   h('div',{class:'field'},h('label',{for:pageId},'Page or chapter ',h('i',{text:'(optional)'})),pageIn,h('div',{class:'count',id:pageId+'-c',text:a.page.length+' / '+MAXP}))),
+  st.err?h('p',{class:'err',role:'alert',text:st.err}):null,
+  h('div',{class:'nav'},
+   h('div',{class:'row'},
+    st.editing?h('button',{class:'btn btn-ghost',type:'button',on:{click:function(){go('result');announce('Your revision plan');focusHead();}}},'Cancel'):
+    h('button',{class:'btn btn-ghost',type:'button',on:{click:back}},i===0?'Back to start':'Back')),
+   h('button',{class:'btn btn-primary',type:'button',on:{click:next}},st.editing?'Update my plan':(i===5?'See my revision plan':'Next'))),
+  h('div',{class:'minor no-print'},
+   h('button',{class:'btn-text',type:'button',on:{click:function(){go('example',{ex:0,from:'step'})}}},'See the red coat example'),
+   startOverBtn()),
+  st.confirm?confirmBox():null);
+ var work=h('div',{class:'work'},
+  h('div',null,main,h('details',{class:'folder-mobile',style:'margin-top:16px'},h('summary',null,'Your story card ('+filled()+' of 6)'),folder('m'))),
+  h('aside',{class:'folder-wrap folder-desk','aria-label':'Your story card'},h('p',{class:'eyebrow',text:'Your story card'}),folder('d')));
+ app.appendChild(work);
+}
+function upd(id,n,m){var c=document.getElementById(id);if(c)c.textContent=n+' / '+m;}
+function tipEl(){var S=STEPS[st.i],a=st.ans[st.i];
+ var t=a.v==='NA'?'Leave this part for later. Your plan will help you set up the next choice your character makes instead of judging pages you haven\u2019t written.':S.tip;
+ return h('p',{class:'tip'},h('b',{text:'Tip'}),t);}
+function pick(k){st.ans[st.i].v=k;st.err='';var tb=document.getElementById('tipbox');if(tb){tb.textContent='';tb.appendChild(tipEl());}
+ var e=app.querySelector('.err');if(e)e.remove();refreshFolder();}
+function filled(){return st.ans.filter(function(a){return a.v}).length;}
+function next(){
+ if(!st.ans[st.i].v){st.err='Pick one answer to continue. If you\u2019re unsure, B is an honest choice.';render();var e=app.querySelector('.err');var r=app.querySelector('input[name=ans]');if(r)r.focus();return;}
+ if(st.editing){go('result');announce('Your revision plan has been updated');focusHead();return;}
+ if(st.i<5){go('step',{i:st.i+1});announce('Step '+(st.i+1)+' of 6: '+STEPS[st.i].title);focusHead();}
+ else{go('result');announce('Your revision plan is ready');focusHead();}
+}
+function back(){
+ if(st.i===0){go('intro');announce('Start screen. Your answers are kept.');focusHead();}
+ else{go('step',{i:st.i-1});announce('Step '+(st.i+1)+' of 6: '+STEPS[st.i].title);focusHead();}
+}
+function refreshFolder(){
+ ['m','d'].forEach(function(p){var old=document.getElementById('folder-'+p);if(old)old.replaceWith(folder(p));});
+ var s=app.querySelector('.folder-mobile summary');if(s)s.textContent='Your story card ('+filled()+' of 6)';
+}
+function folder(p){
+ var tabs=h('div',{class:'tabs',role:'tablist','aria-label':'Story card sections'});
+ SECS.forEach(function(name,si){
+  var idxs=STEPS.map(function(s,ix){return s.sec===si?ix:-1}).filter(function(x){return x>=0});
+  var full=idxs.every(function(ix){return st.ans[ix].v});
+  var b=h('button',{class:'tab',type:'button',role:'tab',id:'tab-'+p+si,'aria-selected':String(st.tab===si),'aria-controls':'panel-'+p,tabindex:st.tab===si?'0':'-1',
+   on:{click:function(){st.tab=si;refreshFolder();var t=document.getElementById('tab-'+p+si);if(t)t.focus();},
+       keydown:function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();st.tab=(si+d+3)%3;refreshFolder();var t=document.getElementById('tab-'+p+st.tab);if(t)t.focus();}}},
+   name,h('span',{class:'dot'+(full?' full':''),'aria-hidden':'true'}));
+  tabs.appendChild(b);
+ });
+ var panel=h('div',{class:'paper',role:'tabpanel',id:'panel-'+p,'aria-labelledby':'tab-'+p+st.tab},h('h3',{text:SECS[st.tab]}));
+ STEPS.forEach(function(s,ix){if(s.sec!==st.tab)return;var a=st.ans[ix],sh=shortText(ix);
+  panel.appendChild(h('div',{class:'entry'},
+   h('div',{class:'lab',text:s.n+' '+s.title}),
+   h('div',{class:'val'+(sh?'':' empty')},sh?[h('span',{class:'mark','aria-hidden':'true',text:letter(a.v)}),sh]:'Not answered yet'),
+   a.note?h('div',{class:'notev',text:'\u201c'+a.note+'\u201d'}):null,
+   a.page?h('div',{class:'pg',text:'p. / ch. '+a.page}):null));
+ });
+ return h('div',{class:'folder',id:'folder-'+p},tabs,panel);
+}
+function startOverBtn(){return h('button',{class:'btn-text',type:'button',style:'color:var(--muted)',on:{click:function(){st.confirm=true;render();var y=app.querySelector('.confirm button');if(y)y.focus();}}},'Start over');}
+function confirmBox(){
+ return h('div',{class:'confirm',role:'group','aria-label':'Confirm start over'},
+  h('p',{text:'Erase all your answers and notes and start again?'}),
+  h('div',{class:'row'},
+   h('button',{class:'btn btn-primary btn-small',type:'button',on:{click:function(){st.ans=blank();st.editing=false;go('intro');announce('All answers erased. Start screen.');focusHead();}}},'Yes, erase and start over'),
+   h('button',{class:'btn btn-ghost btn-small',type:'button',on:{click:function(){st.confirm=false;render();}}},'Keep my answers')));
+}
+
+/* ---------- example ---------- */
+function renderExample(){
+ var k=st.ex,c=EXAMPLE[k],going=started();
+ var box=h('section',{class:'slide','aria-labelledby':'exh'},
+  h('span',{class:'label',text:'Example \u2022 Room to Grow'}),
+  h('h1',{id:'exh','data-focus':'',style:'font-size:clamp(30px,5vw,44px)',text:'How the test reads a story'}),
+  k===0?h('p',{class:'lead',text:'This is a made up example, built from a short story idea. It is never mixed with your own answers.'}):null,
+  h('div',{class:'dots','aria-hidden':'true'},EXAMPLE.map(function(x,ix){return h('i',{class:ix<=k?'on':''})})),
+  h('p',{class:'sr',text:'Card '+(k+1)+' of 3'}),
+  h('div',{class:'excard'},h('div',{class:'lab',text:(k+1)+' / '+c[0]}),h('p',{text:c[1]})),
+  k===2?h('p',{class:'conclusion',text:'We know how the coat got there. We still want to see what Ruth does with the scissors.'}):null,
+  h('div',{class:'nav',style:'max-width:640px'},
+   h('div',{class:'row'},h('button',{class:'btn btn-ghost',type:'button',on:{click:function(){if(k===0)leaveExample();else{go('example',{ex:k-1});announce('Example card '+(st.ex+1)+' of 3');focusHead();}}}},k===0?'Back':'Previous')),
+   k<2?h('button',{class:'btn btn-primary',type:'button',on:{click:function(){go('example',{ex:k+1});announce('Example card '+(st.ex+1)+' of 3');focusHead();}}},'Next card'):
+       h('button',{class:'btn btn-primary',type:'button',on:{click:startTest}},going?'Back to my test':'Try it with my book')),
+  going&&k<2?h('div',{class:'minor'},h('button',{class:'btn-text',type:'button',on:{click:leaveExample}},'Return to my answers')):null);
+ app.appendChild(box);
+}
+function leaveExample(){
+ var to=st.from==='step'?'step':(st.from==='result'?'result':'intro');
+ go(to);announce(to==='step'?'Step '+(st.i+1)+' of 6: '+STEPS[st.i].title:(to==='result'?'Your revision plan':'Start screen'));focusHead();
+}
+
+/* ---------- plan logic (deterministic) ---------- */
+function plan(){
+ var v=st.ans.map(function(a){return a.v});
+ var cs=[],bs=[],as=[],nas=[];
+ v.forEach(function(x,ix){if(x==='C')cs.push(ix);else if(x==='B')bs.push(ix);else if(x==='A')as.push(ix);else if(x==='NA')nas.push(ix);});
+ var ranked=cs.concat(bs);
+ var p={main:ranked.length?ranked[0]:null,second:ranked.length>1?ranked[1]:null,strong:as.length?as[0]:null,nas:nas,mode:'fix'};
+ if(p.main===null)p.mode=(st.scope==='writing'&&nas.length)?'draft':'allA';
+ if(p.main!==null&&p.main<=2)p.offer='open';
+ else if(p.main!==null&&st.scope==='complete')p.offer='edit';
+ else p.offer='sub';
+ return p;
+}
+
+/* ---------- result ---------- */
+function renderResult(){
+ var p=plan(),res=h('div',{class:'result slide'});
+ res.appendChild(h('div',{class:'stampbox'},
+  h('p',{class:'eyebrow',text:'The Publisher\u2019s Manuscript Test'}),
+  h('span',{class:'stamp','aria-hidden':'true',text:'Revision plan'}),
+  h('h1',{'data-focus':'',text:'Your revision plan'}),
+  h('p',{class:'based',text:'This plan comes from your own answers. I haven\u2019t read your manuscript, so treat it as a place to start looking, not a verdict.'}),
+  h('p',{class:'based',text:st.scope==='complete'?'Scope: complete draft':'Scope: still writing'})));
+
+ /* Fix this first */
+ var fix=h('section',{class:'block fix','aria-labelledby':'b-fix'});
+ if(p.mode==='fix'){
+  var i=p.main,S=STEPS[i],a=st.ans[i],F=FIX[i+1],isC=a.v==='C';
+  fix.appendChild(h('h2',{id:'b-fix',text:'Fix this first'}));
+  fix.appendChild(h('h3',{text:S.n+' '+S.title+': '+F.name}));
+  fix.appendChild(h('p',null,'You answered: ',h('span',{class:'said',text:'\u201c'+answerText(i)+'\u201d'})));
+  fix.appendChild(h('p',{text:isC?'That makes this the place to rework before you touch anything else.':'That calls for a check before you change anything bigger. You may find it already works.'}));
+  if(a.note)fix.appendChild(h('p',null,h('span',{class:'lbl',text:'Your note'}),h('span',{class:'said',text:'\u201c'+a.note+'\u201d'})));
+  fix.appendChild(h('p',{text:a.page?'Start at: '+a.page:F.start}));
+  fix.appendChild(h('p',{class:'ex'},h('span',{class:'lbl',text:'Example'}),F.ex));
+  fix.appendChild(h('div',{class:'task'},h('b',{text:'Your 15 minute task'}),F.task));
+  if(p.second!==null){var j=p.second,a2=st.ans[j];
+   fix.appendChild(h('div',{class:'then'},h('span',{class:'lbl',text:'After that, look at'}),
+    STEPS[j].n+' '+STEPS[j].title+'. You answered \u201c'+answerText(j).replace(/\.$/,'')+'\u201d'+(a2.page?' (at '+a2.page+')':'')+'. '+FIX[j+1].name+' once the first revision passes its check.'));}
+ }else{
+  var D=p.mode==='draft'?DRAFT:ALLA;
+  fix.appendChild(h('h2',{id:'b-fix',text:p.mode==='draft'?'Your next step':'Fix this first'}));
+  fix.appendChild(h('h3',{text:D.name}));
+  if(p.mode==='allA')fix.appendChild(h('p',{text:'You answered A on every step. That doesn\u2019t prove the book works. It means the next useful thing is an outside reader, not another solo pass.'}));
+  else fix.appendChild(h('p',{text:'Everything you\u2019ve written so far holds up by your own answers. The rest isn\u2019t on the page yet.'}));
+  fix.appendChild(h('p',{class:'ex'},h('span',{class:'lbl',text:'Why'}),D.ex));
+  fix.appendChild(h('div',{class:'task'},h('b',{text:'Your 15 minute task'}),D.task));
+ }
+ if(p.nas.length){
+  fix.appendChild(h('p',{class:'na',text:'You marked '+p.nas.map(function(x){return STEPS[x].n+' '+STEPS[x].title}).join(', ')+' as not written yet. Nothing there is judged. Instead, plan the nearest choice your character will face in that part: 2 options, both with a cost.'}));
+ }
+ res.appendChild(fix);
+
+ /* Keep this */
+ var keep=h('section',{class:'block','aria-labelledby':'b-keep'},h('h2',{id:'b-keep',text:'Keep this'}));
+ if(p.strong!==null){var k=p.strong,ak=st.ans[k];
+  keep.appendChild(h('h3',{text:STEPS[k].n+' '+STEPS[k].title}));
+  keep.appendChild(h('p',{text:KEEP[k+1]}));
+  if(ak.note)keep.appendChild(h('p',null,h('span',{class:'lbl',text:'Your note'}),h('span',{class:'said',text:'\u201c'+ak.note+'\u201d'})));
+  if(ak.page)keep.appendChild(h('p',{class:'ex',text:'Where: '+ak.page}));
+ }else{
+  keep.appendChild(h('p',{text:NOA}));
+ }
+ res.appendChild(keep);
+
+ /* How to check */
+ var chk=h('section',{class:'block','aria-labelledby':'b-chk'},h('h2',{id:'b-chk',text:'How to check the revision'}));
+ var cq,how,note=p.mode==='fix'?st.ans[p.main].note:'';
+ if(p.mode==='fix'){cq=FIX[p.main+1].check;
+  how='When the 15 minutes are up, give the changed pages to someone who hasn\u2019t read them. Don\u2019t explain anything first. Ask them one question and write down the answer word for word.';}
+ else if(p.mode==='allA'){cq=ALLA.check;how='Ask after the first 10 pages, then again at the middle. Write down both answers word for word.';}
+ else{cq=DRAFT.check;how='Read both versions the next day, cold. Answer this honestly before you choose.';}
+ chk.appendChild(h('p',{text:how}));
+ chk.appendChild(h('p',{class:'checkq',text:'\u201c'+cq+'\u201d'}));
+ if(p.mode==='fix')chk.appendChild(h('p',{class:'ex',text:note?'Compare their answer with your note. If it\u2019s close, keep the revision. If it isn\u2019t, try the same scene again tomorrow.':'If their answer surprises you, that is your next revision. If it sounds like what you meant, keep the change and move on.'}));
+ if(p.mode==='allA')chk.appendChild(h('p',{class:'ex',text:'If their question matches yours, you were right. If it doesn\u2019t, run the test again with their answers.'}));
+ res.appendChild(chk);
+
+ /* answers summary with edit */
+ var list=h('ul',{class:'answers'});
+ STEPS.forEach(function(s,ix){var a=st.ans[ix];
+  list.appendChild(h('li',null,h('div',{class:'a-l'},
+    h('div',{class:'a-t',text:s.n+' '+s.title}),
+    h('div',{class:'a-v',text:a.v?letter(a.v)+'. '+answerText(ix):'Not answered'}),
+    a.note?h('div',{class:'a-n',text:'\u201c'+a.note+'\u201d'}):null,
+    a.page?h('div',{class:'a-p',text:'Page or chapter: '+a.page}):null),
+   h('button',{class:'btn btn-ghost btn-small edit-btn',type:'button','aria-label':'Edit step '+s.n+', '+s.title,on:{click:function(){go('step',{i:ix,editing:true});announce('Editing step '+(ix+1)+' of 6: '+s.title);focusHead();}}},'Edit')));
+ });
+ res.appendChild(h('section',{class:'block','aria-labelledby':'b-ans'},h('h2',{id:'b-ans',text:'Your answers and notes'}),list));
+
+ /* export tools */
+ var fb=h('div',{class:'fallback',id:'fallback'});
+ res.appendChild(h('div',{class:'tools'},
+  h('button',{class:'btn btn-primary',type:'button',on:{click:copyPlan}},'Copy my plan'),
+  h('button',{class:'btn btn-ghost',type:'button',on:{click:function(){window.print();}}},'Print or save as PDF'),
+  h('button',{class:'btn btn-ghost',type:'button',on:{click:function(){go('step',{i:0,editing:false});announce('Step 1 of 6: '+STEPS[0].title);focusHead();}}},'Edit answers'),
+  h('button',{class:'btn btn-ghost',type:'button',on:{click:function(){st.confirm=true;render();var y=app.querySelector('.confirm button');if(y){y.scrollIntoView({block:'center'});y.focus();}}}},'Start over')));
+ res.appendChild(h('div',{class:'status',id:'copystatus',role:'status'}));
+ if(st.confirm)res.appendChild(confirmBox());
+ res.appendChild(fb);
+ res.appendChild(h('p',{class:'based print-only',text:'work.tomasblazo.com/tools/manuscript/'}));
+
+ /* one contextual offer, below the free plan */
+ var O=OFFER[p.offer];
+ res.appendChild(h('aside',{class:'offer','aria-label':'Optional next step'},
+  h('p',{class:'eyebrow',style:'margin:0',text:O.eyebrow}),
+  h('p',{text:O.text}),
+  h('div',{class:'row'},O.links.map(function(l,ix){return h('a',{class:'btn '+(ix===0?'btn-primary':'btn-ghost'),href:l[1],target:'_blank',rel:'noopener'},l[0]);}))));
+
+ res.appendChild(h('div',{class:'share no-print'},
+  h('button',{class:'btn-text',type:'button',on:{click:function(){go('example',{ex:0,from:'result'});focusHead();}}},'See the red coat example'),
+  h('button',{class:'btn btn-ghost btn-small',type:'button',on:{click:shareLink}},'Share this test'),
+  h('span',{class:'status',id:'sharestatus',role:'status'})));
+ app.appendChild(res);
+}
+
+/* ---------- export ---------- */
+function planText(){
+ var p=plan(),L=[];
+ L.push('THE PUBLISHER\u2019S MANUSCRIPT TEST');
+ L.push('Your revision plan');
+ L.push('Based on my own answers. Tomas has not read the manuscript.');
+ L.push('Scope: '+(st.scope==='complete'?'complete draft':'still writing'));
+ L.push('');
+ if(p.mode==='fix'){var i=p.main,a=st.ans[i],F=FIX[i+1];
+  L.push('FIX THIS FIRST: '+STEPS[i].n+' '+STEPS[i].title+' ('+F.name+')');
+  L.push('My answer: '+answerText(i));
+  if(a.note)L.push('My note: '+a.note);
+  L.push(a.page?'Start at: '+a.page:F.start);
+  L.push('Example: '+F.ex);
+  L.push('15 minute task: '+F.task);
+  if(p.second!==null){var j=p.second;L.push('After that: '+STEPS[j].n+' '+STEPS[j].title+'. My answer: '+answerText(j).replace(/\.$/,'')+(st.ans[j].page?' (at '+st.ans[j].page+')':'')+'. '+FIX[j+1].name+'.');}
+ }else{var D=p.mode==='draft'?DRAFT:ALLA;
+  L.push((p.mode==='draft'?'NEXT STEP: ':'FIX THIS FIRST: ')+D.name);
+  L.push('Why: '+D.ex);
+  L.push('15 minute task: '+D.task);
+ }
+ if(p.nas.length)L.push('Not written yet: '+p.nas.map(function(x){return STEPS[x].n+' '+STEPS[x].title}).join(', ')+'. Plan the nearest choice my character faces there: 2 options, both with a cost.');
+ L.push('');
+ L.push('KEEP THIS');
+ if(p.strong!==null){var k=p.strong;L.push(STEPS[k].n+' '+STEPS[k].title+': '+KEEP[k+1]);if(st.ans[k].note)L.push('My note: '+st.ans[k].note);if(st.ans[k].page)L.push('Where: '+st.ans[k].page);}
+ else L.push(NOA);
+ L.push('');
+ L.push('HOW TO CHECK THE REVISION');
+ var cq=p.mode==='fix'?FIX[p.main+1].check:(p.mode==='allA'?ALLA.check:DRAFT.check);
+ L.push(p.mode==='draft'?'Read both versions the next day and ask: '+cq:'Give the pages to someone who has not read them. Explain nothing. Ask: '+cq+' Write the answer down word for word.');
+ L.push('');
+ L.push('MY ANSWERS');
+ STEPS.forEach(function(s,ix){var a=st.ans[ix];
+  L.push(s.n+' '+s.title+': '+(a.v?letter(a.v)+'. '+answerText(ix):'not answered'));
+  if(a.note)L.push('   Note: '+a.note);
+  if(a.page)L.push('   Page or chapter: '+a.page);
+ });
+ L.push('');
+ L.push('work.tomasblazo.com/tools/manuscript/');
+ return L.join('\n');
+}
+function copyPlan(){
+ var t=planText(),s=document.getElementById('copystatus');
+ function ok(){s.textContent='Copied. Paste it into your notes or your manuscript file.';}
+ function fail(){s.textContent='Your browser blocked the clipboard. Select the text below and copy it by hand.';
+  var fb=document.getElementById('fallback');fb.textContent='';
+  var ta=h('textarea',{readonly:true,'aria-label':'Your plan as plain text'});ta.value=t;fb.appendChild(ta);ta.focus();ta.select();}
+ try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fail);}else fail();}catch(e){fail();}
+}
+function shareLink(){
+ var s=document.getElementById('sharestatus');
+ function ok(){if(s)s.textContent='Link copied. Only the link, never your answers.';}
+ function fail(){if(s)s.textContent=SHARE_URL;}
+ try{
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches){navigator.share({title:'The Publisher\u2019s Manuscript Test',url:SHARE_URL}).catch(function(){});return;}
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(SHARE_URL).then(ok,fail);else fail();
+ }catch(e){fail();}
+}
+
+render();
+})();
+</script>
+</body>
+</html>
