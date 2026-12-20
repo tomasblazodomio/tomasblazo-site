@@ -190,8 +190,15 @@ footer a{color:var(--muted)}
 </div>
 <footer><div class="wrap">&copy; Tomas Blazo &middot; <a href="../">work.tomasblazo.com</a> &middot; <a href="mailto:tomas@tomasblazo.com">tomas@tomasblazo.com</a> &middot; <a href="../#legal-privacy">Privacy</a></div></footer>
 <script>(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();</script>
-<script>(function(){
-var f=document.getElementById('gform');if(!f)return;
+<script>function tbSource(){try{var q=new URLSearchParams(location.search),u=(q.get('utm_source')||'').toLowerCase(),r=document.referrer||'';
+if(q.get('fbclid')||/facebook|^fb$|instagram|^ig$|meta/.test(u))return /instagram|^ig$/.test(u)||/instagram/.test(r)?'Instagram ad':'Facebook / Instagram ad';
+if(q.get('gclid')||q.get('gbraid')||q.get('wbraid')||/google/.test(u))return 'Google ad';
+if(u)return 'utm: '+u;
+if(/facebook\.com|fb\.com/.test(r))return 'Facebook (not ad)';if(/instagram\.com/.test(r))return 'Instagram (not ad)';
+if(/substack\.com/.test(r))return 'Substack';if(/google\./.test(r))return 'Google search (not ad)';
+if(r&&r.indexOf(location.hostname)<0)return 'Referrer: '+r.split('/')[2];return 'Direct / unknown'}catch(e){return 'unknown'}}
+(function(){
+var SRC=tbSource();var f=document.getElementById('gform');if(!f)return;
 var msg=document.getElementById('gmsg'),btn=document.getElementById('gbtn');
 f.addEventListener('submit',function(e){e.preventDefault();
 var em=document.getElementById('gemail').value.trim();
@@ -199,7 +206,7 @@ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){msg.textContent='Please enter a valid
 if(!document.getElementById('gagree').checked){msg.textContent='Please tick the box so I can send you the letter.';msg.className='gmsg err';return}
 if(f.elements._honey.value)return;
 btn.disabled=true;msg.textContent='One moment...';msg.className='gmsg';
-var fd=new FormData();fd.append('email',em);fd.append('source','Free guide: Publish Your Book in 2027 (/answers/)');fd.append('consent','Yes: agreed to receive the free weekly Substack letter');fd.append('_subject','NEW EBOOK SIGNUP: '+em+' (add to Substack)');fd.append('_template','table');fd.append('_captcha','false');
+var fd=new FormData();fd.append('email',em);fd.append('source',SRC);fd.append('page','Free guide: Publish Your Book in 2027 (/answers/)');fd.append('landing_url',location.href);fd.append('consent','Yes: agreed to receive the free weekly Substack letter');fd.append('_subject','NEW EBOOK SIGNUP ['+SRC+']: '+em+' (add to Substack)');fd.append('_template','table');fd.append('_captcha','false');
 var finished=false;function done(){if(finished)return;finished=true;
 try{if(window.gtag){gtag('event','conversion',{send_to:'AW-18642532455/Zus4CNaRytAdEOfwublF'});gtag('event','sign_up',{method:'free_guide'})}if(window.fbq){fbq('track','Lead',{content_name:'Free guide 2027'})}}catch(x){}
 f.hidden=true;document.getElementById('gdone').hidden=false;
