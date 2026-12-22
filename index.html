@@ -549,6 +549,183 @@ function ready(){if(!c)show();var f=document.querySelector('footer');if(f&&!docu
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
 })();
 </script>
+<style id="tb-preview">
+.shelf-sec{background:#efe6d8;color:#1f1913}
+.shelf-head{max-width:640px}.shelf-head .eyebrow{color:#a8662a}.shelf-head h2{color:#1f1913}.shelf-head p{color:#5a4a3a}
+.shelf{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:28px}
+.sh{display:flex;flex-direction:column;gap:5px;background:#fbf6ee;border:1px solid #e0d2bd;border-radius:12px;overflow:hidden;color:#1f1913;text-decoration:none;padding-bottom:16px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.sh:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(60,40,20,.18);border-color:#c9a26c}
+.sh-im{position:relative;aspect-ratio:1;overflow:hidden;background:#1c1a18;margin-bottom:8px}
+.sh-im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.sh:hover .sh-im img{transform:scale(1.05)}
+.sh-im i{position:absolute;top:10px;left:10px;font:600 10px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;background:#d0553b;color:#fff;padding:3px 7px;border-radius:3px;font-style:normal}
+.sh-k{font:600 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:#a8662a;padding:0 14px}
+.sh b{font:600 19px/1.2 var(--font-display);padding:0 14px}
+.sh small{font-size:14px;color:#5a4a3a;padding:0 14px}
+.sh-p{margin-top:auto;padding:8px 14px 0;font-size:15px}.sh-p strong{font-size:20px;color:#1f1913}.sh-p s{color:#8a7864}.sh-p em{font-style:normal;font-size:12px;color:#d0553b;font-weight:600;margin-left:4px}
+.shelf-all{margin-top:22px}.shelf-all a{color:#a8662a;font-weight:700}
+@media(max-width:1000px){.shelf{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.shelf{grid-template-columns:1fr 1fr;gap:12px}.sh b{font-size:17px}}
+#tb-cookie{left:auto!important;right:16px!important;max-width:400px!important;margin:0!important}
+@media(max-width:640px){#tb-cookie{left:10px!important;right:10px!important;max-width:none!important}}
+
+.pick{margin:8px 0 26px}.pick-q{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.pick-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pick-b{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid #4a3d31;border-radius:10px;color:var(--text);text-decoration:none;font-weight:600;transition:border-color .2s,background .2s,transform .2s}
+.pick-b b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(219,163,92,.15);color:var(--amber);font:600 14px var(--font-mono)}
+.pick-b:hover{border-color:var(--amber);background:rgba(219,163,92,.08);transform:translateY(-2px)}
+.svc3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.tile.svc{display:flex;flex-direction:column;scroll-margin-top:90px;transition:box-shadow .4s,transform .4s}
+.tile.svc.flash{box-shadow:0 0 0 2px var(--amber),0 20px 50px rgba(219,163,92,.25);transform:translateY(-4px)}
+.svc-step{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 8px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.svc-pop{background:var(--amber);color:#1a1208;padding:3px 8px;border-radius:4px;font-size:10.5px}
+.tile.svc h3{margin-bottom:8px}
+.svc-for{color:var(--muted);font-size:15px;margin:0 0 14px;min-height:4.4em}
+.svc-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin-bottom:14px}
+.svc-price b{font:700 38px/1 var(--font-display);color:var(--text)}.svc-price span{font:500 12.5px var(--font-mono);color:var(--muted)}
+.svc-get{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:8px}
+.svc-get li{position:relative;padding-left:24px;font-size:15px;line-height:1.4}
+.svc-get li::before{content:"\2713";position:absolute;left:0;top:0;color:var(--amber);font-weight:700}
+.tile.svc .cta{margin-top:auto;padding-top:14px}
+.svc-sample{display:block;margin-top:10px;font-size:14px}
+.svc-trust{text-align:center;color:var(--muted);font:500 12.5px var(--font-mono);letter-spacing:.04em;margin:22px 0 4px}
+.full2{margin-top:34px}
+.full-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fullc{padding:18px 20px!important}
+.fullc-h{display:flex;justify-content:space-between;align-items:center;gap:10px}.fullc-h h3{font-size:20px;margin:0}
+.stamp-s{font-size:11px!important;padding:3px 8px!important;transform:rotate(-4deg)}
+.fullc-m{color:var(--muted);font-size:14.5px;margin:8px 0 0}.fullc-m b{color:var(--text)}
+.wait-inline{padding-top:12px!important}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media(max-width:900px){.svc3,.full-row,.pick-row{grid-template-columns:1fr}.svc-for{min-height:0}}
+
+.portrait{position:relative}
+.rotl{font:500 18px/1.5 var(--font-body);color:var(--text);margin:-6px 0 26px}
+.rot-w{display:inline-block;position:relative;color:var(--amber);font-family:var(--font-display);font-style:italic;font-size:1.18em;border-bottom:2px solid rgba(219,163,92,.5)}
+.rot{display:inline-block;transition:opacity .35s,transform .35s}.rot.out{opacity:0;transform:translateY(-8px)}
+.hcard{position:absolute;left:-36px;bottom:26px;width:190px;background:#f3ead9;border-radius:6px;padding:16px 14px 14px;box-shadow:0 22px 44px rgba(0,0,0,.55);transform:rotate(-6deg);animation:hcIn .7s .4s cubic-bezier(.2,.9,.3,1.1) both,hcFloat 6s 1.4s ease-in-out infinite}
+.hc-lines i{display:block;height:6px;border-radius:3px;background:#cdbfa8;margin-bottom:9px;position:relative}
+.hc-lines i:nth-child(2n){width:82%}.hc-lines i:last-child{width:58%;margin:0}
+.hc-lines i.hl::after,.hc-lines i.hl2::after{content:"";position:absolute;left:0;bottom:-3px;height:2px;background:#d0553b;width:0;animation:pen .6s forwards}
+.hc-lines i.hl::after{animation-delay:1.3s}.hc-lines i.hl2::after{animation-delay:1.8s}
+.hc-stamp{position:absolute;right:-14px;top:-14px;font:700 13px var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:#d0553b;border:2.5px solid #d0553b;background:rgba(243,234,217,.85);padding:3px 8px;border-radius:4px;transform:rotate(12deg) scale(2.4);opacity:0;animation:slam .4s 2.4s cubic-bezier(.3,1.6,.5,1) forwards}
+.hc-note{position:absolute;left:12px;right:-30px;bottom:-30px;background:#1c1a18;color:var(--amber);font:italic 600 14px/1.3 var(--font-display);padding:8px 11px;border-radius:6px;border:1px solid #4a3d31;opacity:0;transform:translateY(8px);animation:noteIn .5s 3.2s forwards}
+@keyframes hcIn{from{opacity:0;transform:translate(-30px,30px) rotate(-14deg)}to{opacity:1;transform:rotate(-6deg)}}
+@keyframes hcFloat{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-7px)}}
+@keyframes pen{to{width:100%}}
+@keyframes slam{to{opacity:1;transform:rotate(12deg) scale(1)}}
+@keyframes noteIn{to{opacity:1;transform:none}}
+@media(max-width:900px){.hcard{left:-10px;bottom:14px;width:150px;padding:12px 11px}.hc-note{font-size:12.5px;right:-40px}.rotl{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){.hcard,.hc-stamp,.hc-note,.hc-lines i::after{animation:none!important;opacity:1!important}.hcard{transform:rotate(-6deg)}.hc-stamp{transform:rotate(12deg)}.hc-note{transform:none}.hc-lines i.hl::after,.hc-lines i.hl2::after{width:100%}}
+/* --- version 2 --- */
+@media(max-width:640px){.rotl{min-height:3em}}
+.bk{background:#141210;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:44px 0 34px}
+.bk-grid{display:grid;grid-template-columns:minmax(250px,320px) 1fr;gap:10px 44px;align-items:center}
+.bk h2{font-size:30px;line-height:1.15;margin:0 0 8px}
+.bk-n{display:block;color:var(--amber);font-size:64px;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.bk-t p{margin:0;color:var(--muted);font-size:16px}
+.bk-row{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.bk-row li{flex:0 1 auto}
+.bk-row img{display:block;height:122px;width:auto;border-radius:3px;box-shadow:0 10px 22px rgba(0,0,0,.55);transition:transform .25s}
+.bk-row li:hover img{transform:translateY(-6px)}
+.bk-note{grid-column:2;margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+.finder{background:#efe6d8;color:#1f1913;padding:72px 0;scroll-margin-top:70px}
+.finder h2{color:#1f1913;font-size:clamp(32px,4.4vw,52px);margin:0 0 8px}
+.fi-s{color:#5a4a3a;margin:0 0 26px;font-size:18px}
+.fi-g{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.fts{display:grid;gap:8px}
+.ft{text-align:left;font:600 17px/1.3 var(--font-body);color:#1f1913;background:#fbf6ee;border:1px solid #d9c9b1;border-radius:10px;padding:15px 18px;cursor:pointer;min-height:54px;transition:background .2s,border-color .2s,color .2s}
+.ft:hover{border-color:#a8662a}
+.ft[aria-selected="true"]{background:#1f1913;color:#f3ead9;border-color:#1f1913}
+.ft:focus-visible,.finder a:focus-visible{outline:3px solid #a8662a;outline-offset:2px}
+.fp[hidden]{display:none}
+.fp-d{font:400 25px/1.35 var(--font-display);margin:4px 0 20px;max-width:30em;color:#1f1913}
+.fp-c{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fc{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;text-decoration:none;color:#1f1913;background:#fbf6ee;border:1px solid #d9c9b1}
+.fc-p{flex-direction:row;align-items:stretch;transition:box-shadow .25s,border-color .25s}
+.fc-p:hover{border-color:#a8662a;box-shadow:0 14px 30px rgba(60,40,20,.16)}
+.fc-p>img{width:128px;height:128px;object-fit:cover;flex:none;border-radius:6px;margin:18px 0 0 18px;background:#1c1a18}
+.fc-b{display:flex;flex-direction:column;gap:6px;padding:18px;flex:1;min-width:0}
+.fc-k{font-size:13px;font-weight:600;color:#8a4f1c}
+.fc b{font:600 21px/1.2 var(--font-display)}
+.fc small{font-size:15px;line-height:1.45;color:#5a4a3a}
+.fc-f{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.fc .sh-p{padding:0;margin:0}.fc .sh-p strong{font-size:23px}
+.fc u{font-weight:700;font-size:15px;color:#8a4f1c;text-underline-offset:3px}
+.fc-s{background:#1f1913;border-color:#1f1913;color:#f3ead9}
+.fc-s small{color:#c9bba8}.fc-s .fc-k{color:var(--amber)}.fc-s .sh-p strong{color:#f3ead9;font-size:30px;font-family:var(--font-display)}
+.fc-s .btn{padding:12px 24px}
+.fc-more{color:var(--amber);font-size:14px;align-self:flex-start;padding:6px 0}
+.fp-free{margin:18px 0 0;font-size:16px;color:#5a4a3a}.fp-free a{color:#8a4f1c;font-weight:600}
+.sure{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sure li{padding:0 4px}.sure b{display:block;font:600 21px/1.2 var(--font-display);color:var(--amber);margin-bottom:4px}.sure span{color:var(--muted);font-size:15px}
+.stp{list-style:none;counter-reset:st;margin:28px 0 0;padding:18px 0 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.stp li{counter-increment:st;font-size:15px;line-height:1.4;color:var(--text)}
+.stp li::before{content:counter(st);display:block;font:600 24px/1 var(--font-display);color:var(--amber);margin-bottom:6px}
+.svc-usd{color:var(--muted);font-size:14px;margin:20px 0 0}
+.vt{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}.vt .tm{margin:0}
+.vmore,.amore{margin:18px 0}.vmore summary,.amore summary{cursor:pointer;color:var(--amber);font-weight:600;padding:12px 0;min-height:44px}
+.vmore[open] summary{margin-bottom:8px}
+.fr h2{margin-bottom:26px}
+.fr-g{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:stretch}
+.fr-m{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:center;background:var(--surface-2);border:1px solid var(--rule);border-radius:12px;padding:24px;color:var(--text);text-decoration:none}
+.fr-m:hover{border-color:var(--amber)}
+.fr-m b{display:block;font:600 27px/1.15 var(--font-display);margin-bottom:8px}.fr-m small{display:block;color:var(--muted);font-size:16px;line-height:1.5;margin-bottom:16px}
+.fr-im{position:relative;height:210px;display:block}.fr-im img{position:absolute;width:62%;border-radius:3px;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.fr-im img:first-child{left:0;top:4px;transform:rotate(-5deg)}.fr-im img:last-child{right:0;top:22px;transform:rotate(5deg)}
+.fr-l{list-style:none;margin:0;padding:0;display:grid;align-content:space-between}
+.fr-l li{border-bottom:1px solid var(--rule)}.fr-l li:last-child{border:0}
+.fr-l a{display:block;padding:14px 4px;text-decoration:none;color:var(--text)}
+.fr-l b{display:block;font:600 20px/1.25 var(--font-display)}.fr-l a:hover b{color:var(--amber)}.fr-l span{color:var(--muted);font-size:15px}
+.mbar{display:none}
+@media(max-width:1000px){.fi-g{grid-template-columns:1fr}.fts{grid-template-columns:1fr 1fr}.fr-g{grid-template-columns:1fr}.bk-grid{grid-template-columns:1fr;gap:20px}.bk-note{grid-column:1}}
+@media(max-width:900px){.vt,.sure{grid-template-columns:1fr}.stp{grid-template-columns:1fr;gap:12px}.stp li{display:flex;gap:14px;align-items:baseline}.stp li::before{margin:0;min-width:16px}}
+@media(max-width:640px){.finder{padding:50px 0}.fts{grid-template-columns:1fr}.fp-c{grid-template-columns:1fr}.fp-d{font-size:22px}.bk-row{flex-wrap:wrap;justify-content:flex-start;gap:14px 12px}.bk-row img{height:106px}.fr-m{grid-template-columns:1fr}.fr-im{width:220px;margin:0 auto}
+.mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(20,18,16,.96);border-top:1px solid var(--rule);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}.mbar.on{transform:none;visibility:visible}.mbar .btn{display:block;text-align:center}}
+@media(prefers-reduced-motion:reduce){.mbar,.bk-row img,.fc-p{transition:none}}
+.stamp-s{white-space:nowrap;flex:none}
+.about-grid{align-items:start}
+@media(max-width:640px){.fc-p>img{width:96px;height:96px}.shelf .sh:last-child{grid-column:1/-1;display:grid;grid-template-columns:calc(50% - 6px) 1fr;grid-auto-rows:min-content;padding-bottom:0}.shelf .sh:last-child .sh-im{grid-row:1/6;margin:0}.shelf .sh:last-child .sh-k{padding-top:14px}}
+.noai{position:relative;white-space:nowrap}
+.noai::after{content:"";position:absolute;left:-2px;right:-2px;bottom:-3px;height:4px;border-radius:3px;background:#b63a22;transform:rotate(-1.2deg);transform-origin:left}
+.oldschool .wrap>b{transform:rotate(-2deg)}
+.oldschool.pre .wrap>b,.oldschool.pre p{opacity:0}
+.oldschool.pre .noai::after{transform:rotate(-1.2deg) scaleX(0)}
+.oldschool.go .wrap>b{animation:osSlam .5s .1s cubic-bezier(.3,1.5,.5,1) both}
+.oldschool.go p{animation:osIn .6s .45s both}
+.oldschool.go .noai::after{animation:osPen .45s 1.25s cubic-bezier(.4,0,.2,1) both}
+.promise.pre li,.creds.pre li{opacity:0}
+.promise.go li,.creds.go li{animation:osUp .55s both}
+.promise.go li:nth-child(2),.creds.go li:nth-child(2){animation-delay:.13s}.promise.go li:nth-child(3),.creds.go li:nth-child(3){animation-delay:.26s}.creds.go li:nth-child(4){animation-delay:.39s}
+.promise li b,.creds li b{font-variant-numeric:tabular-nums}
+@keyframes osSlam{from{opacity:0;transform:rotate(-14deg) scale(2.2)}to{opacity:1;transform:rotate(-2deg) scale(1)}}
+@keyframes osIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes osPen{from{transform:rotate(-1.2deg) scaleX(0)}to{transform:rotate(-1.2deg) scaleX(1)}}
+@keyframes osUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.anch{display:block;height:0;scroll-margin-top:110px}
+.tb-burger,header.top .brand{min-height:44px}
+.svc-sample{min-height:44px;align-items:center}
+@media(max-width:760px){
+#tb-vbar{letter-spacing:0!important;font-size:12px!important;padding:8px 6px!important}
+header.top a:first-child{display:inline-flex;align-items:center;min-height:44px}
+.svc-sample{display:flex}
+.promise li{padding:16px 0!important}
+.promise b{font-size:23px}.promise span{line-height:1.5;display:block}
+.shelf .sh-p em{display:block;margin:3px 0 0}
+.sh:last-child .sh-im{aspect-ratio:auto;height:100%}
+.sh-k,.mono,.fc-k,.stamp-s+*{line-height:1.45}
+.sh-k,.svc .mono,.paid{font-size:12px}
+.sh-p em,.fc-f em{font-size:13px}
+.wait-msg:empty{display:none}
+.order-dialog{padding:22px 20px 20px;width:calc(100% - 20px);max-height:calc(100dvh - 20px)}
+.order-dialog form{gap:11px;margin-top:12px}
+.order-dialog h2{font-size:23px;padding-right:44px}
+.order-dialog textarea{min-height:70px;height:70px}
+.order-dialog p{font-size:15.5px;line-height:1.5}
+.order-dialog input[type=checkbox]{width:22px;height:22px;flex:none}
+a,button,summary{touch-action:manipulation}
+body{padding-bottom:72px}
+}
+</style>
 </head><body>
 <a id="tb-vbar" href="vault/" style="display:block;text-align:center;background:#dba35c;color:#1a1208;font:600 13px/1.4 'IBM Plex Mono',monospace;letter-spacing:.06em;padding:7px 14px;text-decoration:none">&#10022; The 2027 Book Vault &middot; last call $147 &middot; ends December 25 &rarr;</a><script>if(new Date()>=new Date("2026-12-25T23:59:00+01:00")){var vb=document.getElementById("tb-vbar");if(vb)vb.remove();}</script>
 
@@ -584,32 +761,28 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </header>
 
 <main id="top">
-  <aside class="feat" aria-label="New audio program">
-    <div class="wrap">
-      <img src="finish-program/cover.jpg" width="76" height="76" alt="Finish Your Book in 2027">
-      <div class="feat-t"><span>New audio program<em class="js-fin-tag" style="font-style:normal"> · Christmas price until Dec 25</em></span><b>Finish Your Book in 2027</b><small>From page 11 to THE END in 90 days. 6 episodes + workbook. <s class="js-fin-old">$97</s> <strong class="js-fin-price">$59</strong></small></div>
-      <div class="feat-cta"><a class="feat-btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1"><b style="font-weight:700">Get it · <i class="js-fin-price" style="font-style:normal">$59</i></b> <span aria-hidden="true">&rarr;</span></a><a class="feat-link" href="finish-program/">See the program</a></div>
-    </div>
-  </aside>
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow mono">Former publisher. Book mentor.</p>
         <h1>I rejected books <em>for a living.</em></h1>
         <p class="lead">Now I show writers exactly why a manuscript gets rejected, and how to fix it before a publisher ever sees it. Straight, written feedback from someone who sat on the other side of the desk.</p>
+        <p class="rotl" aria-live="off">Send me your <span class="rot-w"><span class="rot" id="rot">query letter</span></span>. I&#8217;ll tell you what a publisher sees.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#work">See what I can do for you</a>
-          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1nndQBSqoAvjeCKhpQdZERSlrCB3OJqtD/view?usp=sharing" target="_blank" rel="noopener">Get the free Query Page Template</a>
+          <a class="btn btn-primary" href="#finder">Find what your book needs</a>
+          <a class="btn btn-ghost" href="?order=query#work" data-order="query">Get my pages reviewed &middot; $164</a>
         </div>
+        
         <p class="trust"><b>Worked with authors including</b> Arnold Schwarzenegger, Jordan Belfort, Mitch Albom, Bronnie Ware and Randy Gage.</p>
-        <dl class="board" aria-label="Desk status">
-          <div><dt>Open now</dt><dd>3<small>programs</small></dd></div>
-          <div><dt>Full this year</dt><dd>2<small>programs</small></dd></div>
-          <div><dt>Format</dt><dd>Written<small>in English</small></dd></div>
-        </dl>
+        
       </div>
       <figure class="portrait">
-        <img src="tomas-blazo-hero.jpg" width="1000" height="1000" alt="Portrait of Tomas Blazo, author and former publisher">
+        <img src="tomas-blazo-hero-1000.webp" srcset="tomas-blazo-hero-720.webp 720w, tomas-blazo-hero-1000.webp 1000w" sizes="(max-width:760px) 88vw, 420px" fetchpriority="high" width="1000" height="1000" alt="Portrait of Tomas Blazo, author and former publisher">
+        <div class="hcard" aria-hidden="true">
+          <div class="hc-lines"><i></i><i class="hl"></i><i></i><i class="hl2"></i><i></i></div>
+          <span class="hc-stamp">Rejected</span>
+          <span class="hc-note">Cut the first page. Start here.</span>
+        </div>
       </figure>
     </div>
   </section>
@@ -617,7 +790,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <section class="oldschool" aria-label="Old school">
     <div class="wrap">
       <b>Old school</b>
-      <p>I do everything myself. Every report, every call, every word of feedback comes from me, a human with 15 years in publishing. No AI.</p>
+      <p>I do everything myself. Every report, every call, every word of feedback comes from me, a human with 15 years in publishing. <span class="noai">No AI.</span></p>
     </div>
   </section>
 
@@ -635,12 +808,130 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="wrap">
       <ul>
         <li><b>15 years</b><span>inside book publishing</span></li>
-        <li><b>8 books</b><span>written by me</span></li>
+        <li><b>8 books</b><span>written by me, 130,000+ copies sold</span></li>
         <li><b>Director</b><span>of an international publishing house</span></li>
         <li><b>3,500+</b><span>subscribers on Substack</span></li>
       </ul>
     </div>
   </section>
+
+  <section class="finder" id="finder" aria-labelledby="fi-h">
+    <div class="wrap">
+      <h2 id="fi-h">What&#8217;s wrong with your book?</h2>
+      <p class="fi-s">Pick the sentence you&#8217;d say out loud. I&#8217;ll show you what I&#8217;d do about it.</p>
+      <div class="fi-g"><div class="fts" role="tablist" aria-label="Your problem" aria-orientation="vertical"><button type="button" class="ft" role="tab" id="ft-stuck" aria-controls="fp-stuck" aria-selected="true" tabindex="0">I can&#8217;t finish it</button><button type="button" class="ft" role="tab" id="ft-opening" aria-controls="fp-opening" aria-selected="false" tabindex="-1">My opening doesn&#8217;t grab</button><button type="button" class="ft" role="tab" id="ft-no" aria-controls="fp-no" aria-selected="false" tabindex="-1">Agents keep saying no</button><button type="button" class="ft" role="tab" id="ft-good" aria-controls="fp-good" aria-selected="false" tabindex="-1">It&#8217;s finished. Is it good?</button><button type="button" class="ft" role="tab" id="ft-sell" aria-controls="fp-sell" aria-selected="false" tabindex="-1">It&#8217;s out and it doesn&#8217;t sell</button><button type="button" class="ft" role="tab" id="ft-self" aria-controls="fp-self" aria-selected="false" tabindex="-1">I want to publish it myself</button></div><div class="fps"><div class="fp" role="tabpanel" id="fp-stuck" aria-labelledby="ft-stuck"><p class="fp-d">You don&#8217;t need more talent. You need a plan for the next 90 days, and permission to write a bad middle.</p><div class="fp-c"><a class="fc fc-p" href="finish-program/"><img src="finish-program/cover.jpg" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Audio program</span><b>Finish Your Book in 2027</b><small>A 90 day plan from page 11 to THE END. 6 episodes and a workbook.</small><span class="fc-f"><span class="sh-p"><s class="sh-fin-old">$97</s> <strong class="sh-fin">$59</strong> <em class="sh-fin-tag">until Dec 25</em></span><u>See the program</u></span></span></a><a class="fc fc-p" href="ebooks/#hardest-part"><img src="ebooks/hardest-part-cover-600.webp" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Ebook, 58 pages</span><b>The Hardest Part of Writing</b><small>10 problems every writer has, each with the fix.</small><span class="fc-f"><span class="sh-p"><s>$19</s> <strong>$13</strong></span><u>See the ebook</u></span></span></a></div><p class="fp-free"><b>Free first:</b> <a href="my-book/">What should I do with my book?</a> A free game that ends with a plan.</p></div><div class="fp" role="tabpanel" id="fp-opening" aria-labelledby="ft-opening" hidden><p class="fp-d">A stranger gives you a few pages. Most openings start too early, so that is where I look first.</p><div class="fp-c"><div class="fc fc-s"><span class="fc-b"><span class="fc-k">I do it with you &middot; written</span><b>Query Letter and First 15 Pages Review</b><small>I test both the way publishers screen, then send you a fix list. 7 days.</small><span class="fc-f"><span class="sh-p"><strong>$164</strong></span><a class="btn btn-primary" href="?order=query#work" data-order="query">Order</a></span><a class="fc-more" href="#svc-query">Everything included</a></span></div><a class="fc fc-p" href="first-10-pages/"><img src="first-10-pages/cover.jpg" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Audio program</span><b>The First 10 Pages</b><small>10 lessons and a workbook for an opening a stranger can&#8217;t stop reading.</small><span class="fc-f"><span class="sh-p"><strong>$37</strong></span><u>See the program</u></span></span></a></div><p class="fp-free"><b>Free first:</b> <a href="tools/manuscript/">The Publisher&#8217;s Manuscript Test</a>. 6 questions about your own pages.</p></div><div class="fp" role="tabpanel" id="fp-no" aria-labelledby="ft-no" hidden><p class="fp-d">If nobody asks for pages, the problem is usually the query or the first page. Both can be fixed in a week.</p><div class="fp-c"><div class="fc fc-s"><span class="fc-b"><span class="fc-k">I do it with you &middot; written</span><b>Query Letter and First 15 Pages Review</b><small>I test both the way publishers screen, then send you a fix list. 7 days.</small><span class="fc-f"><span class="sh-p"><strong>$164</strong></span><a class="btn btn-primary" href="?order=query#work" data-order="query">Order</a></span><a class="fc-more" href="#svc-query">Everything included</a></span></div><a class="fc fc-p" href="first-10-pages/"><img src="first-10-pages/cover.jpg" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Audio program</span><b>The First 10 Pages</b><small>10 lessons and a workbook for an opening a stranger can&#8217;t stop reading.</small><span class="fc-f"><span class="sh-p"><strong>$37</strong></span><u>See the program</u></span></span></a></div><p class="fp-free"><b>Free first:</b> <a href="tools/agent/">Will an agent request your pages?</a> 10 questions, 2 minutes.</p></div><div class="fp" role="tabpanel" id="fp-good" aria-labelledby="ft-good" hidden><p class="fp-d">Your friends won&#8217;t tell you. I will, chapter by chapter, with examples from your own pages.</p><div class="fp-c"><div class="fc fc-s"><span class="fc-b"><span class="fc-k">I do it with you &middot; written</span><b>Written Manuscript Edit</b><small>I read the whole book and send a 15 page report: what to cut, fix and rewrite.</small><span class="fc-f"><span class="sh-p"><strong>$877</strong></span><a class="btn btn-primary" href="?order=edit#work" data-order="edit">Order</a></span><a class="fc-more" href="#svc-edit">Everything included</a></span></div><a class="fc fc-p" href="ebooks/#hardest-part"><img src="ebooks/hardest-part-cover-600.webp" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Ebook, 58 pages</span><b>The Hardest Part of Writing</b><small>10 problems every writer has, each with the fix.</small><span class="fc-f"><span class="sh-p"><s>$19</s> <strong>$13</strong></span><u>See the ebook</u></span></span></a></div><p class="fp-free"><b>Free first:</b> <a href="tools/editor/">Does your book need an editor?</a> 10 questions, 2 minutes.</p></div><div class="fp" role="tabpanel" id="fp-sell" aria-labelledby="ft-sell" hidden><p class="fp-d">Start with the cover, the blurb and the reader you picked. Then look at the marketing.</p><div class="fp-c"><div class="fc fc-s"><span class="fc-b"><span class="fc-k">I do it with you &middot; written</span><b>How to Sell Your Book</b><small>Cover, blurb, market and readers, reviewed. Then a 90 day plan. 10 days.</small><span class="fc-f"><span class="sh-p"><strong>$432</strong></span><a class="btn btn-primary" href="?order=path#work" data-order="path">Order</a></span><a class="fc-more" href="#svc-path">Everything included</a></span></div><a class="fc fc-p" href="audio-program/"><img src="audio-program/cover.jpg" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Audio course</span><b>The Tiny-Audience Book Launch System</b><small>Package, pitch and sell your book without 50,000 followers.</small><span class="fc-f"><span class="sh-p"><strong>$79</strong></span><u>See the course</u></span></span></a></div><p class="fp-free"><b>Free first:</b> <a href="answers/">Publish Your Book in 2027</a>. A free 15 page guide.</p></div><div class="fp" role="tabpanel" id="fp-self" aria-labelledby="ft-self" hidden><p class="fp-d">Then you are the publisher now. Learn the job before you spend money on it.</p><div class="fp-c"><a class="fc fc-p" href="self-publish/"><img src="self-publish/cover.jpg" alt="" width="800" height="800" loading="lazy"><span class="fc-b"><span class="fc-k">Do it yourself &middot; Audio course</span><b>Self-Publish Like a Publisher</b><small>17 episodes: production, pricing, promotion and the 12 months after launch.</small><span class="fc-f"><span class="sh-p"><s class="sh-sp-old">$97</s> <strong class="sh-sp">$57</strong> <em class="sh-sp-tag">until Dec 26</em></span><u>See the course</u></span></span></a><div class="fc fc-s"><span class="fc-b"><span class="fc-k">I do it with you &middot; written</span><b>How to Sell Your Book</b><small>Cover, blurb, market and readers, reviewed. Then a 90 day plan. 10 days.</small><span class="fc-f"><span class="sh-p"><strong>$432</strong></span><a class="btn btn-primary" href="?order=path#work" data-order="path">Order</a></span><a class="fc-more" href="#svc-path">Everything included</a></span></div></div><p class="fp-free"><b>Free first:</b> <a href="answers/">Publish Your Book in 2027</a>. A free 15 page guide.</p></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec panel" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow mono">Work with me</p>
+        <h2>I read it. You get it in writing.</h2>
+        <p>Written feedback from someone who used to decide. No vague encouragement, just a clear list of what to fix and why.</p>
+      </div>
+
+      <div class="svc3">
+        <article class="tile svc" id="svc-query">
+          <p class="svc-step mono">About to query</p>
+          <h3>Query Letter and First 15 Pages Review</h3>
+          <p class="svc-for">For you if your query letter is ready and you are about to send it out.</p>
+          <div class="svc-price"><b>$164</b><span>7 days &middot; written</span></div>
+          <ul class="svc-get"><li>Your query tested the way publishers screen</li><li>Where your first 15 pages lose a reader</li><li>A fix list, most urgent first</li><li>3 to 5 comp titles for your query</li></ul>
+          <button class="more" type="button" aria-expanded="false" aria-controls="d-query"><span>Everything included</span><i aria-hidden="true"></i></button>
+          <div class="detail" id="d-query" hidden><ul><li>Your query letter tested against how publishers screen submissions</li><li>Your first 15 pages: where a reader gets bored, confused or leaves</li><li>A fix list ranked by importance, most urgent first</li><li>Comp titles: 3 to 5 comparable bestsellers you can use in your query letter</li><li>One round of follow up questions by email</li></ul></div>
+          <div class="cta">
+            <a class="btn btn-primary" data-product="query" data-price="$164" href="#work">Order for $164</a>
+            
+            <p class="notice" hidden></p>
+          </div>
+        </article>
+        <article class="tile svc popular" id="svc-edit">
+          <p class="svc-step mono">Finished book <span class="svc-pop">Most popular</span></p>
+          <h3>Written Manuscript Edit</h3>
+          <p class="svc-for">For you if your book is finished and you want to know exactly what is on the page before anyone else reads it.</p>
+          <div class="svc-price"><b>$877</b><span>up to 60,000 words &middot; date agreed before you pay</span></div>
+          <ul class="svc-get"><li>A 15 page written report on your whole book</li><li>What to cut, fix and rewrite, chapter by chapter</li><li>Your first 1,000 words rewritten as a sample</li><li>Comp titles and a one sentence pitch</li></ul>
+          <button class="more" type="button" aria-expanded="false" aria-controls="d-edit"><span>Everything included</span><i aria-hidden="true"></i></button>
+          <div class="detail" id="d-edit" hidden><ul><li>A detailed, concrete editorial report of about 15 pages (PDF), guaranteed, sent after I have read the entire book</li><li>What works, what does not, and what weakens the book</li><li>What to improve and what to delete, with specific CUT suggestions</li><li>Notes on structure, pacing, characters and voice, chapter by chapter</li><li>Sentence level fixes with real examples from your pages, including how to repair weak sentence construction</li><li>A fix list ranked by impact, so you know what to rewrite first</li><li>A rewrite of your first 1,000 words as a sample, so you see the fix in action</li><li>Comp titles (3 to 5 comparable bestsellers) and a one sentence pitch for your book</li><li>Follow up questions by email or voice message</li><li>Longer than 60,000 words? Email me before you order. The delivery date is agreed with you before you pay, based on your word count.</li></ul></div>
+          <div class="cta">
+            <a class="btn btn-primary" data-product="edit" data-price="$877" href="#work">Order for $877</a>
+            <a class="svc-sample" href="editing/#sample">See a sample page of my notes &rarr;</a>
+            <p class="notice" hidden></p>
+          </div>
+        </article>
+        <article class="tile svc" id="svc-path">
+          <p class="svc-step mono">Ready to sell</p>
+          <h3>How to Sell Your Book</h3>
+          <p class="svc-for">For you if your book is finished or out, and you don&#8217;t know who buys it or which door to knock on.</p>
+          <div class="svc-price"><b>$432</b><span>10 days &middot; includes an interview</span></div>
+          <ul class="svc-get"><li>Your cover, front and back, reviewed</li><li>A new blurb and back cover synopsis</li><li>Who your readers are and where they buy</li><li>Agent, publisher or self publishing: a verdict and a 90 day plan</li></ul>
+          <button class="more" type="button" aria-expanded="false" aria-controls="d-path"><span>Everything included</span><i aria-hidden="true"></i></button>
+          <div class="detail" id="d-path" hidden><ul><li>A complete marketing audit of your book, in writing, from cover to readers to social networks</li><li>A full review of your cover, front and back, with clear suggestions</li><li>Your book synopsis for the back cover, written from scratch or rewritten from your draft</li><li>Your book description (blurb) for the back cover and the online store page</li><li>A short interview with you about your goals, your book and your life as a writer</li><li>A market analysis: where your book sits, who buys it and who you compete with</li><li>A reader analysis: who your readers are, where they spend time and what makes them buy</li><li>An analysis of your social networks: what works, what does not and where to grow</li><li>A written verdict: traditional publisher, agent, small press or self publishing, and why the other roads do not fit</li><li>A realistic 90 day plan for what to do next</li></ul></div>
+          <div class="cta">
+            <a class="btn btn-primary" data-product="path" data-price="$432" href="#work">Order for $432</a>
+            <a class="svc-sample" href="sell-your-book/">See what the audit covers &rarr;</a>
+            <p class="notice" hidden></p>
+          </div>
+        </article>
+      </div>
+      <p class="svc-trust">Written by me, no AI &middot; confidentiality agreement &middot; 30 day delivery guarantee &middot; prices in US dollars</p>
+      <ol class="stp" aria-label="How it works">
+        <li>You order with your name and email</li><li>I write to you within minutes</li><li>We sign the agreement, you pay</li><li>You send your pages</li><li>You get your report</li>
+      </ol>
+      <div class="full2">
+        <p class="group-label mono">Full for this year &middot; waitlist open</p>
+        <div class="full-row">
+          <article class="tile full fullc">
+            <div class="fullc-h"><h3>The Book Mentorship</h3><span class="stamp stamp-s">Sold out</span></div>
+            <p class="fullc-m"><b>$6,290</b> per year &middot; only 5 writers &middot; your book built step by step with me, from the first idea to the finished manuscript</p>
+            <form class="wait wait-inline" data-list="book-mentorship" novalidate>
+            <label class="wait-label sr" for="w-mentor">All 5 places this year are taken. Get one email when a place opens.</label>
+            <div class="wait-row">
+              <input id="w-mentor" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
+              <button class="btn btn-primary" type="submit">Join the waitlist</button>
+            </div>
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="wait-msg" role="status" aria-live="polite"></p>
+          </form>
+          </article>
+          <article class="tile full fullc">
+            <div class="fullc-h"><h3>The Book Marketing Partnership</h3><span class="stamp stamp-s">Sold out</span></div>
+            <p class="fullc-m"><b>$3,890</b> per year &middot; only 10 authors &middot; I build your marketing plan, then work it with you for a year</p>
+            <form class="wait wait-inline" data-list="author-platform-partnership" novalidate>
+            <label class="wait-label sr" for="w-partner">All 10 places this year are taken. Get one email when a place opens.</label>
+            <div class="wait-row">
+              <input id="w-partner" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
+              <button class="btn btn-primary" type="submit">Join the waitlist</button>
+            </div>
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="wait-msg" role="status" aria-live="polite"></p>
+          </form>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec shelf-sec" id="shelf" aria-labelledby="shelf-h">
+    <div class="wrap">
+      <span id="products" class="anch"></span><span id="self-publish" class="anch"></span><div class="shelf-head">
+        <p class="eyebrow mono">Audio programs and ebooks</p>
+        <h2 id="shelf-h">Learn it yourself, tonight.</h2>
+        <p>Audio programs and ebooks from 15 years on the other side of the desk. Instant download, no account. Listen in the car, on a walk, at work.</p>
+      </div>
+      <div class="shelf">
+        <a class="sh" href="self-publish/"><span class="sh-im"><img src="self-publish/cover.jpg" alt="" loading="lazy" width="800" height="800"><i>New</i></span><span class="sh-k">Audio course &middot; 17 episodes</span><b>Self-Publish Like a Publisher</b><small>Run your book like a publisher runs a company.</small><span class="sh-p"><s class="sh-sp-old">$97</s> <strong class="sh-sp">$57</strong> <em class="sh-sp-tag">until Dec 26</em></span></a>
+        <a class="sh" href="finish-program/"><span class="sh-im"><img src="finish-program/cover.jpg" alt="" loading="lazy" width="800" height="800"></span><span class="sh-k">Audio program &middot; 6 episodes</span><b>Finish Your Book in 2027</b><small>From page 11 to THE END in 90 days.</small><span class="sh-p"><s class="sh-fin-old">$97</s> <strong class="sh-fin">$59</strong> <em class="sh-fin-tag">until Dec 25</em></span></a>
+        <a class="sh" href="first-10-pages/"><span class="sh-im"><img src="first-10-pages/cover.jpg" alt="" loading="lazy" width="800" height="800"></span><span class="sh-k">Audio program &middot; 10 lessons</span><b>The First 10 Pages</b><small>An opening a stranger can&#8217;t stop reading.</small><span class="sh-p"><strong>$37</strong></span></a>
+        <a class="sh" href="audio-program/"><span class="sh-im"><img src="audio-program/cover.jpg" alt="" loading="lazy" width="800" height="800"></span><span class="sh-k">Audio course &middot; 10 episodes</span><b>The Tiny-Audience Book Launch System</b><small>Sell your book without 50,000 followers.</small><span class="sh-p"><strong>$79</strong></span></a>
+        <a class="sh" href="ebooks/#hardest-part"><span class="sh-im"><img src="ebooks/hardest-part-cover-600.webp" alt="" loading="lazy" width="800" height="800"></span><span class="sh-k">Ebook &middot; 58 pages</span><b>The Hardest Part of Writing</b><small>10 problems every writer has, and the fix.</small><span class="sh-p"><s>$19</s> <strong>$13</strong></span></a>
+      </div>
+      <p class="shelf-all"><a href="programs/">See all audio programs and ebooks &rarr;</a></p>
+    </div>
+  </section>
+
+  <script>(function(){var n=new Date();if(n>=new Date("2026-12-26T23:59:00+01:00")){document.querySelectorAll('.sh-sp-old,.sh-sp-tag').forEach(function(e){e.remove()});document.querySelectorAll('.sh-sp').forEach(function(e){e.textContent='$97'})}if(n>=new Date("2026-12-25T23:59:00+01:00")){document.querySelectorAll('.sh-fin-old,.sh-fin-tag').forEach(function(e){e.remove()});document.querySelectorAll('.sh-fin').forEach(function(e){e.textContent='$97'})}})();</script>
 
   <section class="sec panel voices" id="voices" aria-labelledby="voices-h">
     <div class="wrap">
@@ -649,240 +940,85 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <h2 id="voices-h">Writers who pay to read me.</h2>
         <p>Real notes from people who pay for my Substack. Nobody asked them to write this.</p>
       </div>
-      <div class="tm-grid">
-        <figure class="tm">
-          <blockquote>Nobody else shares the same kind of (blunt!) intel that you do. You&#x27;re doing the thing right!</blockquote>
-          <figcaption><b>Tanya B.</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
-          <blockquote>Your work came into my world the day that publisher rejected my book proposal. It was perfect timing for me to see and understand how the publishing world works and why I shouldn&#x27;t give up even after their rejection. There are paths forward I didn&#x27;t yet imagine, but now can.</blockquote>
-          <figcaption><b>Sara E.</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
+      <div class="vt"><figure class="tm">
           <blockquote>Tomas gives a brilliant insight into the publishing world and warns of the pitfalls ahead. Invaluable information from a most reliable source.</blockquote>
           <figcaption><b>Shane O.</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
-          <blockquote>I like you as a person. I think you have integrity and I value that above many things... I don&#x27;t need the blueprint, I need to write. To learn to write, and to keep the noise away. I invest in you, not your book.</blockquote>
-          <figcaption><b>ReadWriteRun</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
+        </figure><figure class="tm">
+          <blockquote>Your work came into my world the day that publisher rejected my book proposal. It was perfect timing for me to see and understand how the publishing world works and why I shouldn&#x27;t give up even after their rejection. There are paths forward I didn&#x27;t yet imagine, but now can.</blockquote>
+          <figcaption><b>Sara E.</b><span class="mono">Paid subscriber</span></figcaption>
+        </figure><figure class="tm">
           <blockquote>Great advice and insight, helping me reassess my relationship to the industry and even if I&#x27;m chasing that prestige, at least I&#x27;m going in clear eyed and sober with the tools to make the most of it.</blockquote>
           <figcaption><b>Jordan S.</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
+        </figure></div>
+<details class="vmore"><summary>Read 6 more</summary><div class="vt"><figure class="tm">
+          <blockquote>Nobody else shares the same kind of (blunt!) intel that you do. You&#x27;re doing the thing right!</blockquote>
+          <figcaption><b>Tanya B.</b><span class="mono">Paid subscriber</span></figcaption>
+        </figure><figure class="tm">
+          <blockquote>I like you as a person. I think you have integrity and I value that above many things... I don&#x27;t need the blueprint, I need to write. To learn to write, and to keep the noise away. I invest in you, not your book.</blockquote>
+          <figcaption><b>ReadWriteRun</b><span class="mono">Paid subscriber</span></figcaption>
+        </figure><figure class="tm">
           <blockquote>You are my first paid subscription on Substack. Not only is your writing exceptional, your engagement, insights, and work ethic is inspiring.</blockquote>
           <figcaption><b>Sean L.</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
+        </figure><figure class="tm">
           <blockquote>Tomas writes with conviction. He was a former well known publisher, and his stories are relevant and interesting. I highly recommend this publication.</blockquote>
           <figcaption><b>Maurice</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
+        </figure><figure class="tm">
           <blockquote>I had to paywall you... your writing is excellent. I believe in your work and I believe in you. Thank you for sharing a real life experience that was painful, brutal and cold.</blockquote>
           <figcaption><b>Cailin</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-        <figure class="tm">
+        </figure><figure class="tm">
           <blockquote>You keep me reading... I&#x27;m a writer and I know how hard that is to do.</blockquote>
           <figcaption><b>Blanche B.</b><span class="mono">Paid subscriber</span></figcaption>
-        </figure>
-      </div>
-      <p class="tm-more"><a href="https://tomasblazo.substack.com" target="_blank" rel="noopener">Read me on Substack</a> and see why 3,500+ people do.</p>
+        </figure></div></details>
+<p class="tm-more"><a href="https://tomasblazo.substack.com" target="_blank" rel="noopener">Read me on Substack</a> and see why 3,500+ people do.</p>
     </div>
   </section>
 
-  <section class="sec" id="tools" aria-labelledby="tools-h">
+  <section class="sec fr" id="tools" aria-labelledby="fr-h">
     <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow mono">Free tools &middot; 2 minutes &middot; no email</p>
-        <h2 id="tools-h">Test your book before anyone else does.</h2>
-        <p>I wrote every question myself, from 15 years of deciding which books got published. You check your book right now, on your own. No need to write to me or order anything.</p>
-      </div>
-      <div class="tb-tools">
-        <a class="tb-tool" href="tools/agent/"><span class="tb-tag">Fiction &amp; nonfiction</span><b>Will an agent request your pages?</b><span>10 questions. An honest score, what to fix, and whether it is ready to send.</span><em>Take the test &rarr;</em></a>
-        <a class="tb-tool" href="tools/editor/"><span class="tb-tag">Fiction &amp; nonfiction</span><b>Does your book need an editor?</b><span>10 questions. Editor, one more draft, or nobody at all. Plus fixes you can do tonight.</span><em>Take the test &rarr;</em></a>
-        <a class="tb-tool" href="my-book/"><span class="tb-tag">Free games</span><b>What should I do with my book?</b><span>Make the calls a publisher makes and see what each one costs you. Leave with a plan.</span><em>Play the games &rarr;</em></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec panel" id="work">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow mono">Work with me</p>
-        <h2>Pick how deep you want to go.</h2>
-        <p>Three programs are open. Two are full for this year. Every open program is written feedback: no vague encouragement, just a clear list of what to fix and why. Every program comes with a confidentiality agreement and a 30 day 100% delivery guarantee.</p>
-      </div>
-
-      <div class="which">
-        <h3>Which one is for me?</h3>
-        <ul>
-          <li><span>You have a query letter and you are about to send it out.</span><b>Query Letter and First 15 Pages</b></li>
-          <li><span>You finished your book and you want to be sure that before it goes out it is 100% ready: no content mistakes, no unclear parts, no inconsistencies.</span><b>Written Manuscript Edit</b></li>
-          <li><span>You do not know how to sell your book or which road to take: publisher, agent or self publishing.</span><b>How to Sell Your Book</b></li>
-          <li><span>You want a mentor beside you from the first idea to the last page.</span><b>The Book Mentorship (full this year)</b></li>
-          <li><span>You want a real marketing plan and a partner who works it with you for a year.</span><b>The Book Marketing Partnership (full this year)</b></li>
+      <h2 id="fr-h">Not ready to buy? Start free.</h2>
+      <div class="fr-g">
+        <a class="fr-m" href="free/"><span class="fr-im"><img src="free/survival-kit.jpg" alt="" loading="lazy"><img src="free/query-page.jpg" alt="" loading="lazy"></span><span><b>2 free PDFs for writers</b><small>The Publishing Survival Kit and the Query Page Template. 15 pages of checklists you can use tonight.</small><span class="btn btn-primary">Get both PDFs free</span></span></a>
+        <ul class="fr-l">
+          <li><a href="tools/agent/"><b>Will an agent request your pages?</b><span>10 questions, 2 minutes</span></a></li>
+          <li><a href="tools/editor/"><b>Does your book need an editor?</b><span>10 questions, 2 minutes</span></a></li>
+          <li><a href="tools/manuscript/"><b>The Publisher&#8217;s Manuscript Test</b><span>A revision plan for your novel, 10 minutes</span></a></li>
+          <li><a href="my-book/"><b>What should I do with my book?</b><span>Free games that end with a plan</span></a></li>
         </ul>
       </div>
+    </div>
+  </section>
 
-      <p class="group-label mono">Open now</p>
-      <div class="tiles three">
-
-        <article class="tile">
-          <div class="tile-top"><span class="pill">Open</span></div>
-          <h3>Query Letter and First 15 Pages Review</h3>
-          <p class="price">$164</p>
-          <p class="sum">The two things a publisher reads before deciding to read anything else.</p>
-          <p class="meta">Written · Query letter + 15 pages · 7 days</p>
-          <p class="nda">Confidentiality agreement included</p>
-          <button class="more" type="button" aria-expanded="false" aria-controls="d-query"><span>What you get</span><i aria-hidden="true"></i></button>
-          <div class="detail" id="d-query" hidden>
-            <ul>
-              <li>Your query letter tested against how publishers screen submissions</li>
-              <li>Your first 15 pages: where a reader gets bored, confused or leaves</li>
-              <li>A fix list ranked by importance, most urgent first</li>
-              <li>Comp titles: 3 to 5 comparable bestsellers you can use in your query letter</li>
-              <li>One round of follow up questions by email</li>
-            </ul>
-            <p class="for"><b>For</b> writers about to submit to agents or publishers.</p>
-          </div>
-          <div class="cta">
-            <a class="btn btn-primary" data-product="query" data-price="$164" href="#work">Order for $164</a>
-            <p class="notice" hidden></p>
-          </div>
-        </article>
-
-        <article class="tile popular">
-          <div class="tile-top"><span class="pill">Open</span><span class="pill pill-pop">Most popular</span></div>
-          <h3>Written Manuscript Edit</h3>
-          <p class="price">$877</p>
-          <p class="sum">I read your whole finished book and send you a detailed, concrete report of about 15 pages (PDF): what works, what does not and exactly how to fix it.</p>
-          <p class="meta">Detailed written report (PDF) · Up to 60,000 words · Delivery agreed by word count</p>
-          <p class="nda">Confidentiality agreement included</p>
-          <button class="more" type="button" aria-expanded="false" aria-controls="d-edit"><span>What you get</span><i aria-hidden="true"></i></button>
-          <div class="detail" id="d-edit" hidden>
-            <ul>
-              <li>A detailed, concrete editorial report of about 15 pages (PDF), guaranteed, sent after I have read the entire book</li>
-              <li>What works, what does not, and what weakens the book</li>
-              <li>What to improve and what to delete, with specific CUT suggestions</li>
-              <li>Notes on structure, pacing, characters and voice, chapter by chapter</li>
-              <li>Sentence level fixes with real examples from your pages, including how to repair weak sentence construction</li>
-              <li>A fix list ranked by impact, so you know what to rewrite first</li>
-              <li>A rewrite of your first 1,000 words as a sample, so you see the fix in action</li>
-              <li>Comp titles (3 to 5 comparable bestsellers) and a one sentence pitch for your book</li>
-              <li>Follow up questions by email or voice message</li>
-              <li>Longer than 60,000 words? Email me before you order. The delivery date is agreed with you before you pay, based on your word count.</li>
-            </ul>
-            <p class="for"><b>For</b> writers with a finished book who want to know exactly what is on the page. This is work on a completed manuscript, not a half written draft.</p>
-          </div>
-          <div class="cta">
-            <a class="btn btn-primary" data-product="edit" data-price="$877" href="#work">Order for $877</a>
-            <a href="editing/#sample" style="display:block;margin-top:10px;font-size:14px">See a sample page of my notes &rarr;</a>
-            <p class="notice" hidden></p>
-          </div>
-        </article>
-
-        <article class="tile">
-          <div class="tile-top"><span class="pill">Open</span></div>
-          <h3>How to Sell Your Book</h3>
-          <p class="price">$432</p>
-          <p class="sum">A complete marketing audit of your book: cover, back cover copy, market, readers and social networks, then a verdict on which publishing road fits you.</p>
-          <p class="meta">Written · Includes an interview · 10 days</p>
-          <p class="nda">Confidentiality agreement included</p>
-          <button class="more" type="button" aria-expanded="false" aria-controls="d-path"><span>What you get</span><i aria-hidden="true"></i></button>
-          <div class="detail" id="d-path" hidden>
-            <ul>
-              <li>A complete marketing audit of your book, in writing, from cover to readers to social networks</li>
-              <li>A full review of your cover, front and back, with clear suggestions</li>
-              <li>Your book synopsis for the back cover, written from scratch or rewritten from your draft</li>
-              <li>Your book description (blurb) for the back cover and the online store page</li>
-              <li>A short interview with you about your goals, your book and your life as a writer</li>
-              <li>A market analysis: where your book sits, who buys it and who you compete with</li>
-              <li>A reader analysis: who your readers are, where they spend time and what makes them buy</li>
-              <li>An analysis of your social networks: what works, what does not and where to grow</li>
-              <li>A written verdict: traditional publisher, agent, small press or self publishing, and why the other roads do not fit</li>
-              <li>A realistic 90 day plan for what to do next</li>
-            </ul>
-            <p class="for"><b>For</b> writers with a finished or almost finished book who need a cover and a pitch that sell, and do not know yet which door to knock on.</p>
-          </div>
-          <div class="cta">
-            <a class="btn btn-primary" data-product="path" data-price="$432" href="#work">Order for $432</a>
-            <p class="notice" hidden></p>
-          </div>
-        </article>
+  <section class="bk" id="books" aria-labelledby="bk-h">
+    <div class="wrap bk-grid">
+      <div class="bk-t">
+        <h2 id="bk-h"><span class="bk-n" id="bkn">130,000+</span> copies sold.</h2>
+        <p>Across the 8 books I&#8217;ve written. I know what a finished book costs.</p>
       </div>
-      <p class="fineprint">All prices are in US dollars.</p>
-      <p class="fineprint"><b>Thank you, your order is registered.</b> I get back to you within a few minutes with the details of how we work together.</p>
+      <ul class="bk-row"><li><img src="book-goodpoint.jpg" width="420" height="596" alt="Goodpoint" title="Goodpoint"></li><li><img src="book-curio.jpg" width="301" height="405" alt="Curio: A Tree from Adirondack" title="Curio: A Tree from Adirondack"></li><li><img src="book-harmony.jpg" width="302" height="476" alt="The Harmony of Living" title="The Harmony of Living"></li><li><img src="book-start-writing.jpg" width="300" height="445" alt="How You Can Start Writing Your Book Successfully" title="How You Can Start Writing Your Book Successfully"></li><li><img src="book-6-routines.jpg" width="301" height="422" alt="6 Routines of Successful Persons" title="6 Routines of Successful Persons"></li><li><img src="book-3-kroky.jpg" width="357" height="506" alt="3 kroky k pokojnému životu" title="3 kroky k pokojnému životu"></li><li><img src="book-ako-zit.jpg" width="314" height="493" alt="Ako žiť jednoduchšie pomocou afirmácií" title="Ako žiť jednoduchšie pomocou afirmácií"></li><li><img src="book-100-afirmacii.jpg" width="360" height="478" alt="100 pozitívnych afirmácií" title="100 pozitívnych afirmácií"></li></ul>
+      <p class="bk-note">In English and Slovak. Some under the pen name Roberto F. Canducci.</p>
+    </div>
+  </section>
 
-      <p class="group-label gap-top mono">Full for this year</p>
-      <div class="tiles two">
-
-        <article class="tile full">
-          <div class="tile-top"><span class="stamp">Sold out</span></div>
-          <h3>The Book Mentorship</h3>
-          <p class="price">$6,290<small>per year</small></p>
-          <div class="limit"><span class="limit-tag">Only 5 writers per year</span><button class="tip" type="button" aria-label="Why only 5 places">i</button><span class="tip-text" role="tooltip">I do all of this work myself, one to one, with no assistants and no AI. That is why I can only take 5 writers a year. More clients would mean less of me for each of you.</span></div>
-          <p class="sum">Your book built step by step, with a mentor at your side: from the first idea to the finished manuscript.</p>
-          <p class="meta">12 months · 5 writers per year · Confidential</p>
-          <p class="nda">Confidentiality agreement included</p>
-          <p class="split"><b>Pay in 2 parts:</b> $3,500 to start, $2,790 within 60 days.</p>
-          <button class="more" type="button" aria-expanded="false" aria-controls="d-mentor"><span>What it is</span><i aria-hidden="true"></i></button>
-          <div class="detail" id="d-mentor" hidden>
-            <ul>
-              <li>I guide you step by step as your mentor, in private, from the first idea to the last page</li>
-              <li>We build the plan for the whole book together: your goal, the story, the characters and the key decisions</li>
-              <li>Fiction or nonfiction, we map the full outline of the book before you write</li>
-              <li>We go through the book chapter by chapter, with my guidance and feedback on every chapter</li>
-              <li>Synopsis, book description and cover copy prepared with you</li>
-              <li>A marketing plan and the preparation of your book for launch</li>
-              <li>A weekly chat as needed: call, video, Zoom or in person, agreed with you</li>
-              <li>A signed confidentiality agreement. I tell nobody anything about your book.</li>
-            </ul>
-            <p class="for"><b>For</b> writers who want a mentor for the whole journey: step by step, in private, until the book is finished.</p>
-          </div>
-          <form class="wait" data-list="book-mentorship" novalidate>
-            <label class="wait-label" for="w-mentor">All 5 places this year are taken. Get one email when a place opens.</label>
-            <div class="wait-row">
-              <input id="w-mentor" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
-              <button class="btn btn-primary" type="submit">Join the waitlist</button>
-            </div>
-            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <p class="wait-note">Free. One email when a place opens. Nothing else.</p>
-            <p class="wait-msg" role="status" aria-live="polite"></p>
-          </form>
-        </article>
-
-        <article class="tile full">
-          <div class="tile-top"><span class="stamp">Sold out</span></div>
-          <h3>The Book Marketing Partnership</h3>
-          <p class="price">$3,890<small>per year</small></p>
-          <div class="limit"><span class="limit-tag">Only 10 authors per year</span><button class="tip" type="button" aria-label="Why only 10 places">i</button><span class="tip-text" role="tooltip">I do all of this work myself, with no assistants and no AI. That is why I can only take 10 authors a year. More clients would mean less of me for each of you.</span></div>
-          <p class="sum">I build the complete marketing plan for your book, then I work it with you for a year as your personal marketing and PR manager.</p>
-          <p class="meta">12 months · 10 authors per year</p>
-          <p class="nda">Confidentiality agreement included</p>
-          <p class="split"><b>Pay in 2 parts:</b> $2,000 to start, $1,890 within 60 days.</p>
-          <button class="more" type="button" aria-expanded="false" aria-controls="d-partner"><span>What it is</span><i aria-hidden="true"></i></button>
-          <div class="detail" id="d-partner" hidden>
-            <ul>
-              <li>We set your goals together, then I build a realistic marketing plan for your book that we follow step by step</li>
-              <li>Bonus: I run or direct your Substack and one more social network, with the content plan and Notes planned in advance</li>
-              <li>Once a week we check your writing progress and what the plan needs next</li>
-              <li>We track your stats and results regularly and adjust the plan as we learn what works</li>
-              <li>After 12 months you own a proven marketing playbook you can reuse for your next books</li>
-            </ul>
-            <p class="for"><b>For</b> authors who want a real plan and a partner who stays with them, not a one time consultation.</p>
-          </div>
-          <form class="wait" data-list="author-platform-partnership" novalidate>
-            <label class="wait-label" for="w-partner">All 10 places this year are taken. Get one email when a place opens.</label>
-            <div class="wait-row">
-              <input id="w-partner" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
-              <button class="btn btn-primary" type="submit">Join the waitlist</button>
-            </div>
-            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <p class="wait-note">Free. One email when a place opens. Nothing else.</p>
-            <p class="wait-msg" role="status" aria-live="polite"></p>
-          </form>
-        </article>
+  <section class="sec panel" id="about">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="tomas-blazo-about-800.webp" width="800" height="1060" alt="Tomas Blazo, author and former publisher" loading="lazy">
+      </figure>
+      <div class="about-copy">
+        <p class="eyebrow mono">About Tomas Blazo</p>
+        <h2>Publishing and Writing Expert</h2>
+        <p>I did not take the traditional path to becoming a writer.</p>
+        <p>My first book sold well enough that I decided to build something bigger. I founded a publishing house that brought authors like Arnold Schwarzenegger and Jordan Belfort to Central European readers. For 15 years I ran that company, worked with global names and published titles that sold hundreds of thousands of copies. Authors I worked with include New York Times bestsellers such as Mitch Albom, Bronnie Ware and Randy Gage.</p>
+        <p><b>Then it all fell apart.</b></p>
+        <p>Four years behind bars with nothing but a pen, notebook pages and time taught me more about the raw truth of storytelling than any boardroom ever could. I have seen the view from the top. I have lived at rock bottom. Between those two worlds I held onto the only constant that kept me sane: writing.</p>
+        <p>I read manuscripts for a living, so I know the exact page where a reader quits. I will not tell you your book is great when it isn't. Flattery is the most expensive thing a writer can buy.</p>
+        <details class="amore"><summary>What I write on Substack</summary><ul>
+          <li><b>The Other Side of the Desk:</b> my main series, including The Writer's Blueprint, a framework on how to outline, write, finish and publish books that sell, built on 15 years of industry experience.</li>
+          <li><b>Behind the Purple Door:</b> my true prison story.</li>
+          <li><b>Short stories and serialized novels.</b></li>
+        </ul>
+        </details>
+        <a class="btn btn-ghost" href="https://tomasblazo.substack.com" data-substack target="_blank" rel="noopener">Read The Other Side of the Desk</a>
       </div>
     </div>
   </section>
@@ -903,118 +1039,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <button class="btn btn-primary" type="submit">Send message</button>
           <p class="wait-msg" role="status" aria-live="polite"></p>
         </form>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec panel how" aria-labelledby="how-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow mono">How it works</p>
-        <h2 id="how-h">From order to result. Five steps.</h2>
-      </div>
-      <ol class="steps five">
-        <li>
-          <h3>Choose and order</h3>
-          <p>Leave your name and email. I get back to you within a few minutes with the payment details. All prices are in US dollars. The yearly programs can be paid in 2 parts.</p>
-        </li>
-        <li>
-          <h3>I contact you</h3>
-          <p>Within a few minutes of your order I write to you personally with the specifics of how we work together.</p>
-        </li>
-        <li>
-          <h3>We sign confidentiality</h3>
-          <p>Before you send me anything, we sign the confidentiality agreement. Your book stays between us.</p>
-        </li>
-        <li>
-          <h3>You send, we start</h3>
-          <p>Written programs: send your pages as Word or PDF. Yearly programs: we set the plan and book the first call.</p>
-        </li>
-        <li>
-          <h3>You get the result</h3>
-          <p>Written programs arrive by the agreed delivery date. Yearly programs run with a weekly chat and a plan we review together.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sec" id="products" style="padding-top:0">
-    <div class="wrap">
-      <article class="np reveal-np" id="self-publish">
-        <a class="np-cover" href="self-publish/" aria-hidden="true" tabindex="-1"><span class="np-new">New</span><img src="self-publish/cover.jpg" width="800" height="800" alt="" loading="lazy"></a>
-        <div class="np-body">
-          <span class="np-tag">New audio course · 17 episodes + 28-page workbook</span>
-          <h3>Self-Publish Like a Publisher</h3>
-          <p>You didn't just write a book. You started a company. Platforms, formats, production, pricing, Substack, reviews, promotion, bookstores and the 12 months after launch. Everything I know about self-publishing and selling a book.</p>
-          <p class="np-price"><s class="js-sp-old">$97</s> <b class="js-sp-price">$57</b> <span class="js-sp-tag">Launch price until December 26</span></p>
-          <div class="np-cta"><a class="np-btn" href="self-publish/"><b style="font-weight:700">See the course</b> <span aria-hidden="true">&rarr;</span></a><a class="np-link" href="self-publish/#sample">Hear 6 minutes free</a></div>
-        </div>
-      </article>
-      <a class="tb-all" href="programs/">
-        <span class="tb-all-k">Audio programs &middot; Ebooks</span>
-        <b>Discover all my audio programs and ebooks</b>
-        <span>Finish your book, write an opening a stranger can't stop reading, launch without 50,000 followers. Find the one that fits where you are.</span>
-        <em>See all programs &rarr;</em>
-      </a>
-    </div>
-  </section>
-
-  <section class="sec panel" id="about">
-    <div class="wrap about-grid">
-      <figure>
-        <img src="tomas-blazo-about.jpg" width="800" height="1060" alt="Tomas Blazo, author and former publisher" loading="lazy">
-      </figure>
-      <div class="about-copy">
-        <p class="eyebrow mono">About Tomas Blazo</p>
-        <h2>Publishing and Writing Expert</h2>
-        <p>I did not take the traditional path to becoming a writer.</p>
-        <p>My first book sold well enough that I decided to build something bigger. I founded a publishing house that brought authors like Arnold Schwarzenegger and Jordan Belfort to Central European readers. For 15 years I ran that company, worked with global names and published titles that sold hundreds of thousands of copies. Authors I worked with include New York Times bestsellers such as Mitch Albom, Bronnie Ware and Randy Gage.</p>
-        <p><b>Then it all fell apart.</b></p>
-        <p>Four years behind bars with nothing but a pen, notebook pages and time taught me more about the raw truth of storytelling than any boardroom ever could. I have seen the view from the top. I have lived at rock bottom. Between those two worlds I held onto the only constant that kept me sane: writing.</p>
-        <p>I read manuscripts for a living, so I know the exact page where a reader quits. I will not tell you your book is great when it isn't. Flattery is the most expensive thing a writer can buy.</p>
-        <p class="lead-in">On Substack I write:</p>
-        <ul>
-          <li><b>The Other Side of the Desk:</b> my main series, including The Writer's Blueprint, a framework on how to outline, write, finish and publish books that sell, built on 15 years of industry experience.</li>
-          <li><b>Behind the Purple Door:</b> my true prison story.</li>
-          <li><b>Short stories and serialized novels.</b></li>
-        </ul>
-        <a class="btn btn-ghost" href="https://tomasblazo.substack.com" data-substack target="_blank" rel="noopener">Read The Other Side of the Desk</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec panel" id="books" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow mono">My books</p>
-        <h2>8 books of my own.</h2>
-        <p>I write what I teach. I know what a finished book costs.</p>
-      </div>
-      <div class="books-row">
-        <figure class="book"><img src="book-goodpoint.jpg" width="420" height="596" alt="Goodpoint, a novel by Roberto Canducci" loading="lazy"><figcaption><b>Goodpoint</b>A novel</figcaption></figure>
-        <figure class="book"><img src="book-curio.jpg" width="301" height="405" alt="Curio, A Tree from Adirondack, a Christmas story" loading="lazy"><figcaption><b>Curio: A Tree from Adirondack</b>A Christmas story</figcaption></figure>
-        <figure class="book"><img src="book-harmony.jpg" width="302" height="476" alt="The Harmony of Living" loading="lazy"><figcaption><b>The Harmony of Living</b>10 simple steps</figcaption></figure>
-        <figure class="book"><img src="book-start-writing.jpg" width="300" height="445" alt="How You Can Start Writing Your Book Successfully" loading="lazy"><figcaption><b>How You Can Start Writing Your Book Successfully</b>On writing a book</figcaption></figure>
-        <figure class="book"><img src="book-6-routines.jpg" width="301" height="422" alt="6 Routines of Successful Persons" loading="lazy"><figcaption><b>6 Routines of Successful Persons</b>Personal development</figcaption></figure>
-      </div>
-      <p class="books-note">Some of my books were published under the pen name Roberto F. Canducci.</p>
-      <p class="group-label gap-top mono">Also published in Slovak</p>
-      <div class="books-sk">
-        <figure class="book"><img src="book-3-kroky.jpg" width="357" height="506" alt="3 kroky k pokojnému životu" loading="lazy"><figcaption><b>3 kroky k pokojnému životu</b></figcaption></figure>
-        <figure class="book"><img src="book-ako-zit.jpg" width="314" height="493" alt="Ako žiť jednoduchšie pomocou afirmácií" loading="lazy"><figcaption><b>Ako žiť jednoduchšie pomocou afirmácií</b>with Vladimíra Šebová</figcaption></figure>
-        <figure class="book"><img src="book-100-afirmacii.jpg" width="360" height="478" alt="100 pozitívnych afirmácií" loading="lazy"><figcaption><b>100 pozitívnych afirmácií</b>with Vladimíra Šebová</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" style="padding-top:0">
-    <div class="wrap">
-      <div class="free-band">
-        <div>
-          <h2>Not ready to buy? Start free.</h2>
-          <p>Every subscriber gets two free downloads: the Publishing Survival Kit and the Query Page Template. Paid members also get a one sentence pitch for their book and a Personal Review of their title, cover or synopsis.</p>
-        </div>
-        <a class="btn btn-primary" href="https://tomasblazo.substack.com" data-substack target="_blank" rel="noopener">Join on Substack</a>
       </div>
     </div>
   </section>
@@ -1073,6 +1097,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       </div>
     </div>
   </section>
+
   <section class="sec panel" id="legal" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head">
@@ -1457,4 +1482,26 @@ if(new Date()>=new Date("2026-12-25T23:59:00+01:00"))document.querySelectorAll('
 }
 </style>
 <script>(function(){var h=document.querySelector('header.top');if(!h||h.querySelector('.tb-burger'))return;var n=h.querySelector('.nav');if(!n)return;var w=n.parentNode;var b=document.createElement('button');b.type='button';b.className='tb-burger';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Menu');b.innerHTML='Menu <span aria-hidden="true">&#9776;</span>';b.addEventListener('click',function(){var o=h.classList.toggle('tb-open');b.setAttribute('aria-expanded',o?'true':'false')});w.insertBefore(b,n);})();</script>
+<script>(function(){document.querySelectorAll('.pick-b').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});t.classList.add('flash');setTimeout(function(){t.classList.remove('flash')},1600);});});})();</script>
+<script>(function(){var w=['query letter','first 15 pages','whole manuscript','cover and blurb'],i=0,el=document.getElementById('rot');if(!el||matchMedia('(prefers-reduced-motion:reduce)').matches)return;setInterval(function(){el.classList.add('out');setTimeout(function(){i=(i+1)%w.length;el.textContent=w[i];el.classList.remove('out')},350)},2400);})();</script>
+<div class="mbar" id="mbar"><a class="btn btn-primary" href="#finder">Find what your book needs</a></div>
+<script>(function(){
+var T=[].slice.call(document.querySelectorAll('.ft'));
+function sel(t,f){T.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(f)t.focus();}
+T.forEach(function(t,i){t.addEventListener('click',function(){sel(t);if(innerWidth<900){var p=document.querySelector('.fps');var y=p.getBoundingClientRect();if(y.top>innerHeight*.35)scrollTo({top:scrollY+y.top-innerHeight*.3,behavior:calm?'auto':'smooth'});}});
+t.addEventListener('keydown',function(e){var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();sel(T[(i+d+T.length)%T.length],true);});});
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('[data-order]').forEach(function(a){a.addEventListener('click',function(e){var o=document.querySelector('.svc [data-product="'+a.getAttribute('data-order')+'"]');if(o){e.preventDefault();o.click();}});});
+document.querySelectorAll('.fc-more').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:calm?'auto':'smooth',block:'center'});t.classList.add('flash');setTimeout(function(){t.classList.remove('flash')},1600);});});
+if('IntersectionObserver' in window){
+var n=document.getElementById('bkn');if(n&&!calm){var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();var t0=null;requestAnimationFrame(function st(t){t0=t0||t;var k=Math.min(1,(t-t0)/1300);k=1-Math.pow(1-k,3);n.textContent=Math.round(130000*k/500)*500>=130000?'130,000+':(Math.round(130000*k/500)*500).toLocaleString('en-US');if(k<1)requestAnimationFrame(st);});},{threshold:.6});o.observe(n);}
+var b=document.getElementById('mbar'),seen={};var o2=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id||'hero']=e.isIntersecting});var hide=Object.keys(seen).some(function(k){return seen[k]});b.classList.toggle('on',!hide&&!document.getElementById('tb-cookie'));});
+['.hero','#finder','#work','#contact'].forEach(function(q){var x=document.querySelector(q);if(x)o2.observe(x)});}
+})();</script>
+<script>(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var o=document.querySelector('.oldschool'),p=document.querySelector('.promise'),c=document.querySelector('.creds');
+function count(el){var n=el.firstChild;if(!n||n.nodeType!==3)return;var full=n.nodeValue,m=full.match(/^[\d,]+/);if(!m)return;var to=+m[0].replace(/,/g,''),rest=full.slice(m[0].length),t0=null;
+requestAnimationFrame(function st(t){t0=t0||t;var k=Math.min(1,(t-t0)/1100),v=Math.round(to*(1-Math.pow(1-k,3)));n.nodeValue=k<1?v.toLocaleString('en-US')+rest:full;if(k<1)requestAnimationFrame(st);});}
+[o,p,c].forEach(function(x){if(!x)return;if(x.getBoundingClientRect().top<innerHeight*.75)return;x.classList.add('pre');var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();x.classList.add('go');x.classList.remove('pre');if(x===c)x.querySelectorAll('li b').forEach(function(b,i){setTimeout(function(){count(b)},i*130)});},{threshold:.35});io.observe(x);});
+})();</script>
 </body></html>
