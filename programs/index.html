@@ -543,12 +543,14 @@ function ready(){if(!c)show();var f=document.querySelector('footer');if(f&&!docu
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
 })();
 </script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<style id="tb-logo-css">a.brand{display:inline-flex!important;align-items:center;gap:12px;white-space:nowrap}a.brand .tb-logo{width:auto;height:38px;display:block;flex:none;margin:0;border:0;border-radius:0}@media(max-width:640px){a.brand{gap:9px;letter-spacing:.14em!important}a.brand .tb-logo{height:34px}}@media(min-width:1061px){header.top:has(.nav-cta) .wrap{max-width:1160px}header.top:has(.nav-cta) a.brand{gap:10px;letter-spacing:.05em!important}}@media(min-width:1061px) and (max-width:1190px){header.top:has(.nav-cta) a.brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}@media(max-width:1060px){header.top:has(.nav-cta) .wrap{flex-wrap:nowrap!important;align-items:center}header.top .tb-burger{display:inline-flex!important;align-items:center;gap:8px;margin-left:auto;background:transparent;border:1px solid #4a4036;color:#eee4d6;border-radius:999px;padding:8px 16px;min-height:44px;font:600 15px Arial,sans-serif;cursor:pointer}header.top:has(.tb-burger) .nav{display:none!important}header.top.tb-open .wrap{flex-wrap:wrap!important}header.top.tb-open:has(.tb-burger) .nav{display:flex!important;flex-direction:column;align-items:stretch;width:100%;gap:4px;padding:12px 0 6px}header.top.tb-open .nav>a,header.top.tb-open .dd-btn{text-align:left;font-size:16px!important;padding:11px 14px!important}header.top.tb-open .nav-cta{text-align:center!important}}html{overflow-x:clip}</style>
 </head><body>
 <a id="tb-vbar" href="../vault/" style="display:block;text-align:center;background:#dba35c;color:#1a1208;font:600 13px/1.4 'IBM Plex Mono',monospace;letter-spacing:.06em;padding:7px 14px;text-decoration:none">&#10022; The 2027 Book Vault &middot; last call $147 &middot; ends December 25 &rarr;</a><script>if(new Date()>=new Date("2026-12-25T23:59:00+01:00")){var vb=document.getElementById("tb-vbar");if(vb)vb.remove();}</script>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../#top">Tomas Blazo</a>
+    <a class="brand" href="../#top"><img class="tb-logo" src="../logo-tb.svg" alt="" width="61" height="38"><span>Tomas Blazo</span></a>
     <nav class="nav" aria-label="Main">
       <div class="dd js-dd">
         <button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true">Audio programs <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>

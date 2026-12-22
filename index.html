@@ -725,13 +725,51 @@ header.top a:first-child{display:inline-flex;align-items:center;min-height:44px}
 a,button,summary{touch-action:manipulation}
 body{padding-bottom:72px}
 }
+.panel .faq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:10px;max-width:none}
+.panel .faq details{padding:0;min-width:0;transition:border-color .2s}
+.panel .faq details:hover{border-color:#dba35c}
+.panel .faq summary{font-size:17px;line-height:1.3;padding:14px 16px;min-height:76px;height:100%;box-sizing:border-box;gap:10px}
+.panel .faq summary::after{font-size:20px;flex:none}
+.panel .faq details[open]{grid-column:1/-1;border-color:#dba35c}
+.panel .faq details[open] summary{height:auto;min-height:0;font-size:21px}
+.panel .faq details[open]>:not(summary){padding-inline:16px;animation:osIn .3s both}
+#terms .sec-head,#legal .sec-head{margin-bottom:18px}
+@media(max-width:1000px){.panel .faq{grid-template-columns:repeat(3,minmax(0,1fr))}#legal .faq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.panel .faq{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.panel .faq summary{font-size:15.5px;padding:11px 12px;min-height:66px;gap:6px;overflow-wrap:anywhere;hyphens:manual}.panel .faq details[open] summary{font-size:19px}.panel .faq details[open]>:not(summary){padding-inline:12px}}
+@media(prefers-reduced-motion:reduce){.panel .faq details[open]>:not(summary){animation:none}}
+
+.ft2{background:#12100e;padding:0 0 34px;border-top:1px solid var(--rule)}
+.ft-cta{display:flex;justify-content:space-between;align-items:center;gap:28px;padding:46px 0;border-bottom:1px solid var(--rule)}
+.foot .ft-h{font:600 34px/1.15 var(--font-display);color:var(--text);margin:0}.ft-h em{color:var(--amber);font-weight:400}
+.ft-b{display:flex;gap:12px;flex:none}
+.ft-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding:38px 0}
+.ft-cols h3{font:500 12px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0 0 10px}
+.foot .ft-cols a{display:block;color:#d0c4b4;text-decoration:none;font-size:15.5px;line-height:1.35;padding:7px 0;margin:0;overflow-wrap:anywhere}
+.foot .ft-cols a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.ft-legal{border-top:1px solid var(--rule);padding:24px 0 26px}
+.foot .ft-lh{font-size:15px;color:var(--text);font-weight:600;margin:0 0 12px}.ft-lh span{font-weight:400;color:var(--muted);font-size:13.5px;margin-left:8px}
+.ft-legal .faq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:none;border:0}
+.ft-legal details{border:1px solid var(--rule);border-radius:8px;min-width:0;background:#1a1715}
+.ft-legal details:hover,.ft-legal details[open]{border-color:var(--amber)}
+.ft-legal summary{font:500 15px var(--font-body);padding:0 14px;min-height:46px;gap:8px}
+.ft-legal summary::after{font-size:17px}
+.ft-legal details[open]{grid-column:1/-1}
+.ft-legal details[open]>:not(summary){padding:4px 14px 14px;max-width:46em}
+.ft-end{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;border-top:1px solid var(--rule);padding-top:18px}
+.foot .ft-end p{font-size:13.5px;line-height:1.55;color:var(--muted);margin:0}
+.ft-end .links{flex:none}.ft-end .links a{margin:0!important;display:inline-flex;min-height:32px;align-items:center;white-space:nowrap}
+@media(max-width:900px){.ft-cta{flex-direction:column;align-items:flex-start}.ft-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-legal .faq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ft-cta{padding:34px 0;gap:20px}.foot .ft-h{font-size:27px}.ft-b{flex-direction:column;width:100%}.ft-b .btn{width:100%;text-align:center;justify-content:center}.ft-cols{gap:26px 16px;padding:30px 0}.foot .ft-cols a{padding:10px 0;font-size:15px}.ft-end{flex-direction:column;gap:6px}.ft-lh span{display:block;margin:2px 0 0}}
+.foot a.btn-primary{color:#1a1208}
 </style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style id="tb-logo-css">a.brand{display:inline-flex!important;align-items:center;gap:12px;white-space:nowrap}a.brand .tb-logo{width:auto;height:38px;display:block;flex:none;margin:0;border:0;border-radius:0}@media(max-width:640px){a.brand{gap:9px;letter-spacing:.14em!important}a.brand .tb-logo{height:34px}}@media(min-width:1061px){header.top:has(.nav-cta) .wrap{max-width:1160px}header.top:has(.nav-cta) a.brand{gap:10px;letter-spacing:.05em!important}}@media(min-width:1061px) and (max-width:1190px){header.top:has(.nav-cta) a.brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}@media(max-width:1060px){header.top:has(.nav-cta) .wrap{flex-wrap:nowrap!important;align-items:center}header.top .tb-burger{display:inline-flex!important;align-items:center;gap:8px;margin-left:auto;background:transparent;border:1px solid #4a4036;color:#eee4d6;border-radius:999px;padding:8px 16px;min-height:44px;font:600 15px Arial,sans-serif;cursor:pointer}header.top:has(.tb-burger) .nav{display:none!important}header.top.tb-open .wrap{flex-wrap:wrap!important}header.top.tb-open:has(.tb-burger) .nav{display:flex!important;flex-direction:column;align-items:stretch;width:100%;gap:4px;padding:12px 0 6px}header.top.tb-open .nav>a,header.top.tb-open .dd-btn{text-align:left;font-size:16px!important;padding:11px 14px!important}header.top.tb-open .nav-cta{text-align:center!important}}html{overflow-x:clip}</style>
 </head><body>
 <a id="tb-vbar" href="vault/" style="display:block;text-align:center;background:#dba35c;color:#1a1208;font:600 13px/1.4 'IBM Plex Mono',monospace;letter-spacing:.06em;padding:7px 14px;text-decoration:none">&#10022; The 2027 Book Vault &middot; last call $147 &middot; ends December 25 &rarr;</a><script>if(new Date()>=new Date("2026-12-25T23:59:00+01:00")){var vb=document.getElementById("tb-vbar");if(vb)vb.remove();}</script>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Tomas Blazo</a>
+    <a class="brand" href="#top"><img class="tb-logo" src="logo-tb.svg" alt="" width="61" height="38"><span>Tomas Blazo</span></a>
     <nav class="nav" aria-label="Main">
       <div class="dd js-dd">
         <button type="button" class="dd-btn" aria-expanded="false" aria-haspopup="true">Audio programs <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
@@ -1050,64 +1088,69 @@ body{padding-bottom:72px}
         <h2>FAQ</h2>
       </div>
       <div class="faq">
-        <details>
+        <details name="faq">
           <summary>Who is this for?</summary>
           <p>Writers working on a book in English, fiction or nonfiction, from first draft to submission. If you want honest feedback instead of applause, you are in the right place.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Do you guarantee a publishing deal?</summary>
           <p>No. Nobody honest can. I guarantee a clear, specific diagnosis of your pages and a list of what to fix. What you do with it is up to you.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>How long does it take?</summary>
           <p>Query Letter and First 15 Pages Review: 7 days. How to Sell Your Book: 10 days. Written Manuscript Edit: the delivery date is agreed with you before you pay, based on your word count. The clock starts when I receive your material.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>What if something goes wrong?</summary>
           <p>You are covered by a 100% delivery guarantee for 30 days. If I do not deliver the work I promised within 30 days of your order, write to me and you get every cent back. Once the work is delivered, the guarantee is fulfilled. I do not promise that you will like what I tell you, because honest feedback is not always pleasant.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Is my book kept confidential?</summary>
           <p>100%. A confidentiality agreement comes automatically with every program. I tell nobody anything about your book.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Do you use AI?</summary>
           <p>No. I do everything myself. Your manuscript and your feedback never go through AI. It is old school work, done by one human who has read thousands of manuscripts.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Can I pay in installments?</summary>
           <p>Yes, for the two yearly programs. The Book Mentorship: $3,500 to start and $2,790 within 60 days. The Book Marketing Partnership: $2,000 to start and $1,890 within 60 days. The three open programs are paid in full.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Why are some programs limited to 5 or 10 people a year?</summary>
           <p>Because I do all the work myself, one to one. I cannot give you my full attention if I take on more clients, so I do not.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>Who owns my work?</summary>
           <p>You do. Your manuscript stays yours and stays private. I never share it or use it anywhere.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>How do payments work?</summary>
           <p>Ebooks and audio programs you pay right away and download instantly. For the written programs you send an order request here, I email you the payment details within a few minutes and the work starts when your payment arrives. All prices are in US dollars.</p>
         </details>
-        <details>
+        <details name="faq">
           <summary>How does the waitlist work?</summary>
           <p>Joining is free. When a place opens in a full program, you get one email. Nothing else, and you can ignore it.</p>
         </details>
       </div>
     </div>
   </section>
+</main>
 
-  <section class="sec panel" id="legal" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow mono">Legal</p>
-        <h2>Terms, refunds, confidentiality and privacy.</h2>
-        <p class="upd">Last updated: 7 November 2026.</p>
-      </div>
+<footer class="foot ft2">
+  <div class="wrap">
+    <div class="ft-cta"><p class="ft-h">Somebody will judge your first page.<br><em>Let me do it first.</em></p>
+      <div class="ft-b"><a class="btn btn-primary" href="#finder">Find what your book needs</a><a class="btn btn-ghost" href="free/">Get 2 free PDFs</a></div></div>
+    <nav class="ft-cols" aria-label="Footer">
+      <div><h3>Work with me</h3><a href="#work">Query and First 15 Pages</a><a href="editing/">Written Manuscript Edit</a><a href="sell-your-book/">How to Sell Your Book</a><a href="#contact">Ask me a question</a></div>
+      <div><h3>Learn it yourself</h3><a href="self-publish/">Self-Publish Like a Publisher</a><a href="finish-program/">Finish Your Book in 2027</a><a href="first-10-pages/">The First 10 Pages</a><a href="audio-program/">Tiny-Audience Launch System</a><a href="ebooks/#hardest-part">The Hardest Part of Writing</a></div>
+      <div><h3>Free</h3><a href="tools/manuscript/">Manuscript test</a><a href="tools/agent/">Agent test</a><a href="tools/editor/">Editor test</a><a href="my-book/">What to do with my book</a><a href="free/">2 free PDFs</a></div>
+      <div><h3>Tomas Blazo</h3><a href="#about">About me</a><a href="#terms">FAQ</a><a href="https://tomasblazo.substack.com" target="_blank" rel="noopener">Substack &#8599;</a><a href="mailto:tomas@tomasblazo.com">tomas@tomasblazo.com</a></div>
+    </nav>
+    <div id="legal" class="ft-legal"><p class="ft-lh">Legal <span>Last updated: 7 November 2026</span></p>
       <div class="faq legalbox">
 
-        <details id="legal-terms">
+        <details name="legal" id="legal-terms">
           <summary>Terms and Conditions</summary>
           <div class="legal">
             <h4>1. Who I am</h4>
@@ -1143,7 +1186,7 @@ body{padding-bottom:72px}
           </div>
         </details>
 
-        <details id="legal-refunds">
+        <details name="legal" id="legal-refunds">
           <summary>Refund Policy</summary>
           <div class="legal">
             <h4>100% Delivery guarantee, 30 days</h4>
@@ -1162,7 +1205,7 @@ body{padding-bottom:72px}
           </div>
         </details>
 
-        <details id="legal-confidentiality">
+        <details name="legal" id="legal-confidentiality">
           <summary>Confidentiality</summary>
           <div class="legal">
             <p>Every program includes a confidentiality agreement automatically. We sign it at the start, before you send me anything.</p>
@@ -1177,7 +1220,7 @@ body{padding-bottom:72px}
           </div>
         </details>
 
-        <details id="legal-privacy">
+        <details name="legal" id="legal-privacy">
           <summary>Privacy Policy</summary>
           <div class="legal">
             <h4>Who is responsible</h4>
@@ -1211,17 +1254,7 @@ body{padding-bottom:72px}
 
       </div>
     </div>
-  </section>
-</main>
-
-<footer class="foot">
-  <div class="wrap">
-    <p class="mono">Tomas Blazo</p>
-    <p>Tomáš Blažo, self employed. Uralská 7, 160 00 Praha 6, Czech Republic. IČO: 24392758. Not a VAT payer.</p>
-    <p>Contact: <a href="mailto:tomas@tomasblazo.com">tomas@tomasblazo.com</a></p>
-    <p class="links"><a href="#legal-terms">Terms</a><a href="#legal-refunds">Refund policy</a><a href="#legal-confidentiality">Confidentiality</a><a href="#legal-privacy">Privacy</a></p>
-    <p>I use your email only for what you asked for.</p>
-    <p>© <span id="yr">2026</span> Tomas Blazo</p>
+    <div class="ft-end"><p>&copy; <span id="yr">2026</span> Tom&aacute;&scaron; Bla&zcaron;o, self employed. Uralsk&aacute; 7, 160 00 Praha 6, Czech Republic. I&#268;O: 24392758. Not a VAT payer.<br>I use your email only for what you asked for.</p><p class="links"></p></div>
   </div>
 </footer>
 
@@ -1504,4 +1537,6 @@ function count(el){var n=el.firstChild;if(!n||n.nodeType!==3)return;var full=n.n
 requestAnimationFrame(function st(t){t0=t0||t;var k=Math.min(1,(t-t0)/1100),v=Math.round(to*(1-Math.pow(1-k,3)));n.nodeValue=k<1?v.toLocaleString('en-US')+rest:full;if(k<1)requestAnimationFrame(st);});}
 [o,p,c].forEach(function(x){if(!x)return;if(x.getBoundingClientRect().top<innerHeight*.75)return;x.classList.add('pre');var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();x.classList.add('go');x.classList.remove('pre');if(x===c)x.querySelectorAll('li b').forEach(function(b,i){setTimeout(function(){count(b)},i*130)});},{threshold:.35});io.observe(x);});
 })();</script>
+<script>document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(!d.open)return;var y=d.getBoundingClientRect().top;if(y<80||y>innerHeight*.7)scrollTo({top:scrollY+y-110,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});});
+addEventListener('load',function(){var h=location.hash;if(!/^#legal-/.test(h))return;var d=document.querySelector(h);if(d)setTimeout(function(){scrollTo({top:scrollY+d.getBoundingClientRect().top-110,behavior:'instant'})},350);});</script>
 </body></html>
