@@ -213,5 +213,6 @@ footer a{color:var(--muted)}
 <footer><div class="wrap">&copy; Tomas Blazo &middot; <a href="../">work.tomasblazo.com</a> &middot; <a href="mailto:tomas@tomasblazo.com">tomas@tomasblazo.com</a> &middot; <a href="../#legal-privacy">Privacy</a></div></footer>
 <script>document.getElementById('cp').addEventListener('click',function(){var b=this,t=document.getElementById('prt');function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy the prompt'},2000)}function sel(){var r=document.createRange();r.selectNodeContents(t);var g=getSelection();g.removeAllRanges();g.addRange(r)}if(navigator.clipboard)navigator.clipboard.writeText(t.textContent).then(ok,sel);else sel()});
 var v=document.querySelector('video'),p1=0;v.addEventListener('play',function(){if(p1)return;p1=1;if(window.gtag)gtag('event','video_start',{video_title:'edit-80'})});v.addEventListener('ended',function(){if(window.gtag)gtag('event','video_complete',{video_title:'edit-80'})});</script>
+<script src="../card.js?v=3" defer></script>
 </body>
 </html>

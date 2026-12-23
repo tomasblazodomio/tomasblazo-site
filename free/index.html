@@ -360,4 +360,5 @@ var fd=new FormData();fd.append('email',em);fd.append('source',SRC);fd.append('p
 var fin=false;function done(){if(fin)return;fin=true;try{if(window.fbq){fbq('track','Lead',{content_name:'Free PDFs'})}if(window.gtag){gtag('event','sign_up',{method:'free_pdfs'})}}catch(x){}
 f.hidden=true;document.getElementById('gdone').hidden=false}
 setTimeout(done,5000);fetch('https://formsubmit.co/ajax/tomas@tomasblazo.com',{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(done,done)})})();</script>
+<script src="../card.js?v=3" defer></script>
 </body></html>
