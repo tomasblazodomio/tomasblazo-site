@@ -764,36 +764,25 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         </article>
       </div>
       <p class="svc-trust">Every service: written by me, no AI &middot; confidentiality agreement &middot; 30 day delivery guarantee &middot; prices in US dollars</p>
-      <div class="full2">
-        <p class="group-label mono">Full for this year &middot; waitlist open</p>
+      <div class="full2" id="yearly">
+        <p class="group-label mono">Work with me for a year &middot; now open for 2027</p>
         <div class="full-row">
-          <article class="tile full fullc">
-            <div class="fullc-h"><h3>The Book Mentorship</h3><span class="stamp stamp-s">Sold out</span></div>
-            <p class="fullc-m"><b>$6,290</b> per year &middot; only 5 writers &middot; your book built step by step with me, from the first idea to the finished manuscript</p>
-            <form class="wait wait-inline" data-list="book-mentorship" novalidate>
-            <label class="wait-label sr" for="w-mentor">All 5 places this year are taken. Get one email when a place opens.</label>
-            <div class="wait-row">
-              <input id="w-mentor" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
-              <button class="btn btn-primary" type="submit">Join the waitlist</button>
-            </div>
-            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <p class="wait-msg" role="status" aria-live="polite"></p>
-          </form>
+          <article class="tile yr" id="yr-mentorship">
+            <p class="yr-n">Last <b>2</b> places for 2027</p>
+            <h3>The Book Mentorship</h3>
+            <p class="yr-t">Your book built step by step with me, from the first idea to the finished manuscript. Only 5 writers a year.</p>
+            <p class="yr-p"><b>$6,290</b> per year<span>or $3,500 to start and $2,790 within 60 days</span></p>
+            <div class="cta"><a class="btn btn-primary" data-product="mentorship" data-apply data-price="$6,290" href="#contact">Apply for 1 of the 2 places</a><p class="notice" hidden></p></div>
           </article>
-          <article class="tile full fullc">
-            <div class="fullc-h"><h3>The Book Marketing Partnership</h3><span class="stamp stamp-s">Sold out</span></div>
-            <p class="fullc-m"><b>$3,890</b> per year &middot; only 10 authors &middot; I build your marketing plan, then work it with you for a year</p>
-            <form class="wait wait-inline" data-list="author-platform-partnership" novalidate>
-            <label class="wait-label sr" for="w-partner">All 10 places this year are taken. Get one email when a place opens.</label>
-            <div class="wait-row">
-              <input id="w-partner" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
-              <button class="btn btn-primary" type="submit">Join the waitlist</button>
-            </div>
-            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <p class="wait-msg" role="status" aria-live="polite"></p>
-          </form>
+          <article class="tile yr" id="yr-partnership">
+            <p class="yr-n">Last <b>1</b> place for 2027</p>
+            <h3>The Book Marketing Partnership</h3>
+            <p class="yr-t">I build your marketing plan, then work it with you for a year. Only 10 authors a year.</p>
+            <p class="yr-p"><b>$3,890</b> per year<span>or $2,000 to start and $1,890 within 60 days</span></p>
+            <div class="cta"><a class="btn btn-primary" data-product="partnership" data-apply data-price="$3,890" href="#contact">Apply for the last place</a><p class="notice" hidden></p></div>
           </article>
         </div>
+        <p class="yr-f">Applying is free and doesn&#8217;t bind you to anything. I ask you a few questions about your book first. You pay only when we both say yes.</p>
       </div>
     </div>
   </section>
@@ -1016,7 +1005,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         </details>
         <details>
           <summary>Can I pay in installments?</summary>
-          <p>Yes, for the two yearly programs. The Book Mentorship: $3,500 to start and $2,790 within 60 days. The Book Marketing Partnership: $2,000 to start and $1,890 within 60 days. The three open programs are paid in full.</p>
+          <p>Yes, for the two yearly programs. The Book Mentorship: $3,500 to start and $2,790 within 60 days. The Book Marketing Partnership: $2,000 to start and $1,890 within 60 days. The other programs are paid in full.</p>
         </details>
         <details>
           <summary>Why are some programs limited to 5 or 10 people a year?</summary>
@@ -1031,8 +1020,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
           <p>Ebooks and audio programs you pay right away and download instantly. For the written programs you send an order request here, I email you the payment details within a few minutes and the work starts when your payment arrives. All prices are in US dollars.</p>
         </details>
         <details>
-          <summary>How does the waitlist work?</summary>
-          <p>Joining is free. When a place opens in a full program, you get one email. Nothing else, and you can ignore it.</p>
+          <summary>How do I get a place in a yearly program?</summary>
+          <p>You apply with your name, your email and a few words about your book. I write back with a few questions. If I think I can help you and you want to go ahead, I send you a PayPal invoice. Your place is yours once it&#8217;s paid. If I don&#8217;t think it&#8217;s right for your book, I tell you.</p>
         </details>
       </div>
     </div>
@@ -1167,12 +1156,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <dialog id="order-dialog" class="order-dialog" aria-labelledby="od-title">
   <button type="button" class="od-close" aria-label="Close">&times;</button>
   <p class="eyebrow mono" style="margin-bottom:10px" id="od-eyebrow">Order request</p>
-  <h2 id="od-title">Order: <span id="od-prog"></span></h2>
+  <h2 id="od-title"><span id="od-kind">Order</span>: <span id="od-prog"></span></h2>
   <p id="od-intro">Tell me where to reach you. I get back to you within a few minutes with the payment details. The work starts when your payment arrives.</p>
   <form id="order-form" novalidate>
     <div><label for="od-name">Your name</label><input id="od-name" name="name" type="text" autocomplete="name" required></div>
     <div><label for="od-email">Your email</label><input id="od-email" name="email" type="email" autocomplete="email" required placeholder="you@email.com"></div>
-    <div><label for="od-note">Anything I should know? (optional)</label><textarea id="od-note" name="note" rows="3" placeholder="A few words about your book or your question."></textarea></div>
+    <div><label for="od-note" id="od-note-l">Anything I should know? (optional)</label><textarea id="od-note" name="note" rows="3" placeholder="A few words about your book or your question."></textarea></div>
     <label class="agree"><input type="checkbox" name="agree" value="yes" required><span>I have read the <a href="#legal-terms" data-close-dlg>Terms</a> and the <a href="#legal-refunds" data-close-dlg>Refund policy</a>.</span></label>
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button class="btn btn-primary" type="submit" id="od-btn">Send order request</button>
@@ -1238,13 +1227,20 @@ var CONFIG = {
       e.preventDefault();
       var art = a.closest('article');
       var prog = art ? art.querySelector('h3').textContent.trim() : a.getAttribute('data-product');
-      current = { link: link, program: prog, price: a.getAttribute('data-price'), isEbook: a.getAttribute('data-product') === 'ebook' };
+      current = { link: link, program: prog, price: a.getAttribute('data-price'), isEbook: a.getAttribute('data-product') === 'ebook', apply: a.hasAttribute('data-apply') };
+      document.getElementById('od-kind').textContent = current.apply ? 'Apply' : 'Order';
+      document.getElementById('od-note-l').textContent = current.apply ? 'What is your book about, and where is it now?' : 'Anything I should know? (optional)';
+      oform.querySelector('.agree').hidden = current.apply;
       failed = false;
       oform.reset();
       osay('');
       obtn.disabled = false;
       var eb = document.getElementById('od-eyebrow'), intro = document.getElementById('od-intro');
-      if (link) {
+      if (current.apply) {
+        eb.textContent = 'Application for 2027';
+        intro.textContent = 'Free, and it does not bind you to anything. I read it myself and write back with a few questions. You pay only when we both say yes.';
+        obtn.textContent = 'Send my application';
+      } else if (link) {
         eb.textContent = 'Before you pay';
         intro.textContent = current.isEbook
           ? 'Tell me where to send the PDF. Next you pay by card or PayPal on a secure PayPal page. After your payment arrives I send the ebook to your email within 12 hours.'
@@ -1273,7 +1269,7 @@ var CONFIG = {
       var email = oform.elements.email.value.trim();
       if (!name) { osay('Enter your name.', 'err'); return; }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { osay('Enter a valid email address.', 'err'); return; }
-      if (!oform.elements.agree.checked) { osay('Please confirm you read the Terms and the Refund policy.', 'err'); return; }
+      if (!current.apply && !oform.elements.agree.checked) { osay('Please confirm you read the Terms and the Refund policy.', 'err'); return; }
       if (oform.elements._gotcha && oform.elements._gotcha.value) { return; }
       obtn.disabled = true;
       osay('One moment...', '');
@@ -1283,7 +1279,10 @@ var CONFIG = {
       fd.append('program', current.program);
       fd.append('price', current.price);
       var userNote = (oform.elements.note && oform.elements.note.value || '').trim();
-      if (current.link) {
+      if (current.apply) {
+        fd.append('note', 'APPLICATION FOR 2027. Nothing is paid yet. Reply with your questions. Message: ' + userNote);
+        fd.append('_subject', 'APPLICATION 2027: ' + current.program + ' (' + current.price + ')');
+      } else if (current.link) {
         fd.append('note', 'This person was sent to the PayPal payment page. Check PayPal Activity to see if the payment arrived. ' + (current.isEbook ? 'If it did, send the PDF within 12 hours. ' : '') + userNote);
         fd.append('_subject', 'ORDER STARTED: ' + current.program + ' (' + current.price + ')');
       } else {
@@ -1298,6 +1297,12 @@ var CONFIG = {
           if (!r.ok) { throw new Error('bad status'); }
           if (current.link) { next(); return; }
           done = true;
+          if (current.apply) {
+            try { if (window.gtag) { gtag('event', 'program_application', { item_name: current.program }); } } catch (err) {}
+            osay('Thank you, I have your application. I will write to you myself. Check your spam folder if you do not see my email.', 'ok');
+            obtn.textContent = 'Sent';
+            return;
+          }
           try {
             var val = parseFloat(String(current.price).replace(/[^0-9.]/g, '')) || 1;
             if (window.gtag) { gtag('event', 'conversion', { send_to: 'AW-18642532455/flLICO7IyNAdEOfwublF', value: val, currency: 'USD' }); gtag('event', 'generate_lead', { value: val, currency: 'USD', item_name: current.program }); }
