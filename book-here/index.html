@@ -372,10 +372,11 @@ f.addEventListener('submit',function(e){e.preventDefault();if(b.disabled||f.elem
  d.append('writing',v('writing'));d.append('question',v('question'));d.append('link',v('link')||'(none)');
  d.append('status','APPLICATION. Nothing is paid yet. Answer within 24 hours, then send the Payhip link.');
  d.append('_subject','NEW APPLICATION '+NAME+': '+v('name'));d.append('_template','table');d.append('_captcha','false');d.append('_replyto',v('email'));
- fetch('https://formsubmit.co/ajax/tomas@tomasblazo.com',{method:'POST',body:d,headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)==='false')throw 0;
+ var slow=setTimeout(function(){m.className='msg';m.textContent='Still sending. The mail service is slow right now, please keep this page open for a minute.'},6000),ac=window.AbortController?new AbortController():null,cut=setTimeout(function(){if(ac)ac.abort()},120000);
+ fetch('https://formsubmit.co/ajax/tomas@tomasblazo.com',{method:'POST',keepalive:true,signal:ac?ac.signal:undefined,body:d,headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(String(j.success)==='false')throw 0;
   ev('program_application',{item_name:NAME});if(window.fbq)fbq('track','Lead',{content_name:NAME});
   if(CONFIRM)fetch(CONFIRM,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:v('name'),email:v('email')})}).catch(function(){});
-  f.hidden=true;var o=$('#bo');o.hidden=false;o.focus()}).catch(function(){b.disabled=false;b.textContent=lbl;m.className='msg err';m.innerHTML='It didn\u2019t go through. Try again, or write to me at <a href="mailto:tomas@tomasblazo.com?subject=Is%20there%20a%20book%20here">tomas@tomasblazo.com</a>.'});
+  clearTimeout(slow);clearTimeout(cut);f.hidden=true;var o=$('#bo');o.hidden=false;o.focus()}).catch(function(){clearTimeout(slow);clearTimeout(cut);b.disabled=false;b.textContent=lbl;m.className='msg err';m.innerHTML='It didn\u2019t go through. Try again, or write to me at <a href="mailto:tomas@tomasblazo.com?subject=Is%20there%20a%20book%20here">tomas@tomasblazo.com</a>.'});
 });
 })();
 </script>
