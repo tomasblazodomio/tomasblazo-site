@@ -1,9 +1,11 @@
-/* Is There a Book Here: price texts. STATUS = web app address of the small Google script, it returns {"paid":n}. */
+/* Is There a Book Here: launch price countdown. END is 1 fixed moment for everybody, Jan 3 2027 19:00 Prague time. AFTER = texts once it has passed. */
 (function(){
-var STATUS='',T={"2": {"price": "$287", "note": "for the whole report. The price will be going up.", "sticky": "Personal report &middot; $287", "which": "This one, $287"}, "1": {"price": "$287", "note": "for the whole report. The price will be going up.", "sticky": "Personal report &middot; $287", "which": "This one, $287"}, "0": {"price": "$287", "note": "for the whole report. The price will be going up.", "sticky": "Personal report &middot; $287", "which": "This one, $287"}},BUILT=1,q=/[?&]paid=([0-9])/.exec(location.search);
-function put(paid){var left=Math.min(BUILT,Math.max(0,2-paid)),t=T[left];if(left===BUILT)return;[].forEach.call(document.querySelectorAll('[data-bh]'),function(e){var v=t[e.getAttribute('data-bh')];if(v)e.innerHTML=v})}
-if(q)return put(+q[1]);
-if(!STATUS||!BUILT)return;
-try{var c=JSON.parse(sessionStorage.getItem('bh_paid'));if(c&&Date.now()-c.t<3e5)return put(c.n)}catch(e){}
-fetch(STATUS).then(function(r){return r.json()}).then(function(j){var n=+j.paid;if(!(n>=0))return;put(n);try{sessionStorage.setItem('bh_paid',JSON.stringify({n:n,t:Date.now()}))}catch(e){}}).catch(function(){});
+var END=Date.UTC(2027,0,3,18,0,0),AFTER={price:'Ask me',note:'The launch price has ended. Write to me and I&#8217;ll tell you the new one.',sticky:'Personal report',which:'This one'};
+var bh=function(){return document.querySelectorAll('[data-bh]')},cd=function(){return document.querySelectorAll('[data-cd]')},iv;
+function each(l,f){[].forEach.call(l,f)}
+function tick(){var s=Math.ceil((END-Date.now())/6e4);
+if(s<=0){each(cd(),function(e){e.hidden=true});each(bh(),function(e){var v=AFTER[e.getAttribute('data-bh')];if(v)e.innerHTML=v});clearInterval(iv);return}
+var v={d:Math.floor(s/1440),h:Math.floor(s%1440/60),m:s%60},n={d:'day',h:'hour',m:'minute'};
+each(cd(),function(e){e.hidden=false;each(e.querySelectorAll('[data-u]'),function(b){var k=b.getAttribute('data-u');if(b.textContent!==''+v[k])b.textContent=v[k];b.nextSibling.textContent=n[k]+(v[k]===1?'':'s')})})}
+tick();iv=setInterval(tick,1000);
 })();
