@@ -27,7 +27,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Edit 80% of Your Book Yourself: Free Video for Writers | Tomas Blazo</title>
-<meta name="description" content="A free 6 minute video: 5 editing passes you can do on your own book, with a 1 page checklist. Then, if you want, I go through your whole book for $339.">
+<meta name="description" content="A free 6 minute video: 5 editing passes you can do on your own book, with a 1 page checklist. Then, if you want, I go through your whole book.">
 <meta property="og:title" content="Edit 80% of your book yourself">
 <meta property="og:description" content="Free video for writers. 5 passes, one job in each.">
 <meta property="og:type" content="website">
@@ -178,7 +178,7 @@ footer a{color:var(--muted)}
       </ul>
     </div>
     <div class="bx">
-      <div class="price"><b>$339</b><span>whole book, up to 60,000 words</span></div>
+      <div class="price"><b>$339</b><span>whole book, up to 60,000 words</span></div><p data-until style="margin:0 0 14px;font-size:18px;font-weight:600">$339 until January 3. Then the price goes up.</p>
       <p>For books that already went through the 5 passes. You pay after we agree on the date.</p>
       <a class="btn btn-p" href="../?order=second#work">Order for $339</a>
       <div class="trust"><span>Confidentiality agreement</span><span>30 day delivery guarantee</span></div>
@@ -214,5 +214,6 @@ footer a{color:var(--muted)}
 <script>document.getElementById('cp').addEventListener('click',function(){var b=this,t=document.getElementById('prt');function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy the prompt'},2000)}function sel(){var r=document.createRange();r.selectNodeContents(t);var g=getSelection();g.removeAllRanges();g.addRange(r)}if(navigator.clipboard)navigator.clipboard.writeText(t.textContent).then(ok,sel);else sel()});
 var v=document.querySelector('video'),p1=0;v.addEventListener('play',function(){if(p1)return;p1=1;if(window.gtag)gtag('event','video_start',{video_title:'edit-80'})});v.addEventListener('ended',function(){if(window.gtag)gtag('event','video_complete',{video_title:'edit-80'})});</script>
 <script src="../card.js?v=3" defer></script>
+<script src="../prices.js?v=1" defer></script>
 </body>
 </html>
