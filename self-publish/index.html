@@ -410,6 +410,12 @@ body.is-closed span.js-closed{display:inline}
 }
 
 /* ================= FINISH PROGRAM ================= */
+.tcd{display:flex;gap:10px;margin:4px 0 24px}
+.tcd span{min-width:74px;padding:11px 8px 9px;text-align:center;background:rgba(219,163,92,.08);border:1px solid rgba(219,163,92,.35);border-radius:8px}
+.tcd b{display:block;font:600 29px/1 var(--font-mono);color:var(--amber);font-variant-numeric:tabular-nums}
+.tcd small{display:block;margin-top:7px;font-size:12.5px;line-height:1;color:var(--muted)}
+.tcd-c{justify-content:center;margin:14px 0 20px}
+@media(max-width:480px){.tcd{gap:7px}.tcd span{flex:1;min-width:0;padding:10px 3px 8px}.tcd b{font-size:24px}.tcd small{font-size:11.5px}}
 body.promo-off .js-promo{display:none!important}
 .js-regular-inline{display:none}
 body.promo-off .js-regular-inline{display:inline}
@@ -541,6 +547,7 @@ body.vault-off .js-vault{display:none!important}
         <div class="hp-save js-promo">You save $<span class="js-save">28</span></div>
       </div>
       <p class="hp-line reveal d3"><span class="pulse js-promo"></span><span class="js-price-line">Year-end price until December 31. Then $97.</span></p>
+      <div class="tcd js-promo" data-cd role="timer" aria-label="Time left at $69"><span><b data-u="d">0</b><small>days</small></span><span><b data-u="h">0</b><small>hours</small></span><span><b data-u="m">0</b><small>minutes</small></span><span><b data-u="s">0</b><small>seconds</small></span></div>
       <div class="cta-row reveal d3">
         <a class="btn cta-buy js-buy" href="#buy"><span>Get it for $<span class="js-price">69</span></span><span class="arrow" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn-ghost" href="#sample">&#9654; Hear 6 minutes free</a>
@@ -695,6 +702,7 @@ body.vault-off .js-vault{display:none!important}
       <div class="price-old js-promo">$97</div>
       <div class="price-new"><sup>$</sup><span class="js-price">69</span></div>
       <p class="small js-price-line">Year-end price until December 31. Then $97.</p>
+      <div class="tcd js-promo tcd-c" data-cd role="timer" aria-label="Time left at $69"><span><b data-u="d">0</b><small>days</small></span><span><b data-u="h">0</b><small>hours</small></span><span><b data-u="m">0</b><small>minutes</small></span><span><b data-u="s">0</b><small>seconds</small></span></div>
       <ul class="plain">
         <li>17 audio episodes, about 2 hours 20 minutes</li>
         <li>28-page PDF workbook: 17 worksheets and your One-Page Plan</li>
@@ -777,6 +785,7 @@ body.vault-off .js-vault{display:none!important}
     <p class="closing reveal">"These are my thoughts. If you build it this way, it works. But everyone finds their own way."</p>
     <h2 class="reveal">You didn't just write a book. You started a company. <em>Now run it like a publisher.</em></h2>
     <p class="muted reveal"><s class="js-promo">$97</s> &nbsp;<strong style="color:var(--text);font-size:22px">$<span class="js-price">69</span></strong> &nbsp;·&nbsp; <span class="js-price-line">Year-end price until December 31. Then $97.</span></p>
+    <div class="tcd js-promo tcd-c" data-cd role="timer" aria-label="Time left at $69"><span><b data-u="d">0</b><small>days</small></span><span><b data-u="h">0</b><small>hours</small></span><span><b data-u="m">0</b><small>minutes</small></span><span><b data-u="s">0</b><small>seconds</small></span></div>
     <a class="btn cta-buy js-buy reveal" href="#buy"><span>Get it for $<span class="js-price">69</span></span><span class="arrow" aria-hidden="true">&rarr;</span></a>
     <p class="small reveal" style="margin-top:18px">Questions? <a href="mailto:tomas@tomasblazo.com" style="color:var(--amber)">tomas@tomasblazo.com</a></p>
   </div>
@@ -829,6 +838,21 @@ var VAULT_ENDS = "2026-12-25T23:59:00+01:00";
   setAll('.js-save', REGULAR_PRICE - PROMO_PRICE);
   setAll('.js-price-line', promo ? ('Year-end price until December 31. Then $' + REGULAR_PRICE + '.') : 'One payment. Instant download. Yours to keep.');
   setAll('.js-price-faq', promo ? ('Yes. $' + PROMO_PRICE + ' until December 31. Then $' + REGULAR_PRICE + '.') : ('The year-end price is over. The course is now $' + REGULAR_PRICE + '.'));
+
+  /* live countdown to PROMO_ENDS; at zero the page reloads with the regular price */
+  if (promo) {
+    var cds = document.querySelectorAll('[data-cd]'), end = new Date(PROMO_ENDS).getTime(), iv;
+    var names = {d:'day', h:'hour', m:'minute', s:'second'};
+    var tick = function(){
+      var s = Math.ceil((end - Date.now()) / 1000);
+      if (s <= 0) { clearInterval(iv); setTimeout(function(){ location.reload(); }, 1500); return; }
+      var v = {d:Math.floor(s/86400), h:Math.floor(s%86400/3600), m:Math.floor(s%3600/60), s:s%60};
+      cds.forEach(function(c){ c.querySelectorAll('[data-u]').forEach(function(b){
+        var k = b.getAttribute('data-u'); b.textContent = v[k]; b.nextSibling.textContent = names[k] + (v[k] === 1 ? '' : 's');
+      }); });
+    };
+    tick(); iv = setInterval(tick, 1000);
+  }
 
   /* reveal on scroll */
   var els = document.querySelectorAll('.reveal');
