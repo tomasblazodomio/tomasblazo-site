@@ -410,6 +410,12 @@ body.is-closed span.js-closed{display:inline}
 }
 
 /* ================= FINISH PROGRAM ================= */
+.tcd{display:flex;gap:10px;margin:4px 0 24px}
+.tcd span{min-width:74px;padding:11px 8px 9px;text-align:center;background:rgba(219,163,92,.08);border:1px solid rgba(219,163,92,.35);border-radius:8px}
+.tcd b{display:block;font:600 29px/1 var(--font-mono);color:var(--amber);font-variant-numeric:tabular-nums}
+.tcd small{display:block;margin-top:7px;font-size:12.5px;line-height:1;color:var(--muted)}
+.tcd-c{justify-content:center;margin:14px 0 20px}
+@media(max-width:480px){.tcd{gap:7px}.tcd span{flex:1;min-width:0;padding:10px 3px 8px}.tcd b{font-size:24px}.tcd small{font-size:11.5px}}
 body.promo-off .js-promo{display:none!important}
 .js-regular-inline{display:none}
 body.promo-off .js-regular-inline{display:inline}
@@ -498,7 +504,7 @@ body.vault-off .js-vault{display:none!important}
   <div class="snow js-snow js-promo" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow reveal">New audio program · <span class="js-promo-inline">Christmas price until December 25</span><span class="js-regular-inline">Instant access</span></div>
+      <div class="eyebrow reveal">New audio program · <span class="js-promo-inline">Last hours at $59</span><span class="js-regular-inline">Instant access</span></div>
       <h1 class="reveal d1">Finish your book <em>in 2027.</em></h1>
       <p class="sub reveal d2">From page 11 to THE END in 90 days. Then a locked, finished manuscript. Not a forever project.</p>
 
@@ -507,7 +513,8 @@ body.vault-off .js-vault{display:none!important}
         <div class="hp-new"><sup>$</sup><span class="js-price">59</span></div>
         <div class="hp-save js-promo">You save $<span class="js-save">38</span></div>
       </div>
-      <p class="hp-line reveal d3"><span class="pulse js-promo"></span><span class="js-price-line">Christmas price until December 25. Then $97.</span></p>
+      <p class="hp-line reveal d3"><span class="pulse js-promo"></span><span class="js-price-line">$59 in 2026. $97 in 2027. Ends at midnight, Prague time (6 PM New York).</span></p>
+      <div class="tcd js-promo" data-cd role="timer" aria-label="Time left at $59"><span><b data-u="d">0</b><small>days</small></span><span><b data-u="h">0</b><small>hours</small></span><span><b data-u="m">0</b><small>minutes</small></span><span><b data-u="s">0</b><small>seconds</small></span></div>
       <div class="cta-row reveal d3">
         <a class="btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1"><span>Get it for $<span class="js-price">59</span></span><span class="arrow" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn-ghost" href="#sample">&#9654; Hear 6 minutes free</a>
@@ -518,7 +525,7 @@ body.vault-off .js-vault{display:none!important}
 
     <div class="cover-stage reveal d2">
       <div class="cover-wrap">
-        <div class="gift-tag js-promo">Christmas<br>price</div>
+        <div class="gift-tag js-promo">Last<br>hours</div>
         <div class="cover-glow"></div>
         <img class="cover js-tilt" src="cover.jpg" width="800" height="800" alt="Finish Your Book in 2027: The No-BS 90-Day Battle Plan, audio program by Tomas Blazo">
       </div>
@@ -622,10 +629,11 @@ body.vault-off .js-vault{display:none!important}
   <div class="wrap">
     <div class="price-card reveal">
       <img class="mini-cover" src="cover.jpg" width="800" height="800" alt="" loading="lazy">
-      <div class="eyebrow js-promo" style="text-align:center">Christmas price · until December 25</div>
+      <div class="eyebrow js-promo" style="text-align:center">Last hours · the 2026 price</div>
       <div class="price-old js-promo">$97</div>
       <div class="price-new"><sup>$</sup><span class="js-price">59</span></div>
-      <p class="small js-price-line">Christmas price until December 25. Then $97.</p>
+      <p class="small js-price-line">$59 in 2026. $97 in 2027. Ends at midnight, Prague time (6 PM New York).</p>
+      <div class="tcd js-promo tcd-c" data-cd role="timer" aria-label="Time left at $59"><span><b data-u="d">0</b><small>days</small></span><span><b data-u="h">0</b><small>hours</small></span><span><b data-u="m">0</b><small>minutes</small></span><span><b data-u="s">0</b><small>seconds</small></span></div>
       <ul class="plain">
         <li>6 audio episodes, ready to play on your phone or computer</li>
         <li>15-page PDF workbook with the 90-Day Battle Grid and the Lock-In Certificate</li>
@@ -695,7 +703,7 @@ body.vault-off .js-vault{display:none!important}
     </details>
     <details>
       <summary>Is the price going up?</summary>
-      <p class="js-price-faq">Yes. $59 until December 25. Then $97.</p>
+      <p class="js-price-faq">Yes. $59 until midnight on December 31, Prague time. From January 1 it is $97.</p>
     </details>
     </div>
   </div>
@@ -706,7 +714,8 @@ body.vault-off .js-vault{display:none!important}
   <div class="snow snow-final js-snow js-promo" aria-hidden="true"></div>
   <div class="wrap">
     <h2 class="reveal">Your book deserves more than <em>another year in a drawer.</em></h2>
-    <p class="muted reveal"><s class="js-promo">$97</s> &nbsp;<strong style="color:var(--text);font-size:22px">$<span class="js-price">59</span></strong> &nbsp;·&nbsp; <span class="js-price-line">Christmas price until December 25. Then $97.</span></p>
+    <p class="muted reveal"><s class="js-promo">$97</s> &nbsp;<strong style="color:var(--text);font-size:22px">$<span class="js-price">59</span></strong> &nbsp;·&nbsp; <span class="js-price-line">$59 in 2026. $97 in 2027. Ends at midnight, Prague time (6 PM New York).</span></p>
+    <div class="tcd js-promo tcd-c" data-cd role="timer" aria-label="Time left at $59"><span><b data-u="d">0</b><small>days</small></span><span><b data-u="h">0</b><small>hours</small></span><span><b data-u="m">0</b><small>minutes</small></span><span><b data-u="s">0</b><small>seconds</small></span></div>
     <a class="btn cta-buy reveal" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1"><span>Get it for $<span class="js-price">59</span></span><span class="arrow" aria-hidden="true">&rarr;</span></a>
     <p class="small reveal" style="margin-top:18px">Questions? <a href="mailto:tomas@tomasblazo.com" style="color:var(--amber)">tomas@tomasblazo.com</a></p>
   </div>
@@ -719,7 +728,7 @@ body.vault-off .js-vault{display:none!important}
 <!-- sticky buy bar -->
 <div class="sticky js-sticky" aria-hidden="true">
   <div class="wrap">
-    <div class="t"><b>Finish Your Book in 2027</b><br><span><s class="js-promo">$97</s> $<span class="js-price">59</span><span class="js-promo"> until Dec 25</span></span></div>
+    <div class="t"><b>Finish Your Book in 2027</b><br><span><s class="js-promo">$97</s> $<span class="js-price">59</span><span class="js-promo"> until midnight, Prague time</span></span></div>
     <a class="btn cta-buy" href="https://payhip.com/buy?s=1&amp;cart_links%5B%5D=pKglZ&amp;qty%5BpKglZ%5D=1" tabindex="-1"><span>Get it · $<span class="js-price">59</span></span></a>
   </div>
 </div>
@@ -727,14 +736,14 @@ body.vault-off .js-vault{display:none!important}
 <script>
 /* =====================================================================
    PRICE SETTINGS: the only place you change anything.
-   Until PROMO_ENDS the page shows the Christmas price.
+   Until PROMO_ENDS the page shows the 2026 price.
    After it, the page switches itself to the regular price.
    Remember to change the price in Payhip at the same time.
    VAULT_ENDS hides the Vault menu item and the Vault box after that date.
    ===================================================================== */
 var PROMO_PRICE = 59;
 var REGULAR_PRICE = 97;
-var PROMO_ENDS = "2026-12-25T23:59:00+01:00";
+var PROMO_ENDS = "2026-12-31T23:59:00+01:00";
 var VAULT_ENDS = "2026-12-25T23:59:00+01:00";
 /* ===================================================================== */
 
@@ -752,8 +761,23 @@ var VAULT_ENDS = "2026-12-25T23:59:00+01:00";
   var price = promo ? PROMO_PRICE : REGULAR_PRICE;
   setAll('.js-price', price);
   setAll('.js-save', REGULAR_PRICE - PROMO_PRICE);
-  setAll('.js-price-line', promo ? ('Christmas price until December 25. Then $' + REGULAR_PRICE + '.') : 'One payment. Instant download. Yours to keep.');
-  setAll('.js-price-faq', promo ? ('Yes. $' + PROMO_PRICE + ' until December 25. Then $' + REGULAR_PRICE + '.') : ('The Christmas price is over. The program is now $' + REGULAR_PRICE + '.'));
+  setAll('.js-price-line', promo ? ('$' + PROMO_PRICE + ' in 2026. $' + REGULAR_PRICE + ' in 2027. Ends at midnight, Prague time (6 PM New York).') : 'One payment. Instant download. Yours to keep.');
+  setAll('.js-price-faq', promo ? ('Yes. $' + PROMO_PRICE + ' until midnight on December 31, Prague time. From January 1 it is $' + REGULAR_PRICE + '.') : ('The 2026 price is over. The program is now $' + REGULAR_PRICE + '.'));
+
+  /* live countdown to PROMO_ENDS; at zero the page reloads with the regular price */
+  if (promo) {
+    var cds = document.querySelectorAll('[data-cd]'), end = new Date(PROMO_ENDS).getTime(), iv;
+    var names = {d:'day', h:'hour', m:'minute', s:'second'};
+    var tick = function(){
+      var s = Math.ceil((end - Date.now()) / 1000);
+      if (s <= 0) { clearInterval(iv); setTimeout(function(){ location.reload(); }, 1500); return; }
+      var v = {d:Math.floor(s/86400), h:Math.floor(s%86400/3600), m:Math.floor(s%3600/60), s:s%60};
+      cds.forEach(function(c){ c.querySelectorAll('[data-u]').forEach(function(b){
+        var k = b.getAttribute('data-u'); b.textContent = v[k]; b.nextSibling.textContent = names[k] + (v[k] === 1 ? '' : 's');
+      }); });
+    };
+    tick(); iv = setInterval(tick, 1000);
+  }
 
   /* reveal on scroll */
   var els = document.querySelectorAll('.reveal');
